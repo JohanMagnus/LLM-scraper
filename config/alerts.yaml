@@ -1,0 +1,30 @@
+# Larmregler. Varje larm utlöses en gång, visas i dashboarden och mejlas.
+#
+# Regeltyper:
+#   new_model     ny modell hos OpenRouter. providers: lista med leverantörs-id (utelämna för alla)
+#   price_change  prisändring på minst min_percent procent
+#   keyword       nyckelord i nya blogginlägg och/eller nya modellnamn. sources: [posts, models]
+#   hf_likes      Hugging Face-modell med minst min_likes, skapad inom max_age_days dagar
+
+email:
+  enabled: true
+  subject_prefix: "[LLM-tracker]"
+
+rules:
+  - name: Ny modell från stora leverantörer
+    type: new_model
+    providers: [openai, anthropic, google, mistralai, x-ai, meta-llama, deepseek]
+
+  - name: Prisändring över 10 %
+    type: price_change
+    min_percent: 10
+
+  - name: Modellsläpp i bloggar
+    type: keyword
+    sources: [posts]
+    keywords: [GPT, Claude, Gemini, Grok, Mistral, Llama, open weights, open-weight]
+
+  - name: Trendar på Hugging Face
+    type: hf_likes
+    min_likes: 500
+    max_age_days: 14

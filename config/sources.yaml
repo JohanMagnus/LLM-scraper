@@ -1,0 +1,41 @@
+# Källor som skrapas. Sätt enabled: false för att stänga av en källa.
+
+openrouter:
+  enabled: true
+  url: https://openrouter.ai/api/v1/models
+
+huggingface:
+  enabled: true
+  # Trendande modeller hämtas per pipeline-tagg
+  pipeline_tags: [text-generation, image-text-to-text]
+  limit: 40
+
+blogs:
+  enabled: true
+  # Antal nyaste inlägg som behålls per blogg och körning
+  max_items: 30
+  feeds:
+    - provider: OpenAI
+      type: rss
+      url: https://openai.com/news/rss.xml
+    - provider: Google
+      type: rss
+      url: https://blog.google/technology/ai/rss/
+    - provider: Google DeepMind
+      type: rss
+      url: https://deepmind.google/blog/rss.xml
+    - provider: Mistral
+      type: rss
+      url: https://mistral.ai/rss.xml
+    # Sidor utan RSS: artiklar hittas via länkar vars sökväg matchar link_pattern
+    - provider: Anthropic
+      type: html
+      url: https://www.anthropic.com/news
+      link_pattern: '^/news/[^/]+$'
+    # x.ai blockerar automatiska hämtningar (403 från bot-skyddet), därför avstängd.
+    # xAI:s modeller bevakas ändå via OpenRouter.
+    - provider: xAI
+      enabled: false
+      type: html
+      url: https://x.ai/news
+      link_pattern: '^/news/[^/]+$'

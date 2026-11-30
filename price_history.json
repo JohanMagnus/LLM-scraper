@@ -1,0 +1,3246 @@
+{
+ "generated_at": "2026-11-30T11:14:32Z",
+ "history": {
+  "inclusionai/lingsante-3.1-air-vl": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.06,
+    "price_out": 0.18
+   }
+  ],
+  "upstage/solar-mini-4-5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.01,
+    "price_out": 0.04
+   }
+  ],
+  "upstage/solar-pro-4-contributor": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.09,
+    "price_out": 0.36
+   }
+  ],
+  "xiaomi/mimo-v2.6-flash-mopd": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 1.0
+   }
+  ],
+  "thinkingmachines/inkling-2-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.06,
+    "price_out": 0.24
+   }
+  ],
+  "radixark/daisyrose-27b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 1.875
+   }
+  ],
+  "mistralai/pixtral-large-2502": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "google/gemini-4-neon": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 3.0,
+    "price_out": 15.0
+   }
+  ],
+  "google/gemini-4-neon:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 7.5
+   }
+  ],
+  "openai/gpt-6.2-astra-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 8.0,
+    "price_out": 40.0
+   }
+  ],
+  "openai/gpt-6.2-astra-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.0,
+    "price_out": 20.0
+   }
+  ],
+  "openai/gpt-6.2-astra": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 8.0,
+    "price_out": 40.0
+   }
+  ],
+  "openai/gpt-6.2-astra:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.0,
+    "price_out": 20.0
+   }
+  ],
+  "openai/gpt-6.2-sol-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-6.2-sol-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "openai/gpt-6.2-sol": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-6.2-sol:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "tencent/hy4-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.035,
+    "price_out": 0.1405
+   }
+  ],
+  "qwen/qwen4-max": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.425,
+    "price_out": 4.275
+   }
+  ],
+  "inclusionai/ling-3.2-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 0.9
+   }
+  ],
+  "google/gemini-4-hydrogen": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 7.5
+   }
+  ],
+  "google/gemini-4-hydrogen:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.75,
+    "price_out": 3.75
+   }
+  ],
+  "baidu/ernie-5.5-flash-preview:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "baidu/ernie-light-dt-1.0-intl": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.13,
+    "price_out": 3.94
+   }
+  ],
+  "google/gemini-4-carbon": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "google/gemini-4-carbon:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "nex-agi/nex-n2.6": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.12,
+    "price_out": 0.4
+   }
+  ],
+  "thinkingmachines/inkling-2-small": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.5
+   }
+  ],
+  "anthropic/claude-fable-5.2": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 8.0,
+    "price_out": 40.0
+   }
+  ],
+  "anthropic/claude-fable-5.2:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.0,
+    "price_out": 20.0
+   }
+  ],
+  "meta/muse-ember": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.5
+   }
+  ],
+  "liquid/lfm-3-1.7b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.08,
+    "price_out": 0.2
+   }
+  ],
+  "liquid/lfm-3-1.7b:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "google/gemini-omni-1.2-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 9.0
+   }
+  ],
+  "kt/midm-k-3.0-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 0.8
+   }
+  ],
+  "google/gemini-omni-1.1-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 9.0
+   }
+  ],
+  "ricursiveai/ripple-65b-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.3
+   }
+  ],
+  "tencent/hy4": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.417,
+    "price_out": 1.2505
+   }
+  ],
+  "motif-technologies/motif-3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 1.2
+   }
+  ],
+  "z-ai/glm-5.3-flashx-legal": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.37,
+    "price_out": 1.25
+   }
+  ],
+  "particle-ai/particle-1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.07,
+    "price_out": 0.5
+   }
+  ],
+  "particle-ai/particle-1:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "openai/gpt-6.1-terra-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "openai/gpt-6.1-terra-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 2.5
+   }
+  ],
+  "openai/gpt-6.1-terra": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "openai/gpt-6.1-terra:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 2.5
+   }
+  ],
+  "moonshotai/kimi-k3.1-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.253,
+    "price_out": 8.8
+   }
+  ],
+  "moonshotai/kimi-k3.1-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.372,
+    "price_out": 5.583
+   }
+  ],
+  "recursive/flint-v1.0:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "minimax/minimax-m3.1-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.6
+   }
+  ],
+  "deepseek/deepseek-v4.1-flash-1017": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.6
+   }
+  ],
+  "deepseek/deepseek-v4.1-flash-1017:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.035,
+    "price_out": 0.149
+   }
+  ],
+  "elorian/glimpse": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.6,
+    "price_out": 3.0
+   }
+  ],
+  "reflection/beam-1.0-501b-a23b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 1.0
+   }
+  ],
+  "prism-ml/ternary-bonsai-2-9b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.08,
+    "price_out": 0.13
+   }
+  ],
+  "moondream/moondream3-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 2.5
+   }
+  ],
+  "moondream/moondream3.1-9b-a2b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 2.5
+   }
+  ],
+  "meta/muse-spark-open": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 4.25
+   }
+  ],
+  "nvidia/nemotron-3.5-super-vl": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.45
+   }
+  ],
+  "nvidia/nemotron-3.5-super-vl:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "liquid/lfm-2.5-24b-a2b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.7
+   }
+  ],
+  "google/gemini-4-argon": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "google/gemini-4-argon:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "scaledown/summarize": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.04,
+    "price_out": 0.0
+   }
+  ],
+  "scaledown/extract": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.04,
+    "price_out": 0.0
+   }
+  ],
+  "meta/muse-wonder": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.0,
+    "price_out": 20.0
+   }
+  ],
+  "stepfun/step-5-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 2.7
+   }
+  ],
+  "anthropic/claude-haiku-5.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.5
+   }
+  ],
+  "anthropic/claude-haiku-5.5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.25
+   }
+  ],
+  "google/gemini-nano-banana-2.1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 7.5
+   }
+  ],
+  "mistralai/mistral-large-4-0": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.7,
+    "price_out": 2.1
+   }
+  ],
+  "inclusionai/ling-3.1-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.225
+   }
+  ],
+  "openai/gpt-6.1-sol-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-6.1-sol-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "openai/gpt-6.1-sol": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-6.1-sol:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "anthropic/claude-sonnet-5.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "anthropic/claude-sonnet-5.5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "perceptron/perceptron-mk1.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 1.5
+   }
+  ],
+  "fireworks/ember-1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 3.0,
+    "price_out": 15.0
+   }
+  ],
+  "z-ai/glm-5.3-prime": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.68,
+    "price_out": 5.28
+   }
+  ],
+  "qwen/qwen3.8-max-prime": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.0,
+    "price_out": 12.0
+   }
+  ],
+  "aion-labs/aion-3.5-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.7,
+    "price_out": 1.4
+   }
+  ],
+  "aion-labs/aion-3.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 3.0,
+    "price_out": 6.0
+   }
+  ],
+  "upstage/solar-mini4": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.2
+   }
+  ],
+  "cohere/command-a-plus": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 1.5
+   }
+  ],
+  "openai/gpt-6-luna-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.5
+   }
+  ],
+  "openai/gpt-6-luna-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.25
+   }
+  ],
+  "openai/gpt-6-luna": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.5
+   }
+  ],
+  "openai/gpt-6-luna:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.25
+   }
+  ],
+  "openai/gpt-6-sol-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-6-sol-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "openai/gpt-6-sol": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-6-sol:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "anthropic/claude-opus-5.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.0,
+    "price_out": 20.0
+   }
+  ],
+  "anthropic/claude-opus-5.5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "xiaomi/mimo-v2.6-pro-ultraspeed": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.35,
+    "price_out": 8.7
+   }
+  ],
+  "xiaomi/mimo-v2.6-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.14,
+    "price_out": 0.28
+   }
+  ],
+  "xiaomi/mimo-v2.6-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.435,
+    "price_out": 0.87
+   }
+  ],
+  "x-ai/grok-4.7": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "x-ai/grok-4.7:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.6,
+    "price_out": 4.8
+   }
+  ],
+  "qwen/qwen3.8-omni-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.47
+   }
+  ],
+  "prism-ml/ternary-bonsai-2-27b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.5
+   }
+  ],
+  "z-ai/glm-5.3-flashx": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.37,
+    "price_out": 1.25
+   }
+  ],
+  "~deepseek/deepseek-pro-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0999,
+    "price_out": 5.0
+   }
+  ],
+  "~deepseek/deepseek-flash-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.036,
+    "price_out": 0.5
+   }
+  ],
+  "inference-net/schematron-v2-turbo": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.03,
+    "price_out": 0.15
+   }
+  ],
+  "inference-net/schematron-v2-small": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.23
+   }
+  ],
+  "~openai/gpt-astra-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 8.0,
+    "price_out": 40.0
+   }
+  ],
+  "~openai/gpt-sol-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "~openai/gpt-terra-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "~openai/gpt-luna-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.5
+   }
+  ],
+  "sakana/fugu-ultra-v2": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 30.0
+   }
+  ],
+  "sakana/fugu-max": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "inclusionai/ling-3.0-flash-vl": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.06,
+    "price_out": 0.18
+   }
+  ],
+  "deepseek/deepseek-v4.1-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.051,
+    "price_out": 0.567
+   }
+  ],
+  "deepseek/deepseek-v4.1-flash:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.15
+   }
+  ],
+  "nex-agi/nex-n2.5-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.025,
+    "price_out": 0.1
+   }
+  ],
+  "nex-agi/nex-n2.5-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.25
+   }
+  ],
+  "openai/gpt-6-astra": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 10.0,
+    "price_out": 50.0
+   }
+  ],
+  "openai/gpt-6-astra:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 25.0
+   }
+  ],
+  "openai/gpt-6-astra-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 10.0,
+    "price_out": 50.0
+   }
+  ],
+  "openai/gpt-6-astra-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 25.0
+   }
+  ],
+  "qwen/qwen3.8-max-0902": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "qwen/qwen3.8-max-0902:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.15,
+    "price_out": 3.45
+   }
+  ],
+  "meta/muse-spark-1.3-contributor": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.2
+   }
+  ],
+  "meta/muse-spark-1.3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 4.25
+   }
+  ],
+  "google/gemini-3.8-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.825,
+    "price_out": 4.125
+   }
+  ],
+  "google/gemini-3.8-flash:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.375,
+    "price_out": 1.875
+   }
+  ],
+  "anthropic/claude-fable-5.1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 10.0,
+    "price_out": 50.0
+   }
+  ],
+  "anthropic/claude-fable-5.1:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 25.0
+   }
+  ],
+  "ibm-granite/granite-4.2-8b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.06,
+    "price_out": 0.15
+   }
+  ],
+  "tencent/hy4-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.834,
+    "price_out": 2.501
+   }
+  ],
+  "~z-ai/glm-flash-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0356,
+    "price_out": 0.0815
+   }
+  ],
+  "qwen/qwen3.8-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.47
+   }
+  ],
+  "z-ai/glm-5.3-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0356,
+    "price_out": 0.0815
+   }
+  ],
+  "z-ai/glm-5.3-flash:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.023,
+    "price_out": 0.068
+   }
+  ],
+  "meta/muse-spark-1.2-contributor": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.2
+   }
+  ],
+  "deepseek/deepseek-v4-flash-vision-exp": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2156,
+    "price_out": 0.6468
+   }
+  ],
+  "tencent/hy-mt2-1.8b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.044,
+    "price_out": 0.177
+   }
+  ],
+  "tencent/hy-mt2-30b-a3b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.074,
+    "price_out": 0.295
+   }
+  ],
+  "~z-ai/glm-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0698,
+    "price_out": 1.32
+   }
+  ],
+  "tencent/hy-mt2-7b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.074,
+    "price_out": 0.295
+   }
+  ],
+  "z-ai/glm-5.3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0699,
+    "price_out": 1.4
+   }
+  ],
+  "z-ai/glm-5.3:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.28,
+    "price_out": 1.249
+   }
+  ],
+  "qwen/qwen3.8-27b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.06,
+    "price_out": 1.96
+   }
+  ],
+  "qwen/qwen3.8-27b:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.16,
+    "price_out": 2.0
+   }
+  ],
+  "google/gemini-3.7-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.75,
+    "price_out": 3.75
+   }
+  ],
+  "google/gemini-3.7-flash:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.375,
+    "price_out": 1.875
+   }
+  ],
+  "bytedance-seed/seed-2-1-turbo": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 2.5
+   }
+  ],
+  "qwen/qwen3.8-2.4t-a95b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "deepseek/deepseek-v4-pro-0813": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0999,
+    "price_out": 5.0
+   }
+  ],
+  "x-ai/grok-4.6": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "x-ai/grok-4.6:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.6,
+    "price_out": 4.8
+   }
+  ],
+  "nvidia/nemotron-3.5-lightning": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.07,
+    "price_out": 0.2
+   }
+  ],
+  "nvidia/nemotron-3.5-lightning:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "sakana/sakana-namazu": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.95,
+    "price_out": 4.0
+   }
+  ],
+  "upstage/solar-pro4": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.6
+   }
+  ],
+  "meta/muse-glimmer-30b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 1.2
+   }
+  ],
+  "meta/muse-glimmer-30b:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.24,
+    "price_out": 0.96
+   }
+  ],
+  "meta/muse-spark-1.2": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 4.25
+   }
+  ],
+  "~deepseek/deepseek-v4-flash-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0456,
+    "price_out": 0.27
+   }
+  ],
+  "deepseek/deepseek-v4-flash-0731": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0456,
+    "price_out": 0.27
+   }
+  ],
+  "deepseek/deepseek-v4-flash-0731:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.048,
+    "price_out": 0.144
+   }
+  ],
+  "thinkingmachines/inkling-small": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.45,
+    "price_out": 1.2
+   }
+  ],
+  "thinkingmachines/inkling-small:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.36,
+    "price_out": 0.96
+   }
+  ],
+  "qwen/qwen3.7-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.03,
+    "price_out": 0.13
+   }
+  ],
+  "anthropic/claude-opus-5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 25.0
+   }
+  ],
+  "anthropic/claude-opus-5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 12.5
+   }
+  ],
+  "inclusionai/ling-3.0-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.021,
+    "price_out": 0.063
+   }
+  ],
+  "google/gemini-3.6-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.75,
+    "price_out": 3.75
+   }
+  ],
+  "google/gemini-3.6-flash:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.375,
+    "price_out": 1.875
+   }
+  ],
+  "google/gemini-3.5-flash-lite": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 2.5
+   }
+  ],
+  "google/gemini-3.5-flash-lite:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 1.25
+   }
+  ],
+  "thinkingmachines/inkling": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 4.05
+   }
+  ],
+  "moonshotai/kimi-k3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.192,
+    "price_out": 16.0
+   }
+  ],
+  "moonshotai/kimi-k3:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.28,
+    "price_out": 11.4
+   }
+  ],
+  "meta/muse-spark-1.1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 4.25
+   }
+  ],
+  "openai/gpt-5.6-luna-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 1.2
+   }
+  ],
+  "openai/gpt-5.6-luna-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.6
+   }
+  ],
+  "openai/gpt-5.6-luna": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 1.2
+   }
+  ],
+  "openai/gpt-5.6-luna:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.6
+   }
+  ],
+  "openai/gpt-5.6-terra-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 12.0
+   }
+  ],
+  "openai/gpt-5.6-terra-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 6.0
+   }
+  ],
+  "openai/gpt-5.6-terra": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 12.0
+   }
+  ],
+  "openai/gpt-5.6-terra:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 6.0
+   }
+  ],
+  "openai/gpt-5.6-sol-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.0,
+    "price_out": 20.0
+   }
+  ],
+  "openai/gpt-5.6-sol-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-5.6-sol": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.0,
+    "price_out": 20.0
+   }
+  ],
+  "openai/gpt-5.6-sol:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "x-ai/grok-4.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "~x-ai/grok-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "aion-labs/aion-3.0-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.7,
+    "price_out": 1.4
+   }
+  ],
+  "aion-labs/aion-3.0": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 3.0,
+    "price_out": 6.0
+   }
+  ],
+  "tencent/hy3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.132,
+    "price_out": 0.528
+   }
+  ],
+  "anthropic/claude-sonnet-5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "anthropic/claude-sonnet-5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "google/gemini-3.1-flash-lite-image": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 1.5
+   }
+  ],
+  "sakana/fugu-ultra": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 30.0
+   }
+  ],
+  "google/gemini-3.1-flash-image": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 3.0
+   }
+  ],
+  "google/gemini-3-pro-image": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 12.0
+   }
+  ],
+  "z-ai/glm-5.2": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.007,
+    "price_out": 6.8
+   }
+  ],
+  "moonshotai/kimi-k2.7-code": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.6,
+    "price_out": 3.0
+   }
+  ],
+  "~anthropic/claude-fable-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 8.0,
+    "price_out": 40.0
+   }
+  ],
+  "anthropic/claude-fable-5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 10.0,
+    "price_out": 50.0
+   }
+  ],
+  "anthropic/claude-fable-5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 25.0
+   }
+  ],
+  "nvidia/nemotron-3-ultra-550b-a55b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 2.15
+   }
+  ],
+  "nvidia/nemotron-3-ultra-550b-a55b:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "qwen/qwen3.7-plus": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.32,
+    "price_out": 1.28
+   }
+  ],
+  "qwen/qwen3.7-plus:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.23,
+    "price_out": 0.92
+   }
+  ],
+  "minimax/minimax-m3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 1.2
+   }
+  ],
+  "minimax/minimax-m3:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.224,
+    "price_out": 0.88
+   }
+  ],
+  "stepfun/step-3.7-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 1.15
+   }
+  ],
+  "anthropic/claude-opus-4.8": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 25.0
+   }
+  ],
+  "anthropic/claude-opus-4.8:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 12.5
+   }
+  ],
+  "qwen/qwen3.7-max": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.475,
+    "price_out": 4.425
+   }
+  ],
+  "google/gemini-3.5-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 9.0
+   }
+  ],
+  "google/gemini-3.5-flash:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.75,
+    "price_out": 4.5
+   }
+  ],
+  "perceptron/perceptron-mk1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 1.5
+   }
+  ],
+  "google/gemini-3.1-flash-lite": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 1.5
+   }
+  ],
+  "google/gemini-3.1-flash-lite:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.125,
+    "price_out": 0.75
+   }
+  ],
+  "openai/gpt-chat-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 30.0
+   }
+  ],
+  "x-ai/grok-4.3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 2.5
+   }
+  ],
+  "x-ai/grok-4.3:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 2.0
+   }
+  ],
+  "mistralai/mistral-medium-3-5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 7.5
+   }
+  ],
+  "mistralai/mistral-medium-3-5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.75,
+    "price_out": 3.75
+   }
+  ],
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "~anthropic/claude-haiku-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.5
+   }
+  ],
+  "~openai/gpt-mini-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.75,
+    "price_out": 4.5
+   }
+  ],
+  "~google/gemini-pro-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "~moonshotai/kimi-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1453,
+    "price_out": 12.2894
+   }
+  ],
+  "~google/gemini-flash-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 7.5
+   }
+  ],
+  "~anthropic/claude-sonnet-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 10.0
+   }
+  ],
+  "qwen/qwen3.5-plus-20260420": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 1.8
+   }
+  ],
+  "qwen/qwen3.6-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1875,
+    "price_out": 1.125
+   }
+  ],
+  "qwen/qwen3.6-35b-a3b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.89
+   }
+  ],
+  "qwen/qwen3.6-27b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.32,
+    "price_out": 3.2
+   }
+  ],
+  "openai/gpt-5.5-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 30.0,
+    "price_out": 180.0
+   }
+  ],
+  "openai/gpt-5.5-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 15.0,
+    "price_out": 90.0
+   }
+  ],
+  "openai/gpt-5.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 30.0
+   }
+  ],
+  "openai/gpt-5.5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 15.0
+   }
+  ],
+  "deepseek/deepseek-v4-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.888188,
+    "price_out": 1.5069
+   }
+  ],
+  "deepseek/deepseek-v4-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.09,
+    "price_out": 0.18
+   }
+  ],
+  "openai/gpt-5.4-image-2": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 8.0,
+    "price_out": 15.0
+   }
+  ],
+  "~anthropic/claude-opus-latest": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 4.0,
+    "price_out": 20.0
+   }
+  ],
+  "moonshotai/kimi-k2.6": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.65,
+    "price_out": 3.41
+   }
+  ],
+  "anthropic/claude-opus-4.7": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 25.0
+   }
+  ],
+  "anthropic/claude-opus-4.7:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 12.5
+   }
+  ],
+  "z-ai/glm-5.1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.4,
+    "price_out": 4.4
+   }
+  ],
+  "google/gemma-4-26b-a4b-it": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.09,
+    "price_out": 0.3
+   }
+  ],
+  "google/gemma-4-26b-a4b-it:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "google/gemma-4-31b-it": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 0.4
+   }
+  ],
+  "google/gemma-4-31b-it:free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "qwen/qwen3.6-plus": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.325,
+    "price_out": 1.95
+   }
+  ],
+  "z-ai/glm-5v-turbo": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.2,
+    "price_out": 4.0
+   }
+  ],
+  "x-ai/grok-4.20-multi-agent": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 2.5
+   }
+  ],
+  "x-ai/grok-4.20": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 2.5
+   }
+  ],
+  "google/lyria-3-pro-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "google/lyria-3-clip-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "rekaai/reka-edge": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.1
+   }
+  ],
+  "minimax/minimax-m2.7": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.6,
+    "price_out": 1.8
+   }
+  ],
+  "openai/gpt-5.4-nano": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 1.25
+   }
+  ],
+  "openai/gpt-5.4-nano:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.625
+   }
+  ],
+  "openai/gpt-5.4-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.75,
+    "price_out": 4.5
+   }
+  ],
+  "openai/gpt-5.4-mini:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.375,
+    "price_out": 2.25
+   }
+  ],
+  "mistralai/mistral-small-2603": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.6
+   }
+  ],
+  "mistralai/mistral-small-2603:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.3
+   }
+  ],
+  "z-ai/glm-5-turbo": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.2,
+    "price_out": 4.0
+   }
+  ],
+  "nvidia/nemotron-3-super-120b-a12b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.4
+   }
+  ],
+  "bytedance-seed/seed-2.0-lite": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 2.0
+   }
+  ],
+  "qwen/qwen3.5-9b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.085,
+    "price_out": 0.125
+   }
+  ],
+  "openai/gpt-5.4-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 30.0,
+    "price_out": 180.0
+   }
+  ],
+  "openai/gpt-5.4-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 15.0,
+    "price_out": 90.0
+   }
+  ],
+  "openai/gpt-5.4": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 15.0
+   }
+  ],
+  "openai/gpt-5.4:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 7.5
+   }
+  ],
+  "google/gemini-3.1-flash-lite-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 1.5
+   }
+  ],
+  "bytedance-seed/seed-2.0-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.4
+   }
+  ],
+  "google/gemini-3.1-flash-image-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 3.0
+   }
+  ],
+  "qwen/qwen3.5-35b-a3b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.14,
+    "price_out": 1.0
+   }
+  ],
+  "qwen/qwen3.5-27b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.26,
+    "price_out": 2.6
+   }
+  ],
+  "qwen/qwen3.5-122b-a10b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.26,
+    "price_out": 2.08
+   }
+  ],
+  "qwen/qwen3.5-flash-02-23": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.065,
+    "price_out": 0.26
+   }
+  ],
+  "google/gemini-3.1-pro-preview-customtools": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 12.0
+   }
+  ],
+  "openai/gpt-5.3-codex": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.75,
+    "price_out": 14.0
+   }
+  ],
+  "aion-labs/aion-2.0": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.8,
+    "price_out": 1.6
+   }
+  ],
+  "google/gemini-3.1-pro-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 12.0
+   }
+  ],
+  "google/gemini-3.1-pro-preview:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 6.0
+   }
+  ],
+  "anthropic/claude-sonnet-4.6": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 3.0,
+    "price_out": 15.0
+   }
+  ],
+  "anthropic/claude-sonnet-4.6:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 7.5
+   }
+  ],
+  "qwen/qwen3.5-plus-02-15": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.26,
+    "price_out": 1.56
+   }
+  ],
+  "qwen/qwen3.5-397b-a17b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 3.6
+   }
+  ],
+  "minimax/minimax-m2.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 1.2
+   }
+  ],
+  "z-ai/glm-5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 3.2
+   }
+  ],
+  "anthropic/claude-opus-4.6": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 25.0
+   }
+  ],
+  "anthropic/claude-opus-4.6:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 12.5
+   }
+  ],
+  "qwen/qwen3-coder-next": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.12,
+    "price_out": 0.8
+   }
+  ],
+  "moonshotai/kimi-k2.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.6,
+    "price_out": 3.0
+   }
+  ],
+  "writer/palmyra-x5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.6,
+    "price_out": 6.0
+   }
+  ],
+  "openai/gpt-audio": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-audio-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.6,
+    "price_out": 2.4
+   }
+  ],
+  "z-ai/glm-4.7-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0605,
+    "price_out": 0.4
+   }
+  ],
+  "openai/gpt-5.2-codex": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.75,
+    "price_out": 14.0
+   }
+  ],
+  "z-ai/glm-4.7": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.4,
+    "price_out": 1.75
+   }
+  ],
+  "google/gemini-3-flash-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 3.0
+   }
+  ],
+  "google/gemini-3-flash-preview:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 1.5
+   }
+  ],
+  "nvidia/nemotron-3-nano-30b-a3b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.06,
+    "price_out": 0.24
+   }
+  ],
+  "openai/gpt-5.2-chat": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.75,
+    "price_out": 14.0
+   }
+  ],
+  "openai/gpt-5.2-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 21.0,
+    "price_out": 168.0
+   }
+  ],
+  "openai/gpt-5.2-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 10.5,
+    "price_out": 84.0
+   }
+  ],
+  "openai/gpt-5.2": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.75,
+    "price_out": 14.0
+   }
+  ],
+  "openai/gpt-5.2:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.875,
+    "price_out": 7.0
+   }
+  ],
+  "mistralai/devstral-2512": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.4,
+    "price_out": 2.0
+   }
+  ],
+  "relace/relace-search": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 3.0
+   }
+  ],
+  "z-ai/glm-4.6v": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 0.9
+   }
+  ],
+  "openai/gpt-5.1-codex-max": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 10.0
+   }
+  ],
+  "amazon/nova-2-lite-v1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 2.5
+   }
+  ],
+  "mistralai/ministral-14b-2512": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 0.2
+   }
+  ],
+  "mistralai/ministral-8b-2512": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.15
+   }
+  ],
+  "mistralai/ministral-8b-2512:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.075
+   }
+  ],
+  "mistralai/ministral-3b-2512": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.1
+   }
+  ],
+  "mistralai/mistral-large-2512": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 1.5
+   }
+  ],
+  "mistralai/mistral-large-2512:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 0.75
+   }
+  ],
+  "deepseek/deepseek-v3.2": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.26,
+    "price_out": 0.38
+   }
+  ],
+  "anthropic/claude-opus-4.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 25.0
+   }
+  ],
+  "anthropic/claude-opus-4.5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 12.5
+   }
+  ],
+  "google/gemini-3-pro-image-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 12.0
+   }
+  ],
+  "openai/gpt-5.1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-5.1:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.625,
+    "price_out": 5.0
+   }
+  ],
+  "openai/gpt-5.1-codex": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-5.1-codex-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 2.0
+   }
+  ],
+  "amazon/nova-premier-v1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 12.5
+   }
+  ],
+  "perplexity/sonar-pro-search": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 3.0,
+    "price_out": 15.0
+   }
+  ],
+  "mistralai/voxtral-small-24b-2507": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.3
+   }
+  ],
+  "openai/gpt-oss-safeguard-20b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.3
+   }
+  ],
+  "openai/gpt-5-image-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 2.0
+   }
+  ],
+  "anthropic/claude-haiku-4.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 5.0
+   }
+  ],
+  "anthropic/claude-haiku-4.5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 2.5
+   }
+  ],
+  "qwen/qwen3-vl-8b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 0.75
+   }
+  ],
+  "openai/gpt-5-image": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 10.0,
+    "price_out": 10.0
+   }
+  ],
+  "google/gemini-2.5-flash-image": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 2.5
+   }
+  ],
+  "qwen/qwen3-vl-30b-a3b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.6
+   }
+  ],
+  "openai/gpt-5-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 15.0,
+    "price_out": 120.0
+   }
+  ],
+  "openai/gpt-5-pro:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 7.5,
+    "price_out": 60.0
+   }
+  ],
+  "z-ai/glm-4.6": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 2.0
+   }
+  ],
+  "anthropic/claude-sonnet-4.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 3.0,
+    "price_out": 15.0
+   }
+  ],
+  "anthropic/claude-sonnet-4.5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.5,
+    "price_out": 7.5
+   }
+  ],
+  "deepseek/deepseek-v3.2-exp": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.27,
+    "price_out": 0.41
+   }
+  ],
+  "thedrummer/cydonia-24b-v4.1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 0.5
+   }
+  ],
+  "relace/relace-apply-3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.85,
+    "price_out": 1.25
+   }
+  ],
+  "qwen/qwen3-vl-235b-a22b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.21,
+    "price_out": 1.9
+   }
+  ],
+  "deepseek/deepseek-v3.1-terminus": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.27,
+    "price_out": 1.0
+   }
+  ],
+  "qwen/qwen3-coder-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.195,
+    "price_out": 0.975
+   }
+  ],
+  "qwen/qwen3-next-80b-a3b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 1.1
+   }
+  ],
+  "moonshotai/kimi-k2-0905": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.6,
+    "price_out": 2.5
+   }
+  ],
+  "nousresearch/hermes-4-405b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 3.0
+   }
+  ],
+  "deepseek/deepseek-chat-v3.1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 0.95
+   }
+  ],
+  "z-ai/glm-4.5v": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.6,
+    "price_out": 1.8
+   }
+  ],
+  "openai/gpt-5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-5:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.625,
+    "price_out": 5.0
+   }
+  ],
+  "openai/gpt-5-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 2.0
+   }
+  ],
+  "openai/gpt-5-mini:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.125,
+    "price_out": 1.0
+   }
+  ],
+  "openai/gpt-5-nano": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.4
+   }
+  ],
+  "openai/gpt-5-nano:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.025,
+    "price_out": 0.2
+   }
+  ],
+  "openai/gpt-oss-120b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.25
+   }
+  ],
+  "openai/gpt-oss-120b:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0296,
+    "price_out": 0.136
+   }
+  ],
+  "openai/gpt-oss-20b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.3
+   }
+  ],
+  "openai/gpt-oss-20b:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.024,
+    "price_out": 0.112
+   }
+  ],
+  "anthropic/claude-opus-4.1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 15.0,
+    "price_out": 75.0
+   }
+  ],
+  "anthropic/claude-opus-4.1:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 7.5,
+    "price_out": 37.5
+   }
+  ],
+  "mistralai/codestral-2508": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 0.9
+   }
+  ],
+  "mistralai/codestral-2508:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.45
+   }
+  ],
+  "qwen/qwen3-coder-30b-a3b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.07,
+    "price_out": 0.28
+   }
+  ],
+  "qwen/qwen3-30b-a3b-instruct-2507": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.3
+   }
+  ],
+  "z-ai/glm-4.5": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.6,
+    "price_out": 2.2
+   }
+  ],
+  "z-ai/glm-4.5-air": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 1.1
+   }
+  ],
+  "qwen/qwen3-coder": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 1.0
+   }
+  ],
+  "bytedance/ui-tars-1.5-7b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.2
+   }
+  ],
+  "google/gemini-2.5-flash-lite": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.4
+   }
+  ],
+  "qwen/qwen3-235b-a22b-2507": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.14,
+    "price_out": 0.8
+   }
+  ],
+  "cognitivecomputations/dolphin-mistral-24b-venice-edition": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 0.9
+   }
+  ],
+  "tngtech/deepseek-r1t2-chimera": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 2.625
+   }
+  ],
+  "morph/morph-v3-large": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.9,
+    "price_out": 1.9
+   }
+  ],
+  "morph/morph-v3-large:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.45,
+    "price_out": 0.95
+   }
+  ],
+  "morph/morph-v3-fast": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.8,
+    "price_out": 1.2
+   }
+  ],
+  "morph/morph-v3-fast:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.4,
+    "price_out": 0.6
+   }
+  ],
+  "mistralai/mistral-small-3.2-24b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.2
+   }
+  ],
+  "google/gemini-2.5-flash": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 2.5
+   }
+  ],
+  "google/gemini-2.5-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 10.0
+   }
+  ],
+  "openai/o3-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 20.0,
+    "price_out": 80.0
+   }
+  ],
+  "google/gemini-2.5-pro-preview": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 10.0
+   }
+  ],
+  "deepseek/deepseek-r1-0528": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.5,
+    "price_out": 2.18
+   }
+  ],
+  "meta-llama/llama-guard-4-12b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.18,
+    "price_out": 0.18
+   }
+  ],
+  "qwen/qwen3-30b-a3b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.12,
+    "price_out": 0.5
+   }
+  ],
+  "qwen/qwen3-14b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.12,
+    "price_out": 0.24
+   }
+  ],
+  "qwen/qwen3-32b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.08,
+    "price_out": 0.28
+   }
+  ],
+  "openai/o3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 8.0
+   }
+  ],
+  "openai/o3:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 4.0
+   }
+  ],
+  "openai/o4-mini:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.55,
+    "price_out": 2.2
+   }
+  ],
+  "openai/gpt-4.1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 8.0
+   }
+  ],
+  "openai/gpt-4.1:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 4.0
+   }
+  ],
+  "openai/gpt-4.1-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.4,
+    "price_out": 1.6
+   }
+  ],
+  "openai/gpt-4.1-mini:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 0.8
+   }
+  ],
+  "openai/gpt-4.1-nano": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.4
+   }
+  ],
+  "openai/gpt-4.1-nano:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.2
+   }
+  ],
+  "meta-llama/llama-4-maverick": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.35,
+    "price_out": 1.0
+   }
+  ],
+  "meta-llama/llama-4-scout": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.3
+   }
+  ],
+  "deepseek/deepseek-chat-v3-0324": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.25,
+    "price_out": 1.0
+   }
+  ],
+  "mistralai/mistral-small-3.1-24b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.351,
+    "price_out": 0.555
+   }
+  ],
+  "google/gemma-3-4b-it": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.04,
+    "price_out": 0.05
+   }
+  ],
+  "google/gemma-3-12b-it": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.15
+   }
+  ],
+  "cohere/command-a": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 10.0
+   }
+  ],
+  "rekaai/reka-flash-3": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.1,
+    "price_out": 0.2
+   }
+  ],
+  "google/gemma-3-27b-it": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.08,
+    "price_out": 0.16
+   }
+  ],
+  "thedrummer/skyfall-36b-v2": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.55,
+    "price_out": 0.8
+   }
+  ],
+  "perplexity/sonar-reasoning-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 8.0
+   }
+  ],
+  "perplexity/sonar-pro": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 3.0,
+    "price_out": 15.0
+   }
+  ],
+  "perplexity/sonar-deep-research": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 8.0
+   }
+  ],
+  "mistralai/mistral-saba": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2,
+    "price_out": 0.6
+   }
+  ],
+  "aion-labs/aion-rp-llama-3.1-8b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.8,
+    "price_out": 1.6
+   }
+  ],
+  "qwen/qwen2.5-vl-72b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.8,
+    "price_out": 1.0
+   }
+  ],
+  "qwen/qwen-plus": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.26,
+    "price_out": 0.78
+   }
+  ],
+  "openai/o3-mini:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.55,
+    "price_out": 2.2
+   }
+  ],
+  "mistralai/mistral-small-24b-instruct-2501": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.08
+   }
+  ],
+  "perplexity/sonar": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 1.0
+   }
+  ],
+  "microsoft/phi-4": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.07,
+    "price_out": 0.14
+   }
+  ],
+  "deepseek/deepseek-chat": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.2574,
+    "price_out": 1.0287
+   }
+  ],
+  "cohere/command-r7b-12-2024": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0375,
+    "price_out": 0.15
+   }
+  ],
+  "meta-llama/llama-3.3-70b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.59,
+    "price_out": 0.79
+   }
+  ],
+  "amazon/nova-lite-v1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.06,
+    "price_out": 0.24
+   }
+  ],
+  "amazon/nova-micro-v1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.035,
+    "price_out": 0.14
+   }
+  ],
+  "amazon/nova-pro-v1": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.8,
+    "price_out": 3.2
+   }
+  ],
+  "openai/gpt-4o-2024-11-20": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 10.0
+   }
+  ],
+  "mistralai/mistral-large-2407": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "qwen/qwen-2.5-coder-32b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.66,
+    "price_out": 1.0
+   }
+  ],
+  "thedrummer/unslopnemo-12b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.4,
+    "price_out": 0.4
+   }
+  ],
+  "anthracite-org/magnum-v4-72b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 5.0
+   }
+  ],
+  "meta-llama/llama-3.2-3b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.33
+   }
+  ],
+  "qwen/qwen-2.5-72b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.36,
+    "price_out": 0.4
+   }
+  ],
+  "cohere/command-r-08-2024": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.6
+   }
+  ],
+  "cohere/command-r-plus-08-2024": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 10.0
+   }
+  ],
+  "sao10k/l3.1-euryale-70b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.85,
+    "price_out": 0.85
+   }
+  ],
+  "sao10k/l3-lunaris-8b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.04,
+    "price_out": 0.05
+   }
+  ],
+  "openai/gpt-4o-2024-08-06": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 10.0
+   }
+  ],
+  "meta-llama/llama-3.1-70b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.72,
+    "price_out": 0.72
+   }
+  ],
+  "meta-llama/llama-3.1-8b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.05,
+    "price_out": 0.08
+   }
+  ],
+  "mistralai/mistral-nemo": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.029,
+    "price_out": 0.03
+   }
+  ],
+  "openai/gpt-4o-mini": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.6
+   }
+  ],
+  "openai/gpt-4o-mini-2024-07-18": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.15,
+    "price_out": 0.6
+   }
+  ],
+  "openai/gpt-4o-mini:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.075,
+    "price_out": 0.3
+   }
+  ],
+  "google/gemma-2-27b-it": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.65,
+    "price_out": 0.65
+   }
+  ],
+  "openai/gpt-4o": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.5,
+    "price_out": 10.0
+   }
+  ],
+  "openai/gpt-4o-2024-05-13": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 15.0
+   }
+  ],
+  "openai/gpt-4o:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.25,
+    "price_out": 5.0
+   }
+  ],
+  "mistralai/mixtral-8x22b-instruct": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "openai/gpt-4-turbo:batch": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 5.0,
+    "price_out": 15.0
+   }
+  ],
+  "mistralai/mistral-large": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 2.0,
+    "price_out": 6.0
+   }
+  ],
+  "openai/gpt-3.5-turbo-0613": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 1.0,
+    "price_out": 2.0
+   }
+  ],
+  "openai/gpt-3.5-turbo-16k": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 3.0,
+    "price_out": 4.0
+   }
+  ],
+  "mancer/weaver": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 0.5
+   }
+  ],
+  "undi95/remm-slerp-l2-13b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 0.5
+   }
+  ],
+  "gryphe/mythomax-l2-13b": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.3,
+    "price_out": 0.5
+   }
+  ],
+  "openai/gpt-4": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 30.0,
+    "price_out": 60.0
+   }
+  ],
+  "openrouter/free": [
+   {
+    "date": "2026-11-30T11:14:32Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ]
+ }
+}

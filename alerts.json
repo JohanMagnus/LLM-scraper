@@ -1,0 +1,75 @@
+{
+ "generated_at": "2026-11-30T11:14:32Z",
+ "alerts": [
+  {
+   "id": "2c6cff39fd2de4ba",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: thinkingmachines/Inkling-2-Mini",
+   "message": "6829 likes och 241735 nedladdningar, skapad 2026-11-17.",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+   "triggered_at": "2026-11-30T11:14:32Z",
+   "emailed": true
+  },
+  {
+   "id": "0bc66ddcd1dc644e",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "message": "915 likes och 659285 nedladdningar, skapad 2026-11-24.",
+   "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "triggered_at": "2026-11-30T11:14:32Z",
+   "emailed": true
+  },
+  {
+   "id": "25cfac7477ee35c5",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: unsloth/Inkling-2-Mini-GGUF",
+   "message": "1770 likes och 4246128 nedladdningar, skapad 2026-11-20.",
+   "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+   "triggered_at": "2026-11-30T11:14:32Z",
+   "emailed": true
+  },
+  {
+   "id": "ac42ff905aa16c14",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "message": "1179 likes och 1626620 nedladdningar, skapad 2026-11-20.",
+   "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "triggered_at": "2026-11-30T11:14:32Z",
+   "emailed": true
+  },
+  {
+   "id": "ca1f5a7daa00e4ac",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: sensenova/SenseNova-Loop-9B",
+   "message": "893 likes och 5268 nedladdningar, skapad 2026-11-17.",
+   "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B",
+   "triggered_at": "2026-11-30T11:14:32Z",
+   "emailed": true
+  },
+  {
+   "id": "48789c03af78ee72",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: tencent/Hy4-flash",
+   "message": "825 likes och 15579 nedladdningar, skapad 2026-11-17.",
+   "url": "https://huggingface.co/tencent/Hy4-flash",
+   "triggered_at": "2026-11-30T11:14:32Z",
+   "emailed": true
+  },
+  {
+   "id": "8a077c736d6e5708",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: XingChen-AGI/Xing4.1-Preview",
+   "message": "1009 likes och 11768 nedladdningar, skapad 2026-11-25.",
+   "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+   "triggered_at": "2026-11-30T11:14:32Z",
+   "emailed": true
+  }
+ ]
+}

@@ -1,6 +1,116 @@
 {
- "generated_at": "2026-11-30T11:14:32Z",
+ "generated_at": "2026-12-01T02:17:12Z",
  "alerts": [
+  {
+   "id": "c3caea3520cf16d6",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Tencent: Hy4 flash",
+   "message": "Inpris $0.035 → $0.07, utpris $0.1405 → $0.281 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/tencent/hy4-flash",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "a82bb1e9fea7700a",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1017",
+   "message": "Inpris $0.15 → $0.02, utpris $0.6 → $0.2 per miljon tokens (87 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "8df44353d42b8926",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Reflection: Beam 1.0 501B A23B",
+   "message": "Inpris $0.3 → $0.25, utpris $1 → $1 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "a65953169ae5b404",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Flash Latest",
+   "message": "Inpris $0.036 → $0.02, utpris $0.5 → $0.2 per miljon tokens (60 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "f9327d35290b755a",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0813",
+   "message": "Inpris $0.0999 → $0.111, utpris $5 → $4.3 per miljon tokens (14 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "ddd5f2f3f989d1cc",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.2",
+   "message": "Inpris $0.007 → $0.007, utpris $6.8 → $5.8 per miljon tokens (15 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.2",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "c72fff20cb94408f",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MoonshotAI: Kimi K2.7 Code",
+   "message": "Inpris $0.6 → $0.63, utpris $3 → $3.5 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/moonshotai/kimi-k2.7-code",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "0985258ca296bd6e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B ",
+   "message": "Inpris $0.09 → $0.0765, utpris $0.3 → $0.255 per miljon tokens (15 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "27682568c1b8c71f",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 3 27B",
+   "message": "Inpris $0.08 → $0.08, utpris $0.16 → $0.45 per miljon tokens (181 %).",
+   "url": "https://openrouter.ai/google/gemma-3-27b-it",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "d082b9d3433b6973",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Mistral: Introducing Mistral Multimodal Embed",
+   "message": "Matchar nyckelordet \"Mistral\". Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
+  {
+   "id": "3cd9d68f8bfbae5b",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: baidu/ERNIE-5.5-Flash-Preview",
+   "message": "508 likes och 5959 nedladdningar, skapad 2026-11-23.",
+   "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+   "triggered_at": "2026-12-01T02:17:12Z",
+   "emailed": false
+  },
   {
    "id": "2c6cff39fd2de4ba",
    "rule": "Trendar på Hugging Face",

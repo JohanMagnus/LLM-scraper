@@ -1,6 +1,60 @@
 {
- "generated_at": "2026-11-30T11:14:32Z",
+ "generated_at": "2026-12-01T02:17:12Z",
  "posts": [
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "provider": "Google",
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "published": "2026-11-30T17:00:00Z",
+   "first_seen": "2026-12-01T02:17:12Z",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+  },
+  {
+   "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "provider": "Google",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "published": "2026-11-30T15:00:00Z",
+   "first_seen": "2026-12-01T02:17:12Z",
+   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+  },
+  {
+   "id": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "provider": "Mistral",
+   "title": "Introducing Mistral Multimodal Embed",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "published": "2026-11-30T12:00:18Z",
+   "first_seen": "2026-12-01T02:17:12Z",
+   "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/netomi-2026",
+   "provider": "OpenAI",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "published": "2026-11-30T08:00:00Z",
+   "first_seen": "2026-12-01T02:17:12Z",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+  },
+  {
+   "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "provider": "OpenAI",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T02:17:12Z",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "provider": "OpenAI",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "published": "2026-11-30T00:00:00Z",
+   "first_seen": "2026-12-01T02:17:12Z",
+   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+  },
   {
    "id": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
    "provider": "Google",
@@ -47,15 +101,6 @@
    "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
   },
   {
-   "id": "https://openai.com/business/customer-stories/ifood",
-   "provider": "OpenAI",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
-   "published": "2026-11-24T00:00:00Z",
-   "first_seen": "2026-11-30T11:14:32Z",
-   "summary": ""
-  },
-  {
    "id": "https://openai.com/business/customer-stories/clay-plugins-openai",
    "provider": "OpenAI",
    "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -63,6 +108,15 @@
    "published": "2026-11-24T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/ifood",
+   "provider": "OpenAI",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "published": "2026-11-24T00:00:00Z",
+   "first_seen": "2026-11-30T11:14:32Z",
+   "summary": ""
   },
   {
    "id": "https://openai.com/index/introducing-shirudo",
@@ -182,15 +236,6 @@
    "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast."
   },
   {
-   "id": "https://openai.com/business/learn/pr-scans-demo",
-   "provider": "OpenAI",
-   "title": "See PR scans in action",
-   "url": "https://openai.com/business/learn/pr-scans-demo",
-   "published": "2026-11-19T00:00:00Z",
-   "first_seen": "2026-11-30T11:14:32Z",
-   "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
-  },
-  {
    "id": "https://openai.com/business/learn/deploying-daybreak-red",
    "provider": "OpenAI",
    "title": "Deploying Daybreak Red",
@@ -200,13 +245,13 @@
    "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring."
   },
   {
-   "id": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "id": "https://openai.com/business/learn/pr-scans-demo",
    "provider": "OpenAI",
-   "title": "Explore the Codex Security Plugin",
-   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "title": "See PR scans in action",
+   "url": "https://openai.com/business/learn/pr-scans-demo",
    "published": "2026-11-19T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
-   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
+   "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
   },
   {
    "id": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
@@ -216,6 +261,15 @@
    "published": "2026-11-19T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
    "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started."
+  },
+  {
+   "id": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "provider": "OpenAI",
+   "title": "Explore the Codex Security Plugin",
+   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "published": "2026-11-19T00:00:00Z",
+   "first_seen": "2026-11-30T11:14:32Z",
+   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
   },
   {
    "id": "https://deepmind.google/blog/introducing-gemini-4-neon/",

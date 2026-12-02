@@ -1,6 +1,246 @@
 {
- "generated_at": "2026-12-01T02:17:12Z",
+ "generated_at": "2026-12-02T02:44:06Z",
  "alerts": [
+  {
+   "id": "9a5294f850c558ce",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemini Carbon Latest",
+   "message": "Inpris $2 → $4, utpris $10 → $20 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "3665f821ae84367d",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemini 4 Carbon",
+   "message": "Inpris $2 → $4, utpris $10 → $20 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/google/gemini-4-carbon",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "16b00a0860fc6ce8",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemini 4 Carbon (batch)",
+   "message": "Inpris $1 → $2, utpris $5 → $10 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/google/gemini-4-carbon:batch",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "542194787eab0f5e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemini 4 Argon",
+   "message": "Inpris $2 → $4, utpris $10 → $20 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/google/gemini-4-argon",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "c2648cccb1c83fb1",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemini 4 Argon (batch)",
+   "message": "Inpris $1 → $2, utpris $5 → $10 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/google/gemini-4-argon:batch",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "7859aa294708485c",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Pro Latest",
+   "message": "Inpris $0.0999 → $0.0999, utpris $5 → $4.4 per miljon tokens (12 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "f82a286bcd5d9a29",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.3 Flash",
+   "message": "Inpris $0.0356 → $0.15, utpris $0.0815 → $0.5 per miljon tokens (513 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "415f19f0c18d47cc",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: NVIDIA: Nemotron 3.5 Lightning",
+   "message": "Inpris $0.07 → $0.05, utpris $0.2 → $0.16 per miljon tokens (29 %).",
+   "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "c07707c1ce37cc51",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: OpenAI: GPT-5.6 Sol Pro",
+   "message": "Inpris $4 → $5, utpris $20 → $30 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/openai/gpt-5.6-sol-pro",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "f0cfa659a40302e0",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: OpenAI: GPT-5.6 Sol Pro (batch)",
+   "message": "Inpris $2 → $2.5, utpris $10 → $15 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/openai/gpt-5.6-sol-pro:batch",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "6f0bb176698498ed",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: OpenAI: GPT-5.6 Sol",
+   "message": "Inpris $4 → $5, utpris $20 → $30 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/openai/gpt-5.6-sol",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "90208262281e27df",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: OpenAI: GPT-5.6 Sol (batch)",
+   "message": "Inpris $2 → $2.5, utpris $10 → $15 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/openai/gpt-5.6-sol:batch",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "abba3263a56ed512",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemini Pro Latest",
+   "message": "Inpris $2 → $4, utpris $10 → $20 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/~google/gemini-pro-latest",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "1afe809a44cc2cfe",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.6 27B",
+   "message": "Inpris $0.32 → $0.25, utpris $3.2 → $2 per miljon tokens (38 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.6-27b",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "635f5bfe501bc69f",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Flash 0423",
+   "message": "Inpris $0.09 → $0.12, utpris $0.18 → $0.17 per miljon tokens (33 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-flash",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "af41ec30c498fc6d",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: OpenAI: gpt-oss-safeguard-20b",
+   "message": "Inpris $0.075 → $0.17, utpris $0.3 → $0.36 per miljon tokens (127 %).",
+   "url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "197aab09e1bc2cad",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: OpenAI: gpt-oss-120b",
+   "message": "Inpris $0.05 → $0.03, utpris $0.25 → $0.187 per miljon tokens (40 %).",
+   "url": "https://openrouter.ai/openai/gpt-oss-120b",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "31c99b1512a15013",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: OpenAI: gpt-oss-20b",
+   "message": "Inpris $0.075 → $0.17, utpris $0.3 → $0.36 per miljon tokens (127 %).",
+   "url": "https://openrouter.ai/openai/gpt-oss-20b",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "2c375c5a9ad550fc",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 3 4B",
+   "message": "Inpris $0.04 → $0.05, utpris $0.05 → $0.1 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/google/gemma-3-4b-it",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "4305da66bac4c001",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: baidu/Unlimited-SVG",
+   "message": "836 likes och 206 nedladdningar, skapad 2026-11-25.",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "84d3bcccdeb92791",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: Amazon-FMR/Ergo",
+   "message": "747 likes och 41 nedladdningar, skapad 2026-11-23.",
+   "url": "https://huggingface.co/Amazon-FMR/Ergo",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "0e3779eed32faf29",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "message": "547 likes och 201798 nedladdningar, skapad 2026-11-26.",
+   "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "4f3f66b23733de40",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: orcarouter/Inkling-2-Mini-abliterated-GGUF",
+   "message": "509 likes och 30850 nedladdningar, skapad 2026-11-23.",
+   "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
+  {
+   "id": "fe273eed82a677f8",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: InfiX-ai/InfiX-V1-base",
+   "message": "1036 likes och 1419 nedladdningar, skapad 2026-11-20.",
+   "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
+   "triggered_at": "2026-12-02T02:44:06Z",
+   "emailed": false
+  },
   {
    "id": "c3caea3520cf16d6",
    "rule": "Prisändring över 10 %",

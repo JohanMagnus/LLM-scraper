@@ -1,6 +1,42 @@
 {
- "generated_at": "2026-12-01T02:17:12Z",
+ "generated_at": "2026-12-02T02:44:06Z",
  "posts": [
+  {
+   "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "provider": "Google DeepMind",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "published": "2026-12-01T17:01:46Z",
+   "first_seen": "2026-12-02T02:44:06Z",
+   "summary": ""
+  },
+  {
+   "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "provider": "Google DeepMind",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "published": "2026-12-01T16:58:29Z",
+   "first_seen": "2026-12-02T02:44:06Z",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+  },
+  {
+   "id": "https://openai.com/index/openai-aws-reinvent-2026",
+   "provider": "OpenAI",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "published": "2026-12-01T16:30:00Z",
+   "first_seen": "2026-12-02T02:44:06Z",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+  },
+  {
+   "id": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+   "provider": "Mistral",
+   "title": "Voxtral Transcribe 3: Under the hood.",
+   "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+   "published": "2026-12-01T12:00:23Z",
+   "first_seen": "2026-12-02T02:44:06Z",
+   "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience."
+  },
   {
    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
    "provider": "Google",
@@ -254,15 +290,6 @@
    "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
   },
   {
-   "id": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-   "provider": "OpenAI",
-   "title": "Get started with Daybreak Blue",
-   "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-   "published": "2026-11-19T00:00:00Z",
-   "first_seen": "2026-11-30T11:14:32Z",
-   "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started."
-  },
-  {
    "id": "https://openai.com/business/learn/codex-security-plugin-demo",
    "provider": "OpenAI",
    "title": "Explore the Codex Security Plugin",
@@ -270,6 +297,15 @@
    "published": "2026-11-19T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
    "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
+  },
+  {
+   "id": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+   "provider": "OpenAI",
+   "title": "Get started with Daybreak Blue",
+   "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+   "published": "2026-11-19T00:00:00Z",
+   "first_seen": "2026-11-30T11:14:32Z",
+   "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started."
   },
   {
    "id": "https://deepmind.google/blog/introducing-gemini-4-neon/",
@@ -308,15 +344,6 @@
    "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions."
   },
   {
-   "id": "https://openai.com/business/customer-stories/sumitomo-life",
-   "provider": "OpenAI",
-   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-   "url": "https://openai.com/business/customer-stories/sumitomo-life",
-   "published": "2026-11-18T08:00:00Z",
-   "first_seen": "2026-11-30T11:14:32Z",
-   "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption."
-  },
-  {
    "id": "https://openai.com/index/research-acceleration-jagged-frontier",
    "provider": "OpenAI",
    "title": "Research acceleration: The jagged frontier",
@@ -324,6 +351,15 @@
    "published": "2026-11-18T08:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
    "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/sumitomo-life",
+   "provider": "OpenAI",
+   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+   "url": "https://openai.com/business/customer-stories/sumitomo-life",
+   "published": "2026-11-18T08:00:00Z",
+   "first_seen": "2026-11-30T11:14:32Z",
+   "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption."
   },
   {
    "id": "https://openai.com/index/inside-the-codex-sandbox",

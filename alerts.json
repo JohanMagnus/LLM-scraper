@@ -1,6 +1,156 @@
 {
- "generated_at": "2026-12-02T02:44:06Z",
+ "generated_at": "2026-12-03T07:33:06Z",
  "alerts": [
+  {
+   "id": "18ca21fa6e7a77c1",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+   "message": "Inpris $0.3, utpris $1.2 per miljon tokens. Kontext: 1048576 tokens.",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "fd51a44161f6623d",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "message": "Inpris $0.5 → $0.25, utpris $1 → $0.5 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "6f1bc79eec0ca3fc",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Pro Latest",
+   "message": "Inpris $0.0999 → $0.2475, utpris $4.4 → $4.4 per miljon tokens (148 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "ba03b59aed1597d7",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash",
+   "message": "Inpris $0.051 → $0.051, utpris $0.567 → $0.48 per miljon tokens (15 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "f970b61b337ae3d7",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM Latest",
+   "message": "Inpris $0.0698 → $1.2, utpris $1.32 → $4 per miljon tokens (1619 %).",
+   "url": "https://openrouter.ai/~z-ai/glm-latest",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "b5a98301a5f9a07c",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0813",
+   "message": "Inpris $0.111 → $0.2475, utpris $4.3 → $4.4 per miljon tokens (123 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "492cea818f5977fa",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Meta: Muse Glimmer 30B",
+   "message": "Inpris $0.3 → $0.25, utpris $1.2 → $1.1 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/meta/muse-glimmer-30b",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "b14871364560e596",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Flash 0731",
+   "message": "Inpris $0.0456 → $0.13, utpris $0.27 → $0.23 per miljon tokens (185 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "5f99771d410d6975",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Flash 0423",
+   "message": "Inpris $0.12 → $0.09, utpris $0.17 → $0.18 per miljon tokens (25 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-flash",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "d9c9bab7616440e0",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B ",
+   "message": "Inpris $0.0765 → $0.09, utpris $0.255 → $0.3 per miljon tokens (18 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "456f98e36cd41ecb",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MoonshotAI: Kimi K2.5",
+   "message": "Inpris $0.6 → $0.5, utpris $3 → $2.5 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/moonshotai/kimi-k2.5",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "c273e5e14619b61e",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "message": "Matchar nyckelordet \"GPT\". OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "f1ef44d596320e2d",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Momentic builds software tests that adapt as products change",
+   "message": "Matchar nyckelordet \"GPT\". Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "eadcee50502db566",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Bringing dots to more people in ChatGPT",
+   "message": "Matchar nyckelordet \"GPT\". Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
+  {
+   "id": "4f2ad5e1a48407fe",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Mistral: GLM-5.4 is now available on Mistral Cloud, on day zero.",
+   "message": "Matchar nyckelordet \"Mistral\". Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+   "url": "https://mistral.ai/news/glm-5-4/",
+   "triggered_at": "2026-12-03T07:33:06Z",
+   "emailed": false
+  },
   {
    "id": "9a5294f850c558ce",
    "rule": "Prisändring över 10 %",

@@ -1,6 +1,105 @@
 {
- "generated_at": "2026-12-02T02:44:06Z",
+ "generated_at": "2026-12-03T07:33:06Z",
  "posts": [
+  {
+   "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "provider": "OpenAI",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "published": "2026-12-02T20:00:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/leave-a-nest",
+   "provider": "OpenAI",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "published": "2026-12-02T20:00:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+  },
+  {
+   "id": "https://mistral.ai/news/keyrings-textorca-watermark/",
+   "provider": "Mistral",
+   "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+   "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+   "published": "2026-12-02T10:46:44Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": ""
+  },
+  {
+   "id": "https://mistral.ai/news/content-authenticity/",
+   "provider": "Mistral",
+   "title": "Content authenticity and detection tools for generative AI transparency",
+   "url": "https://mistral.ai/news/content-authenticity/",
+   "published": "2026-12-02T10:43:32Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": ""
+  },
+  {
+   "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "provider": "OpenAI",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "published": "2026-12-02T08:00:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+  },
+  {
+   "id": "https://mistral.ai/news/glm-5-4/",
+   "provider": "Mistral",
+   "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+   "url": "https://mistral.ai/news/glm-5-4/",
+   "published": "2026-12-02T05:19:19Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
+  },
+  {
+   "id": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "provider": "OpenAI",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "published": "2026-12-02T01:05:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/godaddy",
+   "provider": "OpenAI",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/momentic",
+   "provider": "OpenAI",
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+  },
+  {
+   "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "provider": "OpenAI",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+  },
+  {
+   "id": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "provider": "Anthropic",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": ""
+  },
   {
    "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "provider": "Google DeepMind",
@@ -128,13 +227,13 @@
    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
   },
   {
-   "id": "https://openai.com/business/customer-stories/intentful-dots",
+   "id": "https://openai.com/business/customer-stories/ifood",
    "provider": "OpenAI",
-   "title": "How Intentful uses dots to make more time for growth",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood",
    "published": "2026-11-24T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+   "summary": ""
   },
   {
    "id": "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -146,13 +245,13 @@
    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
   },
   {
-   "id": "https://openai.com/business/customer-stories/ifood",
+   "id": "https://openai.com/business/customer-stories/intentful-dots",
    "provider": "OpenAI",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
+   "title": "How Intentful uses dots to make more time for growth",
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
    "published": "2026-11-24T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
-   "summary": ""
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
   },
   {
    "id": "https://openai.com/index/introducing-shirudo",
@@ -290,15 +389,6 @@
    "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
   },
   {
-   "id": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "provider": "OpenAI",
-   "title": "Explore the Codex Security Plugin",
-   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-   "published": "2026-11-19T00:00:00Z",
-   "first_seen": "2026-11-30T11:14:32Z",
-   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
-  },
-  {
    "id": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
    "provider": "OpenAI",
    "title": "Get started with Daybreak Blue",
@@ -308,12 +398,30 @@
    "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started."
   },
   {
+   "id": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "provider": "OpenAI",
+   "title": "Explore the Codex Security Plugin",
+   "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+   "published": "2026-11-19T00:00:00Z",
+   "first_seen": "2026-11-30T11:14:32Z",
+   "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
+  },
+  {
    "id": "https://deepmind.google/blog/introducing-gemini-4-neon/",
    "provider": "Google DeepMind",
    "title": "Introducing Gemini 4 Neon",
    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
    "published": "2026-11-18T21:35:43Z",
    "first_seen": "2026-11-30T11:14:32Z",
+   "summary": ""
+  },
+  {
+   "id": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "provider": "Google DeepMind",
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "published": "2026-11-18T21:35:43Z",
+   "first_seen": "2026-12-03T07:33:06Z",
    "summary": ""
   },
   {
@@ -380,6 +488,15 @@
    "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
   },
   {
+   "id": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "provider": "Anthropic",
+   "title": "Anthropic prices initial public offering",
+   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+   "published": "2026-11-18T00:00:00Z",
+   "first_seen": "2026-11-30T11:14:32Z",
+   "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock."
+  },
+  {
    "id": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
    "provider": "OpenAI",
    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
@@ -396,15 +513,6 @@
    "published": "2026-11-18T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
    "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-  },
-  {
-   "id": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "provider": "Anthropic",
-   "title": "Anthropic prices initial public offering",
-   "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-   "published": "2026-11-18T00:00:00Z",
-   "first_seen": "2026-11-30T11:14:32Z",
-   "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock."
   },
   {
    "id": "https://openai.com/index/introducing-gpt-6-2-astra-sol",

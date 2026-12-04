@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-03T07:33:06Z",
+ "generated_at": "2026-12-04T07:58:45Z",
  "alerts": [
+  {
+   "id": "27f877d6c794d0a6",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Ricursive: Ripple 65B Preview",
+   "message": "Inpris $0.1 → $0.2, utpris $0.3 → $0.6 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "f4c25451d9f34ba6",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Reflection: Beam 1.0 501B A23B",
+   "message": "Inpris $0.25 → $0.3, utpris $1 → $1 per miljon tokens (20 %).",
+   "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "b04c3614fb8e55af",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: inclusionAI: Ling 3.1 Flash",
+   "message": "Inpris $0.075 → $0.3, utpris $0.225 → $0.9 per miljon tokens (300 %).",
+   "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "ed3f062e3932eeb1",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Pro Latest",
+   "message": "Inpris $0.2475 → $0.2892, utpris $4.4 → $4.4 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "26c4f8b105bf4780",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0813",
+   "message": "Inpris $0.2475 → $0.2892, utpris $4.4 → $4.4 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "a96c3f7f254d2f92",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: NVIDIA: Nemotron 3.5 Lightning",
+   "message": "Inpris $0.05 → $0.06, utpris $0.16 → $0.16 per miljon tokens (20 %).",
+   "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "ca0b4212cfe20d64",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Sakana: Sakana Namazu",
+   "message": "Inpris $0.95 → $1.9, utpris $4 → $6 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/sakana/sakana-namazu",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "3afbe3eccbbf8b53",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Meta: Muse Glimmer 30B",
+   "message": "Inpris $0.25 → $0.3, utpris $1.1 → $1.2 per miljon tokens (20 %).",
+   "url": "https://openrouter.ai/meta/muse-glimmer-30b",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "29cd5af5b2719e14",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Flash 0731",
+   "message": "Inpris $0.13 → $0.0458, utpris $0.23 → $0.27 per miljon tokens (65 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "c0f6bbb8e9672f4a",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Google: Introducing mid-conversation instructions in the Gemini API",
+   "message": "Matchar nyckelordet \"Gemini\". Mid-conversation instruction and tool changes preview",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "214f9a54cdf1fabb",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Google: 3 Gemini holiday trends — and prompts to try",
+   "message": "Matchar nyckelordet \"Gemini\". Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "1a0f668f46bf4404",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Mistral: Introducing Mistral Crash Dynamics.",
+   "message": "Matchar nyckelordet \"Mistral\". Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "de0cf3a8b0312fb0",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: Qwen/Qwen4-35B-A3B",
+   "message": "2143 likes och 12 nedladdningar, skapad 2026-12-03.",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
+  {
+   "id": "3cfa45fd1cd4f20c",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: unsloth/Qwen4-35B-A3B-GGUF",
+   "message": "604 likes och 0 nedladdningar, skapad 2026-12-03.",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "triggered_at": "2026-12-04T07:58:45Z",
+   "emailed": false
+  },
   {
    "id": "18ca21fa6e7a77c1",
    "rule": "Ny modell från stora leverantörer",

@@ -1,6 +1,126 @@
 {
- "generated_at": "2026-12-04T07:58:45Z",
+ "generated_at": "2026-12-04T20:54:59Z",
  "alerts": [
+  {
+   "id": "12cb5dc2282c6802",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Anthropic: Claude Mythos 5.2",
+   "message": "Inpris $8, utpris $40 per miljon tokens. Kontext: 1000000 tokens.",
+   "url": "https://openrouter.ai/anthropic/claude-mythos-5.2",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "06dbccf8aa7eb364",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: OpenAI: GPT-5.6 Cyber",
+   "message": "Inpris $12.5, utpris $75 per miljon tokens. Kontext: 400000 tokens.",
+   "url": "https://openrouter.ai/openai/gpt-5.6-cyber",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "b6632aee3679175b",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Anthropic: Claude Mythos 5",
+   "message": "Inpris $10, utpris $50 per miljon tokens. Kontext: 1000000 tokens.",
+   "url": "https://openrouter.ai/anthropic/claude-mythos-5",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "add9006552d0308e",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Anthropic: Claude Mythos 5.1",
+   "message": "Inpris $10, utpris $50 per miljon tokens. Kontext: 1000000 tokens.",
+   "url": "https://openrouter.ai/anthropic/claude-mythos-5.1",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "6aabea0c235c36da",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.15 → $0.075, utpris $0.6 → $0.3 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "401da1970243bbf8",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Pro Latest",
+   "message": "Inpris $0.2892 → $0.1307, utpris $4.4 → $4.4 per miljon tokens (55 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "16829e2387879fac",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0813",
+   "message": "Inpris $0.2892 → $0.1307, utpris $4.4 → $4.4 per miljon tokens (55 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "a07dc94b7bf3acc7",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Tencent: Hy3",
+   "message": "Inpris $0.132 → $0.0825, utpris $0.528 → $0.33 per miljon tokens (38 %).",
+   "url": "https://openrouter.ai/tencent/hy3",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "97a07e00256171e6",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0423",
+   "message": "Inpris $0.89 → $0.70656, utpris $1.5069 → $1.5428 per miljon tokens (21 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "43385f58148a643d",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B ",
+   "message": "Inpris $0.09 → $0.0675, utpris $0.3 → $0.225 per miljon tokens (25 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "eeaa6caa2e3ee046",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Amazon: Nova 2 Lite",
+   "message": "Inpris $0.3 → $0.33, utpris $2.5 → $2.75 per miljon tokens (10 %).",
+   "url": "https://openrouter.ai/amazon/nova-2-lite-v1",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
+  {
+   "id": "6e1a18881bcd2e28",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Expanding AI access for California’s public servants",
+   "message": "Matchar nyckelordet \"GPT\". Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "triggered_at": "2026-12-04T20:54:59Z",
+   "emailed": false
+  },
   {
    "id": "27f877d6c794d0a6",
    "rule": "Prisändring över 10 %",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:58:45Z",
+ "generated_at": "2026-12-04T20:54:59Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -374,6 +374,11 @@
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.15,
     "price_out": 0.6
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.075,
+    "price_out": 0.3
    }
   ],
   "deepseek/deepseek-v4.1-flash-1017": [
@@ -809,6 +814,11 @@
     "date": "2026-12-04T07:58:45Z",
     "price_in": 0.2892,
     "price_out": 4.4
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.1307,
+    "price_out": 4.4
    }
   ],
   "~deepseek/deepseek-flash-latest": [
@@ -900,6 +910,11 @@
    {
     "date": "2026-12-04T07:58:45Z",
     "price_in": 0.0505,
+    "price_out": 0.48
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.0503,
     "price_out": 0.48
    }
   ],
@@ -1020,6 +1035,11 @@
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.834,
     "price_out": 2.501
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.7506,
+    "price_out": 2.2509
    }
   ],
   "~z-ai/glm-flash-latest": [
@@ -1183,6 +1203,11 @@
     "date": "2026-12-04T07:58:45Z",
     "price_in": 0.2892,
     "price_out": 4.4
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.1307,
+    "price_out": 4.4
    }
   ],
   "x-ai/grok-4.6": [
@@ -1277,6 +1302,11 @@
    {
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.0456,
+    "price_out": 0.27
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.0458,
     "price_out": 0.27
    }
   ],
@@ -1386,6 +1416,11 @@
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.192,
     "price_out": 16.0
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.192,
+    "price_out": 15.9
    }
   ],
   "moonshotai/kimi-k3:batch": [
@@ -1539,6 +1574,11 @@
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.132,
     "price_out": 0.528
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.0825,
+    "price_out": 0.33
    }
   ],
   "anthropic/claude-sonnet-5": [
@@ -1851,6 +1891,11 @@
     "date": "2026-12-04T07:58:45Z",
     "price_in": 0.116,
     "price_out": 0.867
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.12,
+    "price_out": 0.9
    }
   ],
   "qwen/qwen3.6-27b": [
@@ -1908,6 +1953,11 @@
     "date": "2026-12-04T07:58:45Z",
     "price_in": 0.89,
     "price_out": 1.5069
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.70656,
+    "price_out": 1.5428
    }
   ],
   "deepseek/deepseek-v4-flash": [
@@ -1984,6 +2034,11 @@
     "date": "2026-12-03T07:33:06Z",
     "price_in": 0.09,
     "price_out": 0.3
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.0675,
+    "price_out": 0.225
    }
   ],
   "google/gemma-4-26b-a4b-it:free": [
@@ -2451,6 +2506,11 @@
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.3,
     "price_out": 2.5
+   },
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.33,
+    "price_out": 2.75
    }
   ],
   "mistralai/ministral-14b-2512": [
@@ -3627,6 +3687,41 @@
     "date": "2026-12-04T07:58:45Z",
     "price_in": 0.8,
     "price_out": 3.1
+   }
+  ],
+  "qwen/qwen4-35b-a3b": [
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 0.06,
+    "price_out": 0.36
+   }
+  ],
+  "anthropic/claude-mythos-5.2": [
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 8.0,
+    "price_out": 40.0
+   }
+  ],
+  "openai/gpt-5.6-cyber": [
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 12.5,
+    "price_out": 75.0
+   }
+  ],
+  "anthropic/claude-mythos-5": [
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 10.0,
+    "price_out": 50.0
+   }
+  ],
+  "anthropic/claude-mythos-5.1": [
+   {
+    "date": "2026-12-04T20:54:59Z",
+    "price_in": 10.0,
+    "price_out": 50.0
    }
   ]
  }

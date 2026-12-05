@@ -1,6 +1,106 @@
 {
- "generated_at": "2026-12-04T20:54:59Z",
+ "generated_at": "2026-12-05T07:54:36Z",
  "alerts": [
+  {
+   "id": "7b4a3cc4047672d3",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Tencent: Hy4",
+   "message": "Inpris $0.417 → $0.834, utpris $1.2505 → $2.501 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/tencent/hy4",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
+  {
+   "id": "079ab27274ef7d18",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.075 → $0.15, utpris $0.3 → $0.6 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
+  {
+   "id": "7c1aec0becaab96b",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Tencent: Hy4 preview",
+   "message": "Inpris $0.7506 → $0.834, utpris $2.2509 → $2.501 per miljon tokens (11 %).",
+   "url": "https://openrouter.ai/tencent/hy4-preview",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
+  {
+   "id": "bfb39037806cb11d",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Tencent: Hy3",
+   "message": "Inpris $0.0825 → $0.132, utpris $0.33 → $0.528 per miljon tokens (60 %).",
+   "url": "https://openrouter.ai/tencent/hy3",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
+  {
+   "id": "c4a8012e182e63ec",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0423",
+   "message": "Inpris $0.70656 → $0.39222, utpris $1.5428 → $1.5568 per miljon tokens (44 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
+  {
+   "id": "9931d61703b9da9b",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MoonshotAI: Kimi K2.6",
+   "message": "Inpris $0.65 → $0.95, utpris $3.41 → $4 per miljon tokens (46 %).",
+   "url": "https://openrouter.ai/moonshotai/kimi-k2.6",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
+  {
+   "id": "9ea5e6ae6c3ad346",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V3.2",
+   "message": "Inpris $0.26 → $0.259, utpris $0.38 → $0.8 per miljon tokens (111 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v3.2",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
+  {
+   "id": "d2d4ccc1e333734e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: OpenAI: gpt-oss-120b",
+   "message": "Inpris $0.03 → $0.09, utpris $0.187 → $0.36 per miljon tokens (200 %).",
+   "url": "https://openrouter.ai/openai/gpt-oss-120b",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
+  {
+   "id": "38c7286d33270196",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MythoMax 13B",
+   "message": "Inpris $0.3 → $0.08, utpris $0.5 → $0.11 per miljon tokens (78 %).",
+   "url": "https://openrouter.ai/gryphe/mythomax-l2-13b",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
+  {
+   "id": "03cb17466c819a1d",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: ibm-granite/granite-docling-v2-2b",
+   "message": "513 likes och 9540 nedladdningar, skapad 2026-11-23.",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "triggered_at": "2026-12-05T07:54:36Z",
+   "emailed": false
+  },
   {
    "id": "12cb5dc2282c6802",
    "rule": "Ny modell från stora leverantörer",

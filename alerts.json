@@ -1,6 +1,56 @@
 {
- "generated_at": "2026-12-06T07:40:39Z",
+ "generated_at": "2026-12-06T20:36:51Z",
  "alerts": [
+  {
+   "id": "c383cb83c6e16240",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.15 → $0.075, utpris $0.6 → $0.3 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-06T20:36:51Z",
+   "emailed": false
+  },
+  {
+   "id": "03c0350a170e0d16",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.3 Flash",
+   "message": "Inpris $0.15 → $0.0356, utpris $0.5 → $0.0815 per miljon tokens (84 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+   "triggered_at": "2026-12-06T20:36:51Z",
+   "emailed": false
+  },
+  {
+   "id": "b69fe92c364a7792",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Tencent: Hy3",
+   "message": "Inpris $0.132 → $0.0825, utpris $0.528 → $0.33 per miljon tokens (38 %).",
+   "url": "https://openrouter.ai/tencent/hy3",
+   "triggered_at": "2026-12-06T20:36:51Z",
+   "emailed": false
+  },
+  {
+   "id": "e55c9452fac6d42f",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V3",
+   "message": "Inpris $0.32 → $0.2574, utpris $0.89 → $1.0287 per miljon tokens (20 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-chat",
+   "triggered_at": "2026-12-06T20:36:51Z",
+   "emailed": false
+  },
+  {
+   "id": "2351a34ac86ab642",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "message": "692 likes och 228587 nedladdningar, skapad 2026-12-04.",
+   "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+   "triggered_at": "2026-12-06T20:36:51Z",
+   "emailed": false
+  },
   {
    "id": "4132ccba7b9682de",
    "rule": "Prisändring över 10 %",

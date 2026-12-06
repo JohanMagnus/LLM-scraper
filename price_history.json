@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:40:39Z",
+ "generated_at": "2026-12-06T20:36:51Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -414,6 +414,11 @@
     "date": "2026-12-06T07:40:39Z",
     "price_in": 0.15,
     "price_out": 0.6
+   },
+   {
+    "date": "2026-12-06T20:36:51Z",
+    "price_in": 0.075,
+    "price_out": 0.3
    }
   ],
   "deepseek/deepseek-v4.1-flash-1017": [
@@ -1090,6 +1095,11 @@
     "date": "2026-12-06T07:40:39Z",
     "price_in": 0.834,
     "price_out": 2.501
+   },
+   {
+    "date": "2026-12-06T20:36:51Z",
+    "price_in": 0.7506,
+    "price_out": 2.2509
    }
   ],
   "~z-ai/glm-flash-latest": [
@@ -1116,6 +1126,11 @@
     "date": "2026-12-02T02:44:06Z",
     "price_in": 0.15,
     "price_out": 0.5
+   },
+   {
+    "date": "2026-12-06T20:36:51Z",
+    "price_in": 0.0356,
+    "price_out": 0.0815
    }
   ],
   "z-ai/glm-5.3-flash:batch": [
@@ -1649,6 +1664,11 @@
     "date": "2026-12-06T07:40:39Z",
     "price_in": 0.132,
     "price_out": 0.528
+   },
+   {
+    "date": "2026-12-06T20:36:51Z",
+    "price_in": 0.0825,
+    "price_out": 0.33
    }
   ],
   "anthropic/claude-sonnet-5": [
@@ -1981,6 +2001,11 @@
     "date": "2026-12-06T07:40:39Z",
     "price_in": 0.12,
     "price_out": 0.9
+   },
+   {
+    "date": "2026-12-06T20:36:51Z",
+    "price_in": 0.113,
+    "price_out": 0.845
    }
   ],
   "qwen/qwen3.6-27b": [
@@ -3446,6 +3471,11 @@
     "date": "2026-12-06T07:40:39Z",
     "price_in": 0.32,
     "price_out": 0.89
+   },
+   {
+    "date": "2026-12-06T20:36:51Z",
+    "price_in": 0.2574,
+    "price_out": 1.0287
    }
   ],
   "cohere/command-r7b-12-2024": [

@@ -1,6 +1,196 @@
 {
- "generated_at": "2026-12-08T02:07:36Z",
+ "generated_at": "2026-12-08T18:36:26Z",
  "alerts": [
+  {
+   "id": "928d508588a48802",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Google: Nano Banana 3",
+   "message": "Inpris $1.5, utpris $7.5 per miljon tokens. Kontext: 131072 tokens.",
+   "url": "https://openrouter.ai/google/gemini-nano-banana-3",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "47070c17a55d0c91",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Google: Nano Banana 2.1 (batch)",
+   "message": "Inpris $0.75, utpris $3.75 per miljon tokens. Kontext: 65536 tokens.",
+   "url": "https://openrouter.ai/google/gemini-nano-banana-2.1:batch",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "9cd385fd45429645",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
+   "message": "Inpris $0.125, utpris $0.75 per miljon tokens. Kontext: 65536 tokens.",
+   "url": "https://openrouter.ai/google/gemini-3.1-flash-lite-image:batch",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "edb1a956edaf5038",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Google: Gemma 4 31B (TEE)",
+   "message": "Inpris $0.096, utpris $0.296 per miljon tokens. Kontext: 131072 tokens.",
+   "url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "496d53a0cf72d878",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Thinking Machines: Inkling 2 Mini",
+   "message": "Inpris $0.02475 → $0.06, utpris $0.099 → $0.24 per miljon tokens (142 %).",
+   "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "144a43f074afb1a8",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.15 → $0.075, utpris $0.6 → $0.3 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "64bb51fb86e9d35b",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Pro Latest",
+   "message": "Inpris $0.3 → $0.1259, utpris $4.4 → $4.4 per miljon tokens (58 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "250f038acf235cba",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.8 Flash",
+   "message": "Inpris $0.15 → $0.113, utpris $0.47 → $0.382 per miljon tokens (25 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.8-flash",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "96d3ef999b8c6709",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.3 Flash",
+   "message": "Inpris $0.0399 → $0.105, utpris $0.0784 → $0.34 per miljon tokens (334 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "19aca4b6029ab393",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0813",
+   "message": "Inpris $0.3 → $0.1259, utpris $4.4 → $4.4 per miljon tokens (58 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "79f1c9ef1d7aae6e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Flash 0731",
+   "message": "Inpris $0.06 → $0.0458, utpris $0.18 → $0.27 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "c4eba0a3313decfb",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Tencent: Hy3",
+   "message": "Inpris $0.132 → $0.0825, utpris $0.528 → $0.33 per miljon tokens (38 %).",
+   "url": "https://openrouter.ai/tencent/hy3",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "839d46f5752c9945",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.7 Plus",
+   "message": "Inpris $0.32 → $0.2208, utpris $1.28 → $0.8808 per miljon tokens (31 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.7-plus",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "5c2cae707e1ef04e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0423",
+   "message": "Inpris $0.89 → $0.73529, utpris $1.5069 → $1.5087 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "426cca2071053052",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.1",
+   "message": "Inpris $1.4 → $0.7644, utpris $4.4 → $2.4024 per miljon tokens (45 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.1",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "96dcad91965ad171",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B ",
+   "message": "Inpris $0.04455 → $0.09, utpris $0.16335 → $0.27 per miljon tokens (102 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "1a462bef87ee3c65",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Perplexity builds and secures AI search with Codex and Daybreak",
+   "message": "Matchar nyckelordet \"GPT\". See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "4dca4f4c6c5850e9",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Millennium expands access to OpenAI models and expertise",
+   "message": "Matchar nyckelordet \"GPT\". Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
+  {
+   "id": "f92ce2004f3b268f",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Google: See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "message": "Matchar nyckelordet \"Gemini\". Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "triggered_at": "2026-12-08T18:36:26Z",
+   "emailed": false
+  },
   {
    "id": "9f9f04ef1c970b56",
    "rule": "Ny modell från stora leverantörer",

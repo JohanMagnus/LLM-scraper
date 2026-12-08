@@ -1,6 +1,116 @@
 {
- "generated_at": "2026-12-07T08:21:58Z",
+ "generated_at": "2026-12-08T02:07:36Z",
  "alerts": [
+  {
+   "id": "9f9f04ef1c970b56",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Google: Gemma 4 26B A4B  (TEE)",
+   "message": "Inpris $0.045, utpris $0.165 per miljon tokens. Kontext: 262144 tokens.",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:tee",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "794cf6bd36dab6c6",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: inclusionAI: LingSante 3.1 Air VL",
+   "message": "Inpris $0.06 → $0.12, utpris $0.18 → $0.36 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "2f8861ab29db5b96",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Xiaomi: MiMo-V2.6-Flash-MOPD",
+   "message": "Inpris $0.25 → $0.5, utpris $0.5 → $1 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "75cd9d07ce411173",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Thinking Machines: Inkling 2 Mini",
+   "message": "Inpris $0.06 → $0.02475, utpris $0.24 → $0.099 per miljon tokens (59 %).",
+   "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "2a8f64f87e73f401",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM Flash Latest",
+   "message": "Inpris $0.0356 → $0.0399, utpris $0.0815 → $0.0784 per miljon tokens (12 %).",
+   "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "f70e8226528bd08c",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.3 Flash",
+   "message": "Inpris $0.0356 → $0.0399, utpris $0.0815 → $0.0784 per miljon tokens (12 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "b9294a8737823b55",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: NVIDIA: Nemotron 3 Ultra",
+   "message": "Inpris $0.5 → $0.25, utpris $2.15 → $2 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "58991c70959552e0",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.6 27B",
+   "message": "Inpris $0.25 → $0.25, utpris $2 → $2.43 per miljon tokens (22 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.6-27b",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "505e9a62464c7aed",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B ",
+   "message": "Inpris $0.09 → $0.04455, utpris $0.3 → $0.16335 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "2171e8356ec8281a",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 3 4B",
+   "message": "Inpris $0.05 → $0.04, utpris $0.1 → $0.05 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/google/gemma-3-4b-it",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
+  {
+   "id": "eb78c1cdefe3a04f",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: strata-engine/Qwen4-35B-A3B-Strata",
+   "message": "565 likes och 831680 nedladdningar, skapad 2026-12-04.",
+   "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+   "triggered_at": "2026-12-08T02:07:36Z",
+   "emailed": false
+  },
   {
    "id": "3985f08cecce21e5",
    "rule": "Prisändring över 10 %",

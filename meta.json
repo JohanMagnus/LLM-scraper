@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-08T18:36:26Z",
+ "generated_at": "2026-12-09T11:32:36Z",
  "sources": {
   "openrouter": {
    "ok": true,
-   "count": 476,
+   "count": 475,
    "error": null,
-   "checked_at": "2026-12-08T18:36:26Z",
-   "last_success": "2026-12-08T18:36:26Z"
+   "checked_at": "2026-12-09T11:32:36Z",
+   "last_success": "2026-12-09T11:32:36Z"
   },
   "huggingface": {
    "ok": true,
    "count": 80,
    "error": null,
-   "checked_at": "2026-12-08T18:36:26Z",
-   "last_success": "2026-12-08T18:36:26Z"
+   "checked_at": "2026-12-09T11:32:36Z",
+   "last_success": "2026-12-09T11:32:36Z"
   },
   "blogs": {
    "ok": true,
    "count": 132,
    "error": null,
-   "checked_at": "2026-12-08T18:36:26Z",
-   "last_success": "2026-12-08T18:36:26Z"
+   "checked_at": "2026-12-09T11:32:36Z",
+   "last_success": "2026-12-09T11:32:36Z"
   }
  }
 }

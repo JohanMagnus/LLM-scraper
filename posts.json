@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-09T11:32:36Z",
+ "generated_at": "2026-12-10T03:11:12Z",
  "posts": [
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "provider": "Google",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "published": "2026-12-09T22:30:00Z",
+   "first_seen": "2026-12-10T03:11:12Z",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+  },
+  {
+   "id": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "provider": "OpenAI",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published": "2026-12-09T18:00:00Z",
+   "first_seen": "2026-12-10T03:11:12Z",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "provider": "Google",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "published": "2026-12-09T17:00:00Z",
+   "first_seen": "2026-12-10T03:11:12Z",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+  },
+  {
+   "id": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "provider": "OpenAI",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published": "2026-12-09T16:00:00Z",
+   "first_seen": "2026-12-10T03:11:12Z",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+  },
+  {
+   "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "provider": "OpenAI",
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published": "2026-12-09T09:00:00Z",
+   "first_seen": "2026-12-10T03:11:12Z",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+  },
   {
    "id": "https://openai.com/index/vulnerability-response-with-ai",
    "provider": "OpenAI",
@@ -236,15 +281,6 @@
    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
   },
   {
-   "id": "https://openai.com/business/customer-stories/momentic",
-   "provider": "OpenAI",
-   "title": "Momentic builds software tests that adapt as products change",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "published": "2026-12-02T00:00:00Z",
-   "first_seen": "2026-12-03T07:33:06Z",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
-  },
-  {
    "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
    "provider": "OpenAI",
    "title": "Bringing dots to more people in ChatGPT",
@@ -252,6 +288,15 @@
    "published": "2026-12-02T00:00:00Z",
    "first_seen": "2026-12-03T07:33:06Z",
    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/momentic",
+   "provider": "OpenAI",
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
   },
   {
    "id": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
@@ -398,15 +443,6 @@
    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
   },
   {
-   "id": "https://openai.com/business/customer-stories/intentful-dots",
-   "provider": "OpenAI",
-   "title": "How Intentful uses dots to make more time for growth",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
-   "published": "2026-11-24T00:00:00Z",
-   "first_seen": "2026-11-30T11:14:32Z",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-  },
-  {
    "id": "https://openai.com/business/customer-stories/ifood",
    "provider": "OpenAI",
    "title": "How iFood scales coding agents across 15,000 repositories",
@@ -414,6 +450,15 @@
    "published": "2026-11-24T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
    "summary": ""
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/intentful-dots",
+   "provider": "OpenAI",
+   "title": "How Intentful uses dots to make more time for growth",
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "published": "2026-11-24T00:00:00Z",
+   "first_seen": "2026-11-30T11:14:32Z",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
   },
   {
    "id": "https://openai.com/index/introducing-shirudo",

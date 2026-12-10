@@ -1,6 +1,226 @@
 {
- "generated_at": "2026-12-09T11:32:36Z",
+ "generated_at": "2026-12-10T03:11:12Z",
  "alerts": [
+  {
+   "id": "9a7100e1df08f647",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1017",
+   "message": "Inpris $0.02 → $0.045, utpris $0.2 → $0.25 per miljon tokens (125 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "63f40c16009ab770",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Pro Latest",
+   "message": "Inpris $0.27588 → $0.1294, utpris $0.82764 → $4.4 per miljon tokens (432 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "f2924f06eee61024",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM Flash Latest",
+   "message": "Inpris $0.0399 → $0.0356, utpris $0.0784 → $0.0784 per miljon tokens (11 %).",
+   "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "c92a15f5ff15a2fc",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.3 Flash",
+   "message": "Inpris $0.042 → $0.105, utpris $0.184 → $0.34 per miljon tokens (150 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "92de777ec2a92ef2",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.8 27B (TEE)",
+   "message": "Inpris $0.034 → $0.034, utpris $1.25 → $1.44 per miljon tokens (15 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "f7751838c8ef3c19",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0813",
+   "message": "Inpris $0.2765 → $0.1294, utpris $4.4 → $4.4 per miljon tokens (53 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "16f848fd3d1df7c1",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: NVIDIA: Nemotron 3.5 Lightning",
+   "message": "Inpris $0.06 → $0.025, utpris $0.16 → $0.1 per miljon tokens (58 %).",
+   "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "a3748d50a4619919",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Flash 0731",
+   "message": "Inpris $0.0458 → $0.06, utpris $0.27 → $0.18 per miljon tokens (33 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "cb5f6e9e15f73b70",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Thinking Machines: Inkling",
+   "message": "Inpris $1 → $1.25, utpris $4.05 → $5.0625 per miljon tokens (25 %).",
+   "url": "https://openrouter.ai/thinkingmachines/inkling",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "8870fc7f6e790948",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: NVIDIA: Nemotron 3 Ultra",
+   "message": "Inpris $0.6 → $0.3, utpris $2.4 → $1.2 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "cea450fe58a9c6d7",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0423",
+   "message": "Inpris $0.89 → $0.52404, utpris $1.5069 → $1.5639 per miljon tokens (41 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "f64b1e276b1df4da",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.1",
+   "message": "Inpris $1.4 → $0.9394, utpris $4.4 → $2.9524 per miljon tokens (33 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.1",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "893b9e4465124f84",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B ",
+   "message": "Inpris $0.09 → $0.04455, utpris $0.27 → $0.16335 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "16c0c055d150b89b",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B  (TEE)",
+   "message": "Inpris $0.0433 → $0.0498, utpris $0.159 → $0.159 per miljon tokens (15 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:tee",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "3393d0a20dd774b5",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 31B",
+   "message": "Inpris $0.2 → $0.1, utpris $0.4 → $0.34 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/google/gemma-4-31b-it",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "a34c2fd2ce05fa7f",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 31B (TEE)",
+   "message": "Inpris $0.096 → $0.1104, utpris $0.296 → $0.296 per miljon tokens (15 %).",
+   "url": "https://openrouter.ai/google/gemma-4-31b-it:tee",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "fac13407db26fa27",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.5-27B (TEE)",
+   "message": "Inpris $0.18 → $0.18, utpris $1.5 → $1.725 per miljon tokens (15 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.5-27b:tee",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "810ffb1e50cd790b",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "message": "Matchar nyckelordet \"GPT\". Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "0dc87a56bc779226",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: How much water and electricity does AI use?",
+   "message": "Matchar nyckelordet \"GPT\". New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "d0406189e836f0b8",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Google: Try your Google AI Ultra plan in eligible coding agents",
+   "message": "Matchar nyckelordet \"Gemini\". Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "0178c75b083b7eb0",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: black-forest-labs/flung-8b",
+   "message": "506 likes och 3656 nedladdningar, skapad 2026-12-04.",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
+  {
+   "id": "53f3ed2e1c9b9993",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: OpenUncensored/Ergo-Uncensored",
+   "message": "535 likes och 4614 nedladdningar, skapad 2026-12-01.",
+   "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
+   "triggered_at": "2026-12-10T03:11:12Z",
+   "emailed": false
+  },
   {
    "id": "4776b0c8389dbfeb",
    "rule": "Prisändring över 10 %",

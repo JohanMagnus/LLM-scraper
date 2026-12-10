@@ -1,6 +1,96 @@
 {
- "generated_at": "2026-12-10T03:11:12Z",
+ "generated_at": "2026-12-10T22:53:59Z",
  "posts": [
+  {
+   "id": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "provider": "Google DeepMind",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "published": "2026-12-10T17:06:40Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": ""
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "provider": "Google",
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "published": "2026-12-10T17:00:00Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "provider": "Google",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "published": "2026-12-10T17:00:00Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+  },
+  {
+   "id": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "provider": "Google",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "published": "2026-12-10T17:00:00Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "provider": "Google",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "published": "2026-12-10T16:00:00Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": "A barn in a grass field"
+  },
+  {
+   "id": "https://openai.com/index/investing-in-san-francisco-housing",
+   "provider": "OpenAI",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published": "2026-12-10T15:00:00Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+  },
+  {
+   "id": "https://openai.com/index/honoring-human-rights-defenders",
+   "provider": "OpenAI",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published": "2026-12-10T14:00:00Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+  },
+  {
+   "id": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "provider": "Google DeepMind",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "published": "2026-12-10T13:59:25Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+  },
+  {
+   "id": "https://openai.com/policies/au-privacy-information",
+   "provider": "OpenAI",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published": "2026-12-10T12:00:00Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+  },
+  {
+   "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "provider": "OpenAI",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published": "2026-12-10T08:00:00Z",
+   "first_seen": "2026-12-10T22:53:59Z",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+  },
   {
    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "provider": "Google",
@@ -434,15 +524,6 @@
    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
   },
   {
-   "id": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "provider": "OpenAI",
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "published": "2026-11-24T00:00:00Z",
-   "first_seen": "2026-11-30T11:14:32Z",
-   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
-  },
-  {
    "id": "https://openai.com/business/customer-stories/ifood",
    "provider": "OpenAI",
    "title": "How iFood scales coding agents across 15,000 repositories",
@@ -450,6 +531,15 @@
    "published": "2026-11-24T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
    "summary": ""
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "provider": "OpenAI",
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "published": "2026-11-24T00:00:00Z",
+   "first_seen": "2026-11-30T11:14:32Z",
+   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
   },
   {
    "id": "https://openai.com/business/customer-stories/intentful-dots",

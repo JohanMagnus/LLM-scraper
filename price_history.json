@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:53:59Z",
+ "generated_at": "2026-12-11T15:14:21Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -325,6 +325,11 @@
     "date": "2026-12-06T07:40:39Z",
     "price_in": 0.834,
     "price_out": 2.501
+   },
+   {
+    "date": "2026-12-11T15:14:21Z",
+    "price_in": 0.417,
+    "price_out": 1.2505
    }
   ],
   "motif-technologies/motif-3": [
@@ -929,6 +934,11 @@
     "date": "2026-12-10T22:53:59Z",
     "price_in": 0.1386,
     "price_out": 0.4158
+   },
+   {
+    "date": "2026-12-11T15:14:21Z",
+    "price_in": 0.54912,
+    "price_out": 1.64736
    }
   ],
   "~deepseek/deepseek-flash-latest": [
@@ -941,6 +951,11 @@
     "date": "2026-12-01T02:17:12Z",
     "price_in": 0.02,
     "price_out": 0.2
+   },
+   {
+    "date": "2026-12-11T15:14:21Z",
+    "price_in": 0.026,
+    "price_out": 0.26
    }
   ],
   "inference-net/schematron-v2-turbo": [
@@ -2348,6 +2363,11 @@
     "date": "2026-12-10T22:53:59Z",
     "price_in": 0.60347,
     "price_out": 1.5157
+   },
+   {
+    "date": "2026-12-11T15:14:21Z",
+    "price_in": 0.70487,
+    "price_out": 1.531
    }
   ],
   "deepseek/deepseek-v4-flash": [
@@ -2474,6 +2494,11 @@
     "date": "2026-12-10T22:53:59Z",
     "price_in": 0.032878,
     "price_out": 0.120553
+   },
+   {
+    "date": "2026-12-11T15:14:21Z",
+    "price_in": 0.09,
+    "price_out": 0.27
    }
   ],
   "google/gemma-4-26b-a4b-it:free": [
@@ -2661,6 +2686,11 @@
     "date": "2026-12-10T22:53:59Z",
     "price_in": 0.083,
     "price_out": 0.122
+   },
+   {
+    "date": "2026-12-11T15:14:21Z",
+    "price_in": 0.085,
+    "price_out": 0.125
    }
   ],
   "openai/gpt-5.4-pro": [
@@ -3264,6 +3294,11 @@
    {
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.1,
+    "price_out": 1.1
+   },
+   {
+    "date": "2026-12-11T15:14:21Z",
+    "price_in": 0.09,
     "price_out": 1.1
    }
   ],
@@ -4351,6 +4386,11 @@
     "date": "2026-12-10T22:53:59Z",
     "price_in": 0.0433,
     "price_out": 0.159
+   },
+   {
+    "date": "2026-12-11T15:14:21Z",
+    "price_in": 0.032,
+    "price_out": 0.117
    }
   ],
   "google/gemini-nano-banana-3": [
@@ -4395,6 +4435,11 @@
    {
     "date": "2026-12-10T22:53:59Z",
     "price_in": 0.034,
+    "price_out": 1.25
+   },
+   {
+    "date": "2026-12-11T15:14:21Z",
+    "price_in": 0.06,
     "price_out": 1.25
    }
   ],

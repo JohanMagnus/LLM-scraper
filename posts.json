@@ -1,6 +1,15 @@
 {
- "generated_at": "2026-12-10T22:53:59Z",
+ "generated_at": "2026-12-11T15:14:21Z",
  "posts": [
+  {
+   "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "provider": "Google DeepMind",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published": "2026-12-11T14:59:34Z",
+   "first_seen": "2026-12-11T15:14:21Z",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+  },
   {
    "id": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
    "provider": "Google DeepMind",
@@ -90,6 +99,15 @@
    "published": "2026-12-10T08:00:00Z",
    "first_seen": "2026-12-10T22:53:59Z",
    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+  },
+  {
+   "id": "https://www.anthropic.com/news/risk-report-updates",
+   "provider": "Anthropic",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "published": "2026-12-10T00:00:00Z",
+   "first_seen": "2026-12-11T15:14:21Z",
+   "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
   },
   {
    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -524,15 +542,6 @@
    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
   },
   {
-   "id": "https://openai.com/business/customer-stories/ifood",
-   "provider": "OpenAI",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
-   "published": "2026-11-24T00:00:00Z",
-   "first_seen": "2026-11-30T11:14:32Z",
-   "summary": ""
-  },
-  {
    "id": "https://openai.com/business/customer-stories/clay-plugins-openai",
    "provider": "OpenAI",
    "title": "Clay helps sales teams win with Codex and ChatGPT",
@@ -540,6 +549,15 @@
    "published": "2026-11-24T00:00:00Z",
    "first_seen": "2026-11-30T11:14:32Z",
    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/ifood",
+   "provider": "OpenAI",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "published": "2026-11-24T00:00:00Z",
+   "first_seen": "2026-11-30T11:14:32Z",
+   "summary": ""
   },
   {
    "id": "https://openai.com/business/customer-stories/intentful-dots",

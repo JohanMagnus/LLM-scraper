@@ -1,6 +1,15 @@
 {
- "generated_at": "2026-12-11T15:14:21Z",
+ "generated_at": "2026-12-12T09:40:05Z",
  "posts": [
+  {
+   "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "provider": "OpenAI",
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published": "2026-12-11T19:00:00Z",
+   "first_seen": "2026-12-12T09:40:05Z",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
   {
    "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "provider": "Google DeepMind",
@@ -9,6 +18,15 @@
    "published": "2026-12-11T14:59:34Z",
    "first_seen": "2026-12-11T15:14:21Z",
    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "provider": "OpenAI",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published": "2026-12-11T00:00:00Z",
+   "first_seen": "2026-12-12T09:40:05Z",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
   },
   {
    "id": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",

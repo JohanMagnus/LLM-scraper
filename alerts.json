@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-12T09:40:05Z",
+ "generated_at": "2026-12-13T04:33:04Z",
  "alerts": [
+  {
+   "id": "98b1d67db46c5872",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen4 35B A3B (TEE)",
+   "message": "Inpris $0.039 → $0.029, utpris $0.29 → $0.175 per miljon tokens (40 %).",
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
+   "triggered_at": "2026-12-13T04:33:04Z",
+   "emailed": false
+  },
+  {
+   "id": "40101fa31b985d80",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Amazon Ergo (TEE)",
+   "message": "Inpris $0.765 → $0.6375, utpris $2.385 → $1.9875 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+   "triggered_at": "2026-12-13T04:33:04Z",
+   "emailed": false
+  },
+  {
+   "id": "1c425deeffcd4c29",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.8 27B",
+   "message": "Inpris $0.04 → $0.06, utpris $1.35 → $1.96 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.8-27b",
+   "triggered_at": "2026-12-13T04:33:04Z",
+   "emailed": false
+  },
+  {
+   "id": "b881a333646073aa",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MoonshotAI: Kimi K3",
+   "message": "Inpris $0.192 → $1.5, utpris $15.9 → $7.5 per miljon tokens (681 %).",
+   "url": "https://openrouter.ai/moonshotai/kimi-k3",
+   "triggered_at": "2026-12-13T04:33:04Z",
+   "emailed": false
+  },
+  {
+   "id": "fe724c81c99a1d11",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.2",
+   "message": "Inpris $0.007 → $0.62, utpris $5.8 → $2.42 per miljon tokens (8757 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.2",
+   "triggered_at": "2026-12-13T04:33:04Z",
+   "emailed": false
+  },
+  {
+   "id": "0ac5b4e3900d286d",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 4.7",
+   "message": "Inpris $0.4 → $0.6, utpris $1.75 → $2.2 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/z-ai/glm-4.7",
+   "triggered_at": "2026-12-13T04:33:04Z",
+   "emailed": false
+  },
+  {
+   "id": "b5e7108c3107a2b3",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3 VL 235B A22B Instruct",
+   "message": "Inpris $0.21 → $0.2, utpris $1.9 → $0.88 per miljon tokens (54 %).",
+   "url": "https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct",
+   "triggered_at": "2026-12-13T04:33:04Z",
+   "emailed": false
+  },
   {
    "id": "d6f7cc5fb2e71f7b",
    "rule": "Ny modell från stora leverantörer",

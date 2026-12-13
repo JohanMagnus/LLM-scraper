@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:40:05Z",
+ "generated_at": "2026-12-13T04:33:04Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -1381,6 +1381,11 @@
     "date": "2026-12-12T09:40:05Z",
     "price_in": 0.04,
     "price_out": 1.35
+   },
+   {
+    "date": "2026-12-13T04:33:04Z",
+    "price_in": 0.06,
+    "price_out": 1.96
    }
   ],
   "qwen/qwen3.8-27b:batch": [
@@ -1716,6 +1721,11 @@
     "date": "2026-12-04T20:54:59Z",
     "price_in": 0.192,
     "price_out": 15.9
+   },
+   {
+    "date": "2026-12-13T04:33:04Z",
+    "price_in": 1.5,
+    "price_out": 7.5
    }
   ],
   "moonshotai/kimi-k3:batch": [
@@ -1973,6 +1983,11 @@
     "date": "2026-12-01T02:17:12Z",
     "price_in": 0.007,
     "price_out": 5.8
+   },
+   {
+    "date": "2026-12-13T04:33:04Z",
+    "price_in": 0.62,
+    "price_out": 2.42
    }
   ],
   "moonshotai/kimi-k2.7-code": [
@@ -2985,6 +3000,11 @@
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.4,
     "price_out": 1.75
+   },
+   {
+    "date": "2026-12-13T04:33:04Z",
+    "price_in": 0.6,
+    "price_out": 2.2
    }
   ],
   "google/gemini-3-flash-preview": [
@@ -3334,6 +3354,11 @@
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.21,
     "price_out": 1.9
+   },
+   {
+    "date": "2026-12-13T04:33:04Z",
+    "price_in": 0.2,
+    "price_out": 0.88
    }
   ],
   "deepseek/deepseek-v3.1-terminus": [
@@ -4388,6 +4413,11 @@
     "date": "2026-12-08T02:07:36Z",
     "price_in": 0.039,
     "price_out": 0.29
+   },
+   {
+    "date": "2026-12-13T04:33:04Z",
+    "price_in": 0.029,
+    "price_out": 0.175
    }
   ],
   "thinkingmachines/inkling-2-mini:tee": [
@@ -4472,6 +4502,11 @@
     "date": "2026-12-08T18:36:26Z",
     "price_in": 0.765,
     "price_out": 2.385
+   },
+   {
+    "date": "2026-12-13T04:33:04Z",
+    "price_in": 0.6375,
+    "price_out": 1.9875
    }
   ],
   "google/gemini-nano-banana-2.1:batch": [

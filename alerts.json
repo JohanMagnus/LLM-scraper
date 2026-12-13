@@ -1,6 +1,76 @@
 {
- "generated_at": "2026-12-13T04:33:04Z",
+ "generated_at": "2026-12-13T21:44:44Z",
  "alerts": [
+  {
+   "id": "513dda37160bf8ca",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.15 → $0.075, utpris $0.6 → $0.3 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-13T21:44:44Z",
+   "emailed": false
+  },
+  {
+   "id": "118530be4b533758",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash",
+   "message": "Inpris $0.05 → $0.14, utpris $0.48 → $0.42 per miljon tokens (180 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+   "triggered_at": "2026-12-13T21:44:44Z",
+   "emailed": false
+  },
+  {
+   "id": "9540d589f3cd1834",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.8 27B",
+   "message": "Inpris $0.06 → $0.04, utpris $1.96 → $1.35 per miljon tokens (33 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.8-27b",
+   "triggered_at": "2026-12-13T21:44:44Z",
+   "emailed": false
+  },
+  {
+   "id": "cfa56ba46238d051",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: NVIDIA: Nemotron 3.5 Lightning",
+   "message": "Inpris $0.05 → $0.02, utpris $0.16 → $0.09 per miljon tokens (60 %).",
+   "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+   "triggered_at": "2026-12-13T21:44:44Z",
+   "emailed": false
+  },
+  {
+   "id": "5831cf5d7c1495fa",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Meta: Muse Glimmer 30B",
+   "message": "Inpris $0.3 → $0.13, utpris $1.2 → $0.9 per miljon tokens (57 %).",
+   "url": "https://openrouter.ai/meta/muse-glimmer-30b",
+   "triggered_at": "2026-12-13T21:44:44Z",
+   "emailed": false
+  },
+  {
+   "id": "f48fb89d1bf77283",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.5 397B A17B",
+   "message": "Inpris $0.45 → $0.6, utpris $3 → $3.6 per miljon tokens (33 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.5-397b-a17b",
+   "triggered_at": "2026-12-13T21:44:44Z",
+   "emailed": false
+  },
+  {
+   "id": "7347623626679e73",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+   "message": "508 likes och 42683 nedladdningar, skapad 2026-12-04.",
+   "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+   "triggered_at": "2026-12-13T21:44:44Z",
+   "emailed": false
+  },
   {
    "id": "98b1d67db46c5872",
    "rule": "Prisändring över 10 %",

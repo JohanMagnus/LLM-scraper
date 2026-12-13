@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:33:04Z",
+ "generated_at": "2026-12-13T21:44:44Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -474,6 +474,11 @@
     "date": "2026-12-12T09:40:05Z",
     "price_in": 0.15,
     "price_out": 0.6
+   },
+   {
+    "date": "2026-12-13T21:44:44Z",
+    "price_in": 0.075,
+    "price_out": 0.3
    }
   ],
   "deepseek/deepseek-v4.1-flash-1017": [
@@ -1071,6 +1076,11 @@
     "date": "2026-12-12T09:40:05Z",
     "price_in": 0.05,
     "price_out": 0.48
+   },
+   {
+    "date": "2026-12-13T21:44:44Z",
+    "price_in": 0.14,
+    "price_out": 0.42
    }
   ],
   "deepseek/deepseek-v4.1-flash:batch": [
@@ -1237,6 +1247,11 @@
     "date": "2026-12-10T03:11:12Z",
     "price_in": 0.0356,
     "price_out": 0.0784
+   },
+   {
+    "date": "2026-12-13T21:44:44Z",
+    "price_in": 0.0356,
+    "price_out": 0.0815
    }
   ],
   "qwen/qwen3.8-flash": [
@@ -1386,6 +1401,11 @@
     "date": "2026-12-13T04:33:04Z",
     "price_in": 0.06,
     "price_out": 1.96
+   },
+   {
+    "date": "2026-12-13T21:44:44Z",
+    "price_in": 0.04,
+    "price_out": 1.35
    }
   ],
   "qwen/qwen3.8-27b:batch": [
@@ -1514,6 +1534,11 @@
     "date": "2026-12-12T09:40:05Z",
     "price_in": 0.05,
     "price_out": 0.16
+   },
+   {
+    "date": "2026-12-13T21:44:44Z",
+    "price_in": 0.02,
+    "price_out": 0.09
    }
   ],
   "nvidia/nemotron-3.5-lightning:free": [
@@ -1557,6 +1582,11 @@
     "date": "2026-12-04T07:58:45Z",
     "price_in": 0.3,
     "price_out": 1.2
+   },
+   {
+    "date": "2026-12-13T21:44:44Z",
+    "price_in": 0.13,
+    "price_out": 0.9
    }
   ],
   "meta/muse-glimmer-30b:batch": [
@@ -2911,6 +2941,11 @@
     "date": "2026-12-10T22:53:59Z",
     "price_in": 0.45,
     "price_out": 3.0
+   },
+   {
+    "date": "2026-12-13T21:44:44Z",
+    "price_in": 0.6,
+    "price_out": 3.6
    }
   ],
   "minimax/minimax-m2.5": [
@@ -4268,6 +4303,11 @@
     "date": "2026-12-01T02:17:12Z",
     "price_in": 0.2403,
     "price_out": 8.1523
+   },
+   {
+    "date": "2026-12-13T21:44:44Z",
+    "price_in": 0.253,
+    "price_out": 8.1
    }
   ],
   "stepfun/step-5": [

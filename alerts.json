@@ -1,6 +1,186 @@
 {
- "generated_at": "2026-12-13T21:44:44Z",
+ "generated_at": "2026-12-14T14:16:51Z",
  "alerts": [
+  {
+   "id": "3914e030b712ccaa",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: DeepSeek: DeepSeek V4.1 Flash 1214",
+   "message": "Inpris $0.15, utpris $0.6 per miljon tokens. Kontext: 1048576 tokens.",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "fd03fab0d5cc71b4",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MoonshotAI: Kimi Pro Latest",
+   "message": "Inpris $0.253 → $0.21, utpris $8.1 → $8.1 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "e659b823aad965f3",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Thinking Machines: Inkling 2 Mini",
+   "message": "Inpris $0.06 → $0.075, utpris $0.24 → $0.3 per miljon tokens (25 %).",
+   "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "d06aa72c334971c0",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MoonshotAI: Kimi K3.1 Pro",
+   "message": "Inpris $0.253 → $0.21, utpris $8.1 → $8.1 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "bf124bc851987df0",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.075 → $0.15, utpris $0.3 → $0.6 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "33eff46b9046655a",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1017",
+   "message": "Inpris $0.15 → $0.026, utpris $0.6 → $0.26 per miljon tokens (83 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "007823447bfb0ffa",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Reflection: Beam 1.0 501B A23B",
+   "message": "Inpris $0.3 → $0.25, utpris $1 → $1 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "93f689924a07a969",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Flash Latest",
+   "message": "Inpris $0.026 → $0.075, utpris $0.26 → $0.3 per miljon tokens (188 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "3ec41cc5c2dca3b3",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash",
+   "message": "Inpris $0.14 → $0.05, utpris $0.42 → $0.48 per miljon tokens (64 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "08fabce26fa7f4f3",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.8 27B",
+   "message": "Inpris $0.04 → $0.45, utpris $1.35 → $3 per miljon tokens (1025 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.8-27b",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "2e755929aa8e7eed",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.7 Plus",
+   "message": "Inpris $0.2208 → $0.32, utpris $0.8808 → $1.28 per miljon tokens (45 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.7-plus",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "e002535aed394ab6",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.6 27B",
+   "message": "Inpris $0.249 → $0.32, utpris $2.43 → $3.2 per miljon tokens (32 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.6-27b",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "c0523f6089a18184",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0423",
+   "message": "Inpris $0.89 → $0.77923, utpris $1.5069 → $1.5687 per miljon tokens (12 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "5fc01367b233afa6",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.1",
+   "message": "Inpris $0.9394 → $1.4, utpris $2.9524 → $4.4 per miljon tokens (49 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.1",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "9515c87ed88fc0a5",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B ",
+   "message": "Inpris $0.0675 → $0.09, utpris $0.2025 → $0.27 per miljon tokens (33 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "a9162b09adbbf5e4",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "message": "913 likes och 0 nedladdningar, skapad 2026-12-12.",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "dd9ab05764591cd8",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+   "message": "519 likes och 1042437 nedladdningar, skapad 2026-12-05.",
+   "url": "https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound-GGUF",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
+  {
+   "id": "9366a83aef90013f",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
+   "message": "512 likes och 112580 nedladdningar, skapad 2026-12-04.",
+   "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-oQ4e-mtp",
+   "triggered_at": "2026-12-14T14:16:51Z",
+   "emailed": false
+  },
   {
    "id": "513dda37160bf8ca",
    "rule": "Prisändring över 10 %",

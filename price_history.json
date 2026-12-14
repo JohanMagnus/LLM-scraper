@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:44:44Z",
+ "generated_at": "2026-12-14T14:16:51Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -59,6 +59,11 @@
     "date": "2026-12-08T18:36:26Z",
     "price_in": 0.06,
     "price_out": 0.24
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.075,
+    "price_out": 0.3
    }
   ],
   "radixark/daisyrose-27b": [
@@ -403,6 +408,11 @@
     "date": "2026-12-06T07:40:39Z",
     "price_in": 0.253,
     "price_out": 8.1
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.21,
+    "price_out": 8.1
    }
   ],
   "moonshotai/kimi-k3.1-pro:batch": [
@@ -479,6 +489,11 @@
     "date": "2026-12-13T21:44:44Z",
     "price_in": 0.075,
     "price_out": 0.3
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.15,
+    "price_out": 0.6
    }
   ],
   "deepseek/deepseek-v4.1-flash-1017": [
@@ -501,6 +516,11 @@
     "date": "2026-12-12T09:40:05Z",
     "price_in": 0.15,
     "price_out": 0.6
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.026,
+    "price_out": 0.26
    }
   ],
   "deepseek/deepseek-v4.1-flash-1017:batch": [
@@ -531,6 +551,11 @@
    {
     "date": "2026-12-04T07:58:45Z",
     "price_in": 0.3,
+    "price_out": 1.0
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.25,
     "price_out": 1.0
    }
   ],
@@ -976,6 +1001,11 @@
     "date": "2026-12-11T15:14:21Z",
     "price_in": 0.026,
     "price_out": 0.26
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.075,
+    "price_out": 0.3
    }
   ],
   "inference-net/schematron-v2-turbo": [
@@ -1081,6 +1111,11 @@
     "date": "2026-12-13T21:44:44Z",
     "price_in": 0.14,
     "price_out": 0.42
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.05,
+    "price_out": 0.48
    }
   ],
   "deepseek/deepseek-v4.1-flash:batch": [
@@ -1406,6 +1441,11 @@
     "date": "2026-12-13T21:44:44Z",
     "price_in": 0.04,
     "price_out": 1.35
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.45,
+    "price_out": 3.0
    }
   ],
   "qwen/qwen3.8-27b:batch": [
@@ -1867,6 +1907,11 @@
     "date": "2026-12-07T08:21:58Z",
     "price_in": 5.5,
     "price_out": 33.0
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 5.0,
+    "price_out": 30.0
    }
   ],
   "openai/gpt-5.6-sol:batch": [
@@ -2092,6 +2137,11 @@
     "date": "2026-12-08T18:36:26Z",
     "price_in": 0.2208,
     "price_out": 0.8808
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.32,
+    "price_out": 1.28
    }
   ],
   "qwen/qwen3.7-plus:batch": [
@@ -2373,6 +2423,11 @@
     "date": "2026-12-08T18:36:26Z",
     "price_in": 0.249,
     "price_out": 2.43
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.32,
+    "price_out": 3.2
    }
   ],
   "openai/gpt-5.5-pro": [
@@ -2463,6 +2518,11 @@
     "date": "2026-12-12T09:40:05Z",
     "price_in": 0.89,
     "price_out": 1.5069
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.77923,
+    "price_out": 1.5687
    }
   ],
   "deepseek/deepseek-v4-flash": [
@@ -2547,6 +2607,11 @@
     "date": "2026-12-10T03:11:12Z",
     "price_in": 0.9394,
     "price_out": 2.9524
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 1.4,
+    "price_out": 4.4
    }
   ],
   "google/gemma-4-26b-a4b-it": [
@@ -2604,6 +2669,11 @@
     "date": "2026-12-12T09:40:05Z",
     "price_in": 0.0675,
     "price_out": 0.2025
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.09,
+    "price_out": 0.27
    }
   ],
   "google/gemma-4-26b-a4b-it:free": [
@@ -2796,6 +2866,11 @@
     "date": "2026-12-11T15:14:21Z",
     "price_in": 0.085,
     "price_out": 0.125
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.079,
+    "price_out": 0.116
    }
   ],
   "openai/gpt-5.4-pro": [
@@ -4308,6 +4383,11 @@
     "date": "2026-12-13T21:44:44Z",
     "price_in": 0.253,
     "price_out": 8.1
+   },
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.21,
+    "price_out": 8.1
    }
   ],
   "stepfun/step-5": [
@@ -4638,6 +4718,27 @@
     "date": "2026-12-12T09:40:05Z",
     "price_in": 4.0,
     "price_out": 20.0
+   }
+  ],
+  "deepseek/deepseek-v4.1-flash-1214": [
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.15,
+    "price_out": 0.6
+   }
+  ],
+  "~z-ai/glm-latest:free": [
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "z-ai/glm-5.3:free": [
+   {
+    "date": "2026-12-14T14:16:51Z",
+    "price_in": 0.0,
+    "price_out": 0.0
    }
   ]
  }

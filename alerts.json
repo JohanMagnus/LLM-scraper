@@ -1,6 +1,196 @@
 {
- "generated_at": "2026-12-14T14:16:51Z",
+ "generated_at": "2026-12-15T14:00:00Z",
  "alerts": [
+  {
+   "id": "0b17393212823b72",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "message": "Inpris $0.05, utpris $0.2 per miljon tokens. Kontext: 1048576 tokens.",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "ec25ae40b019854c",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1017",
+   "message": "Inpris $0.026 → $0.036, utpris $0.26 → $0.5 per miljon tokens (92 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "b1d0d6fc99368ff3",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Reflection: Beam 1.0 501B A23B",
+   "message": "Inpris $0.25 → $0.3, utpris $1 → $1 per miljon tokens (20 %).",
+   "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "1e82c47a765802c4",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: inclusionAI: Ling 3.1 Flash",
+   "message": "Inpris $0.3 → $0.075, utpris $0.9 → $0.225 per miljon tokens (75 %).",
+   "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "d297ead240aa747d",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Pro Latest",
+   "message": "Inpris $0.54912 → $0.55, utpris $1.64736 → $2 per miljon tokens (21 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "7883774c3f8a62dc",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Flash Latest",
+   "message": "Inpris $0.075 → $0.15, utpris $0.3 → $0.6 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "4217627fd17de490",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM Flash Latest",
+   "message": "Inpris $0.0356 → $0.042, utpris $0.0815 → $0.184 per miljon tokens (126 %).",
+   "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "32b4c83f4eb4a504",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.3 Flash",
+   "message": "Inpris $0.074 → $0.042, utpris $0.24 → $0.184 per miljon tokens (43 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "68efe9ce8b451e5e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM Latest",
+   "message": "Inpris $1.2 → $1.4, utpris $4 → $4.4 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/~z-ai/glm-latest",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "601b91ea428c6a35",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.8 27B",
+   "message": "Inpris $0.45 → $0.035, utpris $3 → $1.5 per miljon tokens (92 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.8-27b",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "ef6716a131474775",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: NVIDIA: Nemotron 3.5 Lightning",
+   "message": "Inpris $0.02 → $0.03, utpris $0.09 → $0.15 per miljon tokens (67 %).",
+   "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "9a96544f61b96168",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Flash Latest",
+   "message": "Inpris $0.0458 → $0.06, utpris $0.27 → $0.18 per miljon tokens (33 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "f90e05793855ddd8",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MoonshotAI: Kimi K3",
+   "message": "Inpris $1.5 → $0.192, utpris $7.5 → $15.9 per miljon tokens (112 %).",
+   "url": "https://openrouter.ai/moonshotai/kimi-k3",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "0c32002ba9fce037",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: NVIDIA: Nemotron 3 Ultra",
+   "message": "Inpris $0.3 → $0.5, utpris $1.2 → $2.2 per miljon tokens (83 %).",
+   "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "29ded99b7b0cb4a5",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0423",
+   "message": "Inpris $0.77923 → $0.888188, utpris $1.5687 → $1.5075 per miljon tokens (14 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "cb2a93e4984c3124",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 4.7",
+   "message": "Inpris $0.6 → $0.4, utpris $2.2 → $1.75 per miljon tokens (33 %).",
+   "url": "https://openrouter.ai/z-ai/glm-4.7",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "238f62e8918d592e",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Meet Skydive",
+   "message": "Matchar nyckelordet \"GPT\". Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "url": "https://openai.com/index/meet-skydive",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "edbe3efd39849af0",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: ukisai/Swift-Qwen4-35B-A3B",
+   "message": "529 likes och 4050 nedladdningar, skapad 2026-12-07.",
+   "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
+  {
+   "id": "bc8d222708b3d40c",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+   "message": "557 likes och 1241772 nedladdningar, skapad 2026-12-07.",
+   "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+   "triggered_at": "2026-12-15T14:00:00Z",
+   "emailed": false
+  },
   {
    "id": "3914e030b712ccaa",
    "rule": "Ny modell från stora leverantörer",

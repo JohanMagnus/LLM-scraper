@@ -1,6 +1,186 @@
 {
- "generated_at": "2026-12-15T14:00:00Z",
+ "generated_at": "2026-12-16T08:38:18Z",
  "alerts": [
+  {
+   "id": "1518cc3755744ddb",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Google: Lyria 4",
+   "message": "Inpris $0, utpris $0 per miljon tokens. Kontext: 1048576 tokens.",
+   "url": "https://openrouter.ai/google/lyria-4",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "06402b3fb45693b8",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1214",
+   "message": "Inpris $0.15 → $0.3, utpris $0.6 → $1.2 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "23845e6a8c739f29",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Upstage: Solar Mini 4.5",
+   "message": "Inpris $0.01 → $0.03, utpris $0.04 → $0.12 per miljon tokens (200 %).",
+   "url": "https://openrouter.ai/upstage/solar-mini-4-5",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "f8e6a2f9210dbc6e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Thinking Machines: Inkling 2 Small",
+   "message": "Inpris $0.3 → $0.15, utpris $1 → $0.5 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "45b6ac6f1d94d391",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1017",
+   "message": "Inpris $0.036 → $0.045, utpris $0.5 → $0.25 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "5db7b9ec954648e4",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Pro Latest",
+   "message": "Inpris $0.55 → $1.32, utpris $2 → $3.96 per miljon tokens (140 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "14f17200b5bc25ff",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Flash Latest",
+   "message": "Inpris $0.15 → $0.3, utpris $0.6 → $1.2 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "a5a1404befdf16d2",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM Flash Latest",
+   "message": "Inpris $0.042 → $0.074, utpris $0.184 → $0.24 per miljon tokens (76 %).",
+   "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "6e57d69e9a847193",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.3 Flash",
+   "message": "Inpris $0.042 → $0.074, utpris $0.184 → $0.24 per miljon tokens (76 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "8dbd15ac16774132",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4 Pro 0813",
+   "message": "Inpris $0.55 → $1.32, utpris $2 → $3.96 per miljon tokens (140 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "cc6a540caa84d9e5",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.5-9B",
+   "message": "Inpris $0.085 → $0.074, utpris $0.125 → $0.108 per miljon tokens (14 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.5-9b",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "59ac2a60af62cfa9",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V3",
+   "message": "Inpris $0.32 → $0.2574, utpris $0.89 → $1.0287 per miljon tokens (20 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-chat",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "935365f1c06f865a",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Dynamic Weird Machine Programming",
+   "message": "Matchar nyckelordet \"GPT\". OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "585fdc339f608e25",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: How Meesho lets AI clear low-risk pull requests",
+   "message": "Matchar nyckelordet \"GPT\". Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "582856e1934b129f",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Google: How Gemini 4 is helping scientists accelerate their research",
+   "message": "Matchar nyckelordet \"Gemini\". Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "64d0e39a5a91a304",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Google DeepMind: How Gemini 4 is helping scientists accelerate their research",
+   "message": "Matchar nyckelordet \"Gemini\".",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "75e186caf1960753",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Google DeepMind: Gemini Decision 2: A frontier decision model",
+   "message": "Matchar nyckelordet \"Gemini\".",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
+  {
+   "id": "2dc9ce86f1b8cf4f",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Anthropic: Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "message": "Matchar nyckelordet \"Claude\". Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "triggered_at": "2026-12-16T08:38:18Z",
+   "emailed": false
+  },
   {
    "id": "0b17393212823b72",
    "rule": "Ny modell från stora leverantörer",

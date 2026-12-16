@@ -1,6 +1,123 @@
 {
- "generated_at": "2026-12-15T14:00:00Z",
+ "generated_at": "2026-12-16T08:38:18Z",
  "posts": [
+  {
+   "id": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "provider": "Google DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "published": "2026-12-15T18:01:30Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": ""
+  },
+  {
+   "id": "https://openai.com/index/the-judgement-bubble",
+   "provider": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15T18:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+  },
+  {
+   "id": "https://openai.com/index/dynamic-weird-machine-programming",
+   "provider": "OpenAI",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published": "2026-12-15T18:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "provider": "Google",
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "published": "2026-12-15T18:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "a video showing the flow launch film"
+  },
+  {
+   "id": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "provider": "Google DeepMind",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "published": "2026-12-15T17:53:30Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": ""
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "provider": "Google",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "published": "2026-12-15T17:30:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "provider": "Google",
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "published": "2026-12-15T15:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "provider": "Google",
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "published": "2026-12-15T14:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
+  },
+  {
+   "id": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "provider": "Google DeepMind",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "published": "2026-12-15T09:55:26Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": ""
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "provider": "OpenAI",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "published": "2026-12-15T08:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+  },
+  {
+   "id": "https://openai.com/index/enterprise-ai-in-2027",
+   "provider": "OpenAI",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "published": "2026-12-15T06:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+  },
+  {
+   "id": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "provider": "Anthropic",
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
+  },
+  {
+   "id": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "provider": "Anthropic",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "published": "2026-12-15T00:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+  },
   {
    "id": "https://openai.com/index/norad-tracks-santa-2026",
    "provider": "OpenAI",
@@ -38,13 +155,13 @@
    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
   },
   {
-   "id": "https://openai.com/business/customer-stories/mixi-codex",
+   "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "provider": "OpenAI",
-   "title": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published": "2026-12-14T00:00:00Z",
    "first_seen": "2026-12-15T14:00:00Z",
-   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
   },
   {
    "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -56,13 +173,13 @@
    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
   },
   {
-   "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "id": "https://openai.com/business/customer-stories/mixi-codex",
    "provider": "OpenAI",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
    "published": "2026-12-14T00:00:00Z",
    "first_seen": "2026-12-15T14:00:00Z",
-   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
   },
   {
    "id": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -245,15 +362,6 @@
    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
   },
   {
-   "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "provider": "Google",
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "published": "2026-12-08T17:00:00Z",
-   "first_seen": "2026-12-08T18:36:26Z",
-   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
-  },
-  {
    "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
    "provider": "Google",
    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
@@ -261,6 +369,15 @@
    "published": "2026-12-08T17:00:00Z",
    "first_seen": "2026-12-08T18:36:26Z",
    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+  },
+  {
+   "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "provider": "Google",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "published": "2026-12-08T17:00:00Z",
+   "first_seen": "2026-12-08T18:36:26Z",
+   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
   },
   {
    "id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
@@ -461,15 +578,6 @@
    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
   },
   {
-   "id": "https://openai.com/business/customer-stories/godaddy",
-   "provider": "OpenAI",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "published": "2026-12-02T00:00:00Z",
-   "first_seen": "2026-12-03T07:33:06Z",
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
-  },
-  {
    "id": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
    "provider": "Anthropic",
    "title": "Joint statement on transition to post-quantum cryptography",
@@ -477,6 +585,15 @@
    "published": "2026-12-02T00:00:00Z",
    "first_seen": "2026-12-03T07:33:06Z",
    "summary": ""
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/godaddy",
+   "provider": "OpenAI",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "published": "2026-12-02T00:00:00Z",
+   "first_seen": "2026-12-03T07:33:06Z",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
   },
   {
    "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:00:00Z",
+ "generated_at": "2026-12-16T08:38:18Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -18,6 +18,11 @@
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.01,
     "price_out": 0.04
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.03,
+    "price_out": 0.12
    }
   ],
   "upstage/solar-pro-4-contributor": [
@@ -245,6 +250,11 @@
     "date": "2026-12-12T09:40:05Z",
     "price_in": 0.3,
     "price_out": 1.0
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.15,
+    "price_out": 0.5
    }
   ],
   "anthropic/claude-fable-5.2": [
@@ -526,6 +536,11 @@
     "date": "2026-12-15T14:00:00Z",
     "price_in": 0.036,
     "price_out": 0.5
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.045,
+    "price_out": 0.25
    }
   ],
   "deepseek/deepseek-v4.1-flash-1017:batch": [
@@ -1004,6 +1019,11 @@
     "date": "2026-12-15T14:00:00Z",
     "price_in": 0.55,
     "price_out": 2.0
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 1.32,
+    "price_out": 3.96
    }
   ],
   "~deepseek/deepseek-flash-latest": [
@@ -1031,6 +1051,11 @@
     "date": "2026-12-15T14:00:00Z",
     "price_in": 0.15,
     "price_out": 0.6
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.3,
+    "price_out": 1.2
    }
   ],
   "inference-net/schematron-v2-turbo": [
@@ -1317,6 +1342,11 @@
     "date": "2026-12-15T14:00:00Z",
     "price_in": 0.042,
     "price_out": 0.184
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.074,
+    "price_out": 0.24
    }
   ],
   "qwen/qwen3.8-flash": [
@@ -1381,6 +1411,11 @@
     "date": "2026-12-15T14:00:00Z",
     "price_in": 0.042,
     "price_out": 0.184
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.074,
+    "price_out": 0.24
    }
   ],
   "z-ai/glm-5.3-flash:batch": [
@@ -1578,6 +1613,11 @@
     "date": "2026-12-10T22:53:59Z",
     "price_in": 0.55,
     "price_out": 2.0
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 1.32,
+    "price_out": 3.96
    }
   ],
   "x-ai/grok-4.6": [
@@ -2593,6 +2633,11 @@
     "date": "2026-12-15T14:00:00Z",
     "price_in": 0.888188,
     "price_out": 1.5075
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.888188,
+    "price_out": 1.5082
    }
   ],
   "deepseek/deepseek-v4-flash": [
@@ -2946,6 +2991,11 @@
     "date": "2026-12-15T14:00:00Z",
     "price_in": 0.085,
     "price_out": 0.125
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.074,
+    "price_out": 0.108
    }
   ],
   "openai/gpt-5.4-pro": [
@@ -3001,6 +3051,11 @@
    {
     "date": "2026-11-30T11:14:32Z",
     "price_in": 0.14,
+    "price_out": 1.0
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.15,
     "price_out": 1.0
    }
   ],
@@ -4161,6 +4216,11 @@
     "date": "2026-12-07T08:21:58Z",
     "price_in": 0.32,
     "price_out": 0.89
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.2574,
+    "price_out": 1.0287
    }
   ],
   "cohere/command-r7b-12-2024": [
@@ -4805,6 +4865,11 @@
     "date": "2026-12-14T14:16:51Z",
     "price_in": 0.15,
     "price_out": 0.6
+   },
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.3,
+    "price_out": 1.2
    }
   ],
   "~z-ai/glm-latest:free": [
@@ -4826,6 +4891,41 @@
     "date": "2026-12-15T14:00:00Z",
     "price_in": 0.05,
     "price_out": 0.2
+   }
+  ],
+  "google/lyria-4": [
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "juice/juice-1": [
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 4.0,
+    "price_out": 22.0
+   }
+  ],
+  "qwen/qwen3.8-flash-next": [
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.15,
+    "price_out": 0.5
+   }
+  ],
+  "scaledown/toolcall-fast:free": [
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "meta/muse-ember-1.1": [
+   {
+    "date": "2026-12-16T08:38:18Z",
+    "price_in": 0.07,
+    "price_out": 0.35
    }
   ]
  }

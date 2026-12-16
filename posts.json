@@ -1,6 +1,60 @@
 {
- "generated_at": "2026-12-16T08:38:18Z",
+ "generated_at": "2026-12-16T21:07:54Z",
  "posts": [
+  {
+   "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "provider": "Google DeepMind",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "published": "2026-12-16T20:03:38Z",
+   "first_seen": "2026-12-16T21:07:54Z",
+   "summary": ""
+  },
+  {
+   "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "provider": "Google DeepMind",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "published": "2026-12-16T16:00:35Z",
+   "first_seen": "2026-12-16T21:07:54Z",
+   "summary": ""
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "provider": "Google",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "published": "2026-12-16T16:00:00Z",
+   "first_seen": "2026-12-16T21:07:54Z",
+   "summary": "Gemini Titanium logo on a metallic blue background"
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "provider": "OpenAI",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T21:07:54Z",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "provider": "OpenAI",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T21:07:54Z",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+  },
+  {
+   "id": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "provider": "Anthropic",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T21:07:54Z",
+   "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+  },
   {
    "id": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
    "provider": "Google DeepMind",
@@ -11,15 +65,6 @@
    "summary": ""
   },
   {
-   "id": "https://openai.com/index/the-judgement-bubble",
-   "provider": "OpenAI",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published": "2026-12-15T18:00:00Z",
-   "first_seen": "2026-12-16T08:38:18Z",
-   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-  },
-  {
    "id": "https://openai.com/index/dynamic-weird-machine-programming",
    "provider": "OpenAI",
    "title": "Dynamic Weird Machine Programming",
@@ -27,6 +72,15 @@
    "published": "2026-12-15T18:00:00Z",
    "first_seen": "2026-12-16T08:38:18Z",
    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+  },
+  {
+   "id": "https://openai.com/index/the-judgement-bubble",
+   "provider": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15T18:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
   },
   {
    "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -164,15 +218,6 @@
    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
   },
   {
-   "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "provider": "OpenAI",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "published": "2026-12-14T00:00:00Z",
-   "first_seen": "2026-12-15T14:00:00Z",
-   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
-  },
-  {
    "id": "https://openai.com/business/customer-stories/mixi-codex",
    "provider": "OpenAI",
    "title": "How teams across MIXI build software with Codex",
@@ -180,6 +225,15 @@
    "published": "2026-12-14T00:00:00Z",
    "first_seen": "2026-12-15T14:00:00Z",
    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "provider": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-15T14:00:00Z",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
   },
   {
    "id": "https://openai.com/index/introducing-gpt-6-3-astra",
@@ -362,15 +416,6 @@
    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
   },
   {
-   "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "provider": "Google",
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "published": "2026-12-08T17:00:00Z",
-   "first_seen": "2026-12-08T18:36:26Z",
-   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
-  },
-  {
    "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
    "provider": "Google",
    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -378,6 +423,15 @@
    "published": "2026-12-08T17:00:00Z",
    "first_seen": "2026-12-08T18:36:26Z",
    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+  },
+  {
+   "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "provider": "Google",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "published": "2026-12-08T17:00:00Z",
+   "first_seen": "2026-12-08T18:36:26Z",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
   },
   {
    "id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",

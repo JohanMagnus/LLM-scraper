@@ -1,6 +1,126 @@
 {
- "generated_at": "2026-12-17T13:13:57Z",
+ "generated_at": "2026-12-17T22:09:58Z",
  "alerts": [
+  {
+   "id": "0fe31c0cf0194fc6",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Mistral: Mistral 5 Flash",
+   "message": "Inpris $0.105, utpris $0.3 per miljon tokens. Kontext: 1048576 tokens.",
+   "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "fd9704a28cffed95",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Mistral: Mistral 5 Nano",
+   "message": "Inpris $0.0525, utpris $0.15 per miljon tokens. Kontext: 1048576 tokens.",
+   "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "092abb5e5301334c",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: RadixArk: DaisyRose 27B",
+   "message": "Inpris $0.15 → $0.2, utpris $1.875 → $2.5 per miljon tokens (33 %).",
+   "url": "https://openrouter.ai/radixark/daisyrose-27b",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "bd984f3840eabd4e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.15 → $0.075, utpris $0.6 → $0.3 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "7ef6db9f42bcdfb7",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1017",
+   "message": "Inpris $0.045 → $0.1, utpris $0.25 → $0.4 per miljon tokens (122 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "d5e050883789369f",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.8 27B",
+   "message": "Inpris $0.45 → $0.04, utpris $3 → $1.35 per miljon tokens (91 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.8-27b",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "4dcc4fff08005c5f",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B ",
+   "message": "Inpris $0.09 → $0.0765, utpris $0.27 → $0.2295 per miljon tokens (15 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "da7f6c691b582df8",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.5-9B",
+   "message": "Inpris $0.085 → $0.072, utpris $0.125 → $0.106 per miljon tokens (15 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.5-9b",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "7950a8812a7e78aa",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V3.2",
+   "message": "Inpris $0.26 → $0.28, utpris $0.38 → $0.42 per miljon tokens (11 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v3.2",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "e38ee5a91919abf2",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Global post-election report",
+   "message": "Matchar nyckelordet \"GPT\". OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "url": "https://openai.com/index/global-post-election-report",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "49b2ddfa3ec96f39",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Mistral: Mistral 5. Nano and Flash",
+   "message": "Matchar nyckelordet \"Mistral\".",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
+  {
+   "id": "52eac1ea39c7060b",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: Cloudflare/clef-2",
+   "message": "506 likes och 3436 nedladdningar, skapad 2026-12-08.",
+   "url": "https://huggingface.co/Cloudflare/clef-2",
+   "triggered_at": "2026-12-17T22:09:58Z",
+   "emailed": false
+  },
   {
    "id": "63f9a31d1b319db2",
    "rule": "Prisändring över 10 %",

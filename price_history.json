@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:57:55Z",
+ "generated_at": "2026-12-17T13:13:57Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -423,6 +423,11 @@
     "date": "2026-12-14T14:16:51Z",
     "price_in": 0.21,
     "price_out": 8.1
+   },
+   {
+    "date": "2026-12-17T13:13:57Z",
+    "price_in": 0.207,
+    "price_out": 8.1
    }
   ],
   "moonshotai/kimi-k3.1-pro:batch": [
@@ -597,6 +602,11 @@
     "date": "2026-12-17T05:57:55Z",
     "price_in": 0.26,
     "price_out": 1.0
+   },
+   {
+    "date": "2026-12-17T13:13:57Z",
+    "price_in": 0.125,
+    "price_out": 0.4
    }
   ],
   "prism-ml/ternary-bonsai-2-9b": [
@@ -1556,6 +1566,11 @@
     "date": "2026-12-15T14:00:00Z",
     "price_in": 0.035,
     "price_out": 1.5
+   },
+   {
+    "date": "2026-12-17T13:13:57Z",
+    "price_in": 0.45,
+    "price_out": 3.0
    }
   ],
   "qwen/qwen3.8-27b:batch": [
@@ -2546,6 +2561,11 @@
     "date": "2026-12-10T22:53:59Z",
     "price_in": 0.12,
     "price_out": 0.9
+   },
+   {
+    "date": "2026-12-17T13:13:57Z",
+    "price_in": 0.117,
+    "price_out": 0.878
    }
   ],
   "qwen/qwen3.6-27b": [
@@ -2854,6 +2874,11 @@
     "date": "2026-12-16T21:07:54Z",
     "price_in": 0.0765,
     "price_out": 0.2295
+   },
+   {
+    "date": "2026-12-17T13:13:57Z",
+    "price_in": 0.09,
+    "price_out": 0.27
    }
   ],
   "google/gemma-4-26b-a4b-it:free": [
@@ -3485,6 +3510,11 @@
     "date": "2026-12-05T20:34:47Z",
     "price_in": 0.28,
     "price_out": 0.42
+   },
+   {
+    "date": "2026-12-17T13:13:57Z",
+    "price_in": 0.26,
+    "price_out": 0.38
    }
   ],
   "anthropic/claude-opus-4.5": [
@@ -4618,6 +4648,11 @@
     "date": "2026-12-14T14:16:51Z",
     "price_in": 0.21,
     "price_out": 8.1
+   },
+   {
+    "date": "2026-12-17T13:13:57Z",
+    "price_in": 0.207,
+    "price_out": 8.1
    }
   ],
   "stepfun/step-5": [
@@ -4714,6 +4749,11 @@
     "date": "2026-12-09T11:32:36Z",
     "price_in": 0.024,
     "price_out": 0.144
+   },
+   {
+    "date": "2026-12-17T13:13:57Z",
+    "price_in": 0.02,
+    "price_out": 0.15
    }
   ],
   "anthropic/claude-mythos-5.2": [

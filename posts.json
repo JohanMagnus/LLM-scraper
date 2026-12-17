@@ -1,6 +1,15 @@
 {
- "generated_at": "2026-12-17T05:57:55Z",
+ "generated_at": "2026-12-17T13:13:57Z",
  "posts": [
+  {
+   "id": "https://openai.com/business/customer-stories/perfectted",
+   "provider": "OpenAI",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "published": "2026-12-17T00:00:00Z",
+   "first_seen": "2026-12-17T13:13:57Z",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+  },
   {
    "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "provider": "Google DeepMind",
@@ -65,15 +74,6 @@
    "summary": ""
   },
   {
-   "id": "https://openai.com/index/dynamic-weird-machine-programming",
-   "provider": "OpenAI",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "published": "2026-12-15T18:00:00Z",
-   "first_seen": "2026-12-16T08:38:18Z",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
-  },
-  {
    "id": "https://openai.com/index/the-judgement-bubble",
    "provider": "OpenAI",
    "title": "The judgement bubble",
@@ -81,6 +81,15 @@
    "published": "2026-12-15T18:00:00Z",
    "first_seen": "2026-12-16T08:38:18Z",
    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+  },
+  {
+   "id": "https://openai.com/index/dynamic-weird-machine-programming",
+   "provider": "OpenAI",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "published": "2026-12-15T18:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
   },
   {
    "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -209,13 +218,13 @@
    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
   },
   {
-   "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "provider": "OpenAI",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "published": "2026-12-14T00:00:00Z",
    "first_seen": "2026-12-15T14:00:00Z",
-   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
   },
   {
    "id": "https://openai.com/business/customer-stories/mixi-codex",
@@ -227,13 +236,13 @@
    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
   },
   {
-   "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "provider": "OpenAI",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "published": "2026-12-14T00:00:00Z",
    "first_seen": "2026-12-15T14:00:00Z",
-   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
   },
   {
    "id": "https://openai.com/index/introducing-gpt-6-3-astra",

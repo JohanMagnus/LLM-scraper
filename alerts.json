@@ -1,6 +1,56 @@
 {
- "generated_at": "2026-12-17T05:57:55Z",
+ "generated_at": "2026-12-17T13:13:57Z",
  "alerts": [
+  {
+   "id": "63f9a31d1b319db2",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen4 35B A3B",
+   "message": "Inpris $0.024 → $0.02, utpris $0.144 → $0.15 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+   "triggered_at": "2026-12-17T13:13:57Z",
+   "emailed": false
+  },
+  {
+   "id": "8fb4a2e42de0cfa4",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Reflection: Beam 1.0 501B A23B",
+   "message": "Inpris $0.26 → $0.125, utpris $1 → $0.4 per miljon tokens (60 %).",
+   "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+   "triggered_at": "2026-12-17T13:13:57Z",
+   "emailed": false
+  },
+  {
+   "id": "3e8b3ec9ff04c486",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.8 27B",
+   "message": "Inpris $0.035 → $0.45, utpris $1.5 → $3 per miljon tokens (1186 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.8-27b",
+   "triggered_at": "2026-12-17T13:13:57Z",
+   "emailed": false
+  },
+  {
+   "id": "f7c8a77731a9ff18",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B ",
+   "message": "Inpris $0.0765 → $0.09, utpris $0.2295 → $0.27 per miljon tokens (18 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+   "triggered_at": "2026-12-17T13:13:57Z",
+   "emailed": false
+  },
+  {
+   "id": "c46d04d2225b87a0",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: PerfectTed is making AI everyone’s advantage",
+   "message": "Matchar nyckelordet \"GPT\". Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "triggered_at": "2026-12-17T13:13:57Z",
+   "emailed": false
+  },
   {
    "id": "b73eb6fcfec9aa20",
    "rule": "Prisändring över 10 %",

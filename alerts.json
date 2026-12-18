@@ -1,6 +1,156 @@
 {
- "generated_at": "2026-12-18T12:52:53Z",
+ "generated_at": "2026-12-18T22:03:24Z",
  "alerts": [
+  {
+   "id": "4370155cf4f8c5c9",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Google: Gemini Helium",
+   "message": "Inpris $1.5, utpris $7.5 per miljon tokens. Kontext: 1048576 tokens.",
+   "url": "https://openrouter.ai/google/gemini-helium",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "b2bc9832b5ca35cc",
+   "rule": "Ny modell från stora leverantörer",
+   "type": "new_model",
+   "title": "Ny modell: Google: Gemini Helium (batch)",
+   "message": "Inpris $0.75, utpris $3.75 per miljon tokens. Kontext: 1048576 tokens.",
+   "url": "https://openrouter.ai/google/gemini-helium:batch",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "dc82a387047be0a9",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.15 → $0.075, utpris $0.6 → $0.3 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "fce8f7213dfdbf66",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: NVIDIA: Nemotron 3.5 Lightning",
+   "message": "Inpris $0.03 → $0.02, utpris $0.15 → $0.096 per miljon tokens (36 %).",
+   "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "d8452bd1c446314e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Meta: Muse Glimmer 30B",
+   "message": "Inpris $0.13 → $0.3, utpris $0.9 → $1.2 per miljon tokens (131 %).",
+   "url": "https://openrouter.ai/meta/muse-glimmer-30b",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "48ad351a68bd2e45",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 4 26B A4B  (TEE)",
+   "message": "Inpris $0.04 → $0.032, utpris $0.146 → $0.117 per miljon tokens (20 %).",
+   "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:tee",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "e1564c29487a8b49",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V3",
+   "message": "Inpris $0.32 → $0.2574, utpris $0.89 → $1.0287 per miljon tokens (20 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-chat",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "91b1c97e61c064a9",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: How we built Intelligent UI in ChatGPT",
+   "message": "Matchar nyckelordet \"GPT\". Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "97de02b2ba63c312",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+   "message": "Matchar nyckelordet \"GPT\". GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "0fbae85e2d05abe7",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "OpenAI: Market beyond your means",
+   "message": "Matchar nyckelordet \"GPT\". Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "1c3838202d98f2c6",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Google: Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "message": "Matchar nyckelordet \"Gemini\". Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "b05d56ea4ecf99f7",
+   "rule": "Modellsläpp i bloggar",
+   "type": "keyword",
+   "title": "Google DeepMind: Introducing Gemini Helium",
+   "message": "Matchar nyckelordet \"Gemini\".",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "261202d88bf06d93",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "message": "1416 likes och 6081 nedladdningar, skapad 2026-12-16.",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "1a67511e0b668315",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "message": "516 likes och 1840 nedladdningar, skapad 2026-12-16.",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
+  {
+   "id": "536b57a471451397",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+   "message": "510 likes och 357581 nedladdningar, skapad 2026-12-14.",
+   "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+   "triggered_at": "2026-12-18T22:03:24Z",
+   "emailed": false
+  },
   {
    "id": "f3e6e4ad947d1445",
    "rule": "Prisändring över 10 %",

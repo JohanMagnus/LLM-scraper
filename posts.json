@@ -1,6 +1,51 @@
 {
- "generated_at": "2026-12-18T12:52:53Z",
+ "generated_at": "2026-12-18T22:03:24Z",
  "posts": [
+  {
+   "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "provider": "Google",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "published": "2026-12-18T16:00:00Z",
+   "first_seen": "2026-12-18T22:03:24Z",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+  },
+  {
+   "id": "https://openai.com/index/human-oversight-of-ai-research",
+   "provider": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30:00Z",
+   "first_seen": "2026-12-18T22:03:24Z",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+  },
+  {
+   "id": "https://openai.com/index/how-we-built-intelligent-ui",
+   "provider": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published": "2026-12-18T08:00:00Z",
+   "first_seen": "2026-12-18T22:03:24Z",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+  },
+  {
+   "id": "https://openai.com/index/introducing-gpt-live-1-2",
+   "provider": "OpenAI",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00Z",
+   "first_seen": "2026-12-18T22:03:24Z",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+  },
+  {
+   "id": "https://openai.com/index/market-beyond-your-means",
+   "provider": "OpenAI",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-18T22:03:24Z",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+  },
   {
    "id": "https://openai.com/index/global-post-election-report",
    "provider": "OpenAI",
@@ -119,15 +164,6 @@
    "summary": ""
   },
   {
-   "id": "https://openai.com/index/the-judgement-bubble",
-   "provider": "OpenAI",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "published": "2026-12-15T18:00:00Z",
-   "first_seen": "2026-12-16T08:38:18Z",
-   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
-  },
-  {
    "id": "https://openai.com/index/dynamic-weird-machine-programming",
    "provider": "OpenAI",
    "title": "Dynamic Weird Machine Programming",
@@ -135,6 +171,15 @@
    "published": "2026-12-15T18:00:00Z",
    "first_seen": "2026-12-16T08:38:18Z",
    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+  },
+  {
+   "id": "https://openai.com/index/the-judgement-bubble",
+   "provider": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "published": "2026-12-15T18:00:00Z",
+   "first_seen": "2026-12-16T08:38:18Z",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
   },
   {
    "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -494,6 +539,15 @@
    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
    "published": "2026-12-08T14:20:38Z",
    "first_seen": "2026-12-08T18:36:26Z",
+   "summary": ""
+  },
+  {
+   "id": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "provider": "Google DeepMind",
+   "title": "Introducing Gemini Helium",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "published": "2026-12-08T14:20:38Z",
+   "first_seen": "2026-12-18T22:03:24Z",
    "summary": ""
   },
   {

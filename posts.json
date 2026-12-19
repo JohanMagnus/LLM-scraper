@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:03:24Z",
+ "generated_at": "2026-12-19T05:19:11Z",
  "posts": [
   {
    "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -38,6 +38,24 @@
    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
   },
   {
+   "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "provider": "OpenAI",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-19T05:19:11Z",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/qodo",
+   "provider": "OpenAI",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-19T05:19:11Z",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+  },
+  {
    "id": "https://openai.com/index/market-beyond-your-means",
    "provider": "OpenAI",
    "title": "Market beyond your means",
@@ -45,6 +63,24 @@
    "published": "2026-12-18T00:00:00Z",
    "first_seen": "2026-12-18T22:03:24Z",
    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+  },
+  {
+   "id": "https://openai.com/index/faster-inference-with-etched",
+   "provider": "OpenAI",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-19T05:19:11Z",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+  },
+  {
+   "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "provider": "Anthropic",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published": "2026-12-18T00:00:00Z",
+   "first_seen": "2026-12-19T05:19:11Z",
+   "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
   },
   {
    "id": "https://openai.com/index/global-post-election-report",
@@ -317,15 +353,6 @@
    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
   },
   {
-   "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "provider": "OpenAI",
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "published": "2026-12-14T00:00:00Z",
-   "first_seen": "2026-12-15T14:00:00Z",
-   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
-  },
-  {
    "id": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
    "provider": "OpenAI",
    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
@@ -333,6 +360,15 @@
    "published": "2026-12-14T00:00:00Z",
    "first_seen": "2026-12-15T14:00:00Z",
    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+  },
+  {
+   "id": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "provider": "OpenAI",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "published": "2026-12-14T00:00:00Z",
+   "first_seen": "2026-12-15T14:00:00Z",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
   },
   {
    "id": "https://openai.com/index/introducing-gpt-6-3-astra",

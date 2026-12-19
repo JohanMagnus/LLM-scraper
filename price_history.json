@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:03:24Z",
+ "generated_at": "2026-12-19T05:19:11Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -544,6 +544,11 @@
     "date": "2026-12-18T22:03:24Z",
     "price_in": 0.075,
     "price_out": 0.3
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.15,
+    "price_out": 0.6
    }
   ],
   "deepseek/deepseek-v4.1-flash-1017": [
@@ -1136,6 +1141,11 @@
     "date": "2026-12-18T22:03:24Z",
     "price_in": 0.034,
     "price_out": 0.6
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.15,
+    "price_out": 0.6
    }
   ],
   "inference-net/schematron-v2-turbo": [
@@ -1626,6 +1636,11 @@
     "date": "2026-12-17T22:09:58Z",
     "price_in": 0.04,
     "price_out": 1.35
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.06,
+    "price_out": 1.96
    }
   ],
   "qwen/qwen3.8-27b:batch": [
@@ -2646,6 +2661,11 @@
     "date": "2026-12-18T12:52:53Z",
     "price_in": 0.12,
     "price_out": 0.9
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.117,
+    "price_out": 0.878
    }
   ],
   "qwen/qwen3.6-27b": [
@@ -2907,6 +2927,11 @@
     "date": "2026-12-17T05:57:55Z",
     "price_in": 1.4,
     "price_out": 4.4
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.94,
+    "price_out": 2.95
    }
   ],
   "google/gemma-4-26b-a4b-it": [
@@ -2989,6 +3014,11 @@
     "date": "2026-12-18T05:29:20Z",
     "price_in": 0.032878,
     "price_out": 0.120553
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.05625,
+    "price_out": 0.16875
    }
   ],
   "google/gemma-4-26b-a4b-it:free": [
@@ -3400,6 +3430,11 @@
     "date": "2026-11-30T11:14:32Z",
     "price_in": 1.0,
     "price_out": 3.2
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.6,
+    "price_out": 1.92
    }
   ],
   "anthropic/claude-opus-4.6": [
@@ -3490,6 +3525,11 @@
     "date": "2026-12-18T05:29:20Z",
     "price_in": 0.6,
     "price_out": 2.2
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.4,
+    "price_out": 1.75
    }
   ],
   "google/gemini-3-flash-preview": [
@@ -3982,6 +4022,11 @@
     "date": "2026-12-05T07:54:36Z",
     "price_in": 0.09,
     "price_out": 0.36
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.037,
+    "price_out": 0.17
    }
   ],
   "openai/gpt-oss-120b:batch": [
@@ -4375,6 +4420,11 @@
     "date": "2026-12-07T08:21:58Z",
     "price_in": 0.08,
     "price_out": 0.16
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.08,
+    "price_out": 0.45
    }
   ],
   "thedrummer/skyfall-36b-v2": [
@@ -4929,6 +4979,11 @@
     "date": "2026-12-18T12:52:53Z",
     "price_in": 0.06,
     "price_out": 0.36
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.02,
+    "price_out": 0.15
    }
   ],
   "anthropic/claude-mythos-5.2": [
@@ -4988,6 +5043,11 @@
     "date": "2026-12-18T05:29:20Z",
     "price_in": 0.036,
     "price_out": 0.22
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.029,
+    "price_out": 0.175
    }
   ],
   "thinkingmachines/inkling-2-mini:tee": [
@@ -5172,6 +5232,11 @@
     "date": "2026-12-18T05:29:20Z",
     "price_in": 0.12,
     "price_out": 0.37
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.096,
+    "price_out": 0.296
    }
   ],
   "qwen/qwen3.5-27b:tee": [
@@ -5239,6 +5304,11 @@
    {
     "date": "2026-12-18T22:03:24Z",
     "price_in": 0.034,
+    "price_out": 0.6
+   },
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.15,
     "price_out": 0.6
    }
   ],
@@ -5384,6 +5454,27 @@
     "date": "2026-12-18T22:03:24Z",
     "price_in": 1.85,
     "price_out": 9.5
+   }
+  ],
+  "prime-intellect/intellect-4": [
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.1,
+    "price_out": 0.4
+   }
+  ],
+  "prime-intellect/intellect-4:free": [
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.0,
+    "price_out": 0.0
+   }
+  ],
+  "amazon/ergo-1.0:batch": [
+   {
+    "date": "2026-12-19T05:19:11Z",
+    "price_in": 0.5,
+    "price_out": 1.5
    }
   ]
  }

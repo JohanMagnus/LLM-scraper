@@ -1,6 +1,36 @@
 {
- "generated_at": "2026-12-19T05:19:11Z",
+ "generated_at": "2026-12-19T12:18:35Z",
  "alerts": [
+  {
+   "id": "328f1045d30d6bac",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.5-9B",
+   "message": "Inpris $0.085 → $0.049, utpris $0.125 → $0.072 per miljon tokens (42 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.5-9b",
+   "triggered_at": "2026-12-19T12:18:35Z",
+   "emailed": false
+  },
+  {
+   "id": "974e2b1a37fac51b",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 3 27B",
+   "message": "Inpris $0.08 → $0.08, utpris $0.45 → $0.16 per miljon tokens (64 %).",
+   "url": "https://openrouter.ai/google/gemma-3-27b-it",
+   "triggered_at": "2026-12-19T12:18:35Z",
+   "emailed": false
+  },
+  {
+   "id": "1360ee49dea1b62d",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: meta-models/Muse-Glimmer-1.5-30B",
+   "message": "525 likes och 4645 nedladdningar, skapad 2026-12-10.",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "triggered_at": "2026-12-19T12:18:35Z",
+   "emailed": false
+  },
   {
    "id": "371ba9fa1b48a576",
    "rule": "Prisändring över 10 %",

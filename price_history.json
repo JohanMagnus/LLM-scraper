@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:19:11Z",
+ "generated_at": "2026-12-19T12:18:35Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -2666,6 +2666,11 @@
     "date": "2026-12-19T05:19:11Z",
     "price_in": 0.117,
     "price_out": 0.878
+   },
+   {
+    "date": "2026-12-19T12:18:35Z",
+    "price_in": 0.12,
+    "price_out": 0.9
    }
   ],
   "qwen/qwen3.6-27b": [
@@ -3251,6 +3256,11 @@
     "date": "2026-12-18T22:03:24Z",
     "price_in": 0.085,
     "price_out": 0.125
+   },
+   {
+    "date": "2026-12-19T12:18:35Z",
+    "price_in": 0.049,
+    "price_out": 0.072
    }
   ],
   "openai/gpt-5.4-pro": [
@@ -4425,6 +4435,11 @@
     "date": "2026-12-19T05:19:11Z",
     "price_in": 0.08,
     "price_out": 0.45
+   },
+   {
+    "date": "2026-12-19T12:18:35Z",
+    "price_in": 0.08,
+    "price_out": 0.16
    }
   ],
   "thedrummer/skyfall-36b-v2": [
@@ -5475,6 +5490,20 @@
     "date": "2026-12-19T05:19:11Z",
     "price_in": 0.5,
     "price_out": 1.5
+   }
+  ],
+  "meta/muse-glimmer-1.5": [
+   {
+    "date": "2026-12-19T12:18:35Z",
+    "price_in": 0.3,
+    "price_out": 1.2
+   }
+  ],
+  "qwen/qwen4-35b-a3b:batch": [
+   {
+    "date": "2026-12-19T12:18:35Z",
+    "price_in": 0.03,
+    "price_out": 0.18
    }
   ]
  }

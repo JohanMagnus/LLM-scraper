@@ -1,6 +1,56 @@
 {
- "generated_at": "2026-12-19T12:18:35Z",
+ "generated_at": "2026-12-19T21:24:25Z",
  "alerts": [
+  {
+   "id": "603ee6de82f10325",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1214",
+   "message": "Inpris $0.15 → $0.034, utpris $0.6 → $0.6 per miljon tokens (77 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "triggered_at": "2026-12-19T21:24:25Z",
+   "emailed": false
+  },
+  {
+   "id": "9445b33fcf33cb39",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.15 → $0.075, utpris $0.6 → $0.3 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-19T21:24:25Z",
+   "emailed": false
+  },
+  {
+   "id": "a946f7beb7bec7b7",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek Flash Latest",
+   "message": "Inpris $0.15 → $0.034, utpris $0.6 → $0.6 per miljon tokens (77 %).",
+   "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+   "triggered_at": "2026-12-19T21:24:25Z",
+   "emailed": false
+  },
+  {
+   "id": "45b7a9514764e880",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.5-9B",
+   "message": "Inpris $0.049 → $0.085, utpris $0.072 → $0.125 per miljon tokens (74 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.5-9b",
+   "triggered_at": "2026-12-19T21:24:25Z",
+   "emailed": false
+  },
+  {
+   "id": "5ce9bda25dd496b1",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+   "message": "512 likes och 468812 nedladdningar, skapad 2026-12-08.",
+   "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+   "triggered_at": "2026-12-19T21:24:25Z",
+   "emailed": false
+  },
   {
    "id": "328f1045d30d6bac",
    "rule": "Prisändring över 10 %",

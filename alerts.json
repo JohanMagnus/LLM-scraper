@@ -1,6 +1,66 @@
 {
- "generated_at": "2026-12-19T21:24:25Z",
+ "generated_at": "2026-12-20T05:09:03Z",
  "alerts": [
+  {
+   "id": "2deba755ce58af23",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.075 → $0.15, utpris $0.3 → $0.6 per miljon tokens (100 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-20T05:09:03Z",
+   "emailed": false
+  },
+  {
+   "id": "9b90466a61fe955c",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1017",
+   "message": "Inpris $0.1 → $0.098, utpris $0.4 → $0.294 per miljon tokens (27 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
+   "triggered_at": "2026-12-20T05:09:03Z",
+   "emailed": false
+  },
+  {
+   "id": "755f635967d9b3ea",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.5-35B-A3B",
+   "message": "Inpris $0.065 → $0.15, utpris $0.75 → $1 per miljon tokens (131 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
+   "triggered_at": "2026-12-20T05:09:03Z",
+   "emailed": false
+  },
+  {
+   "id": "5f2db4cf6188d341",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MoonshotAI: Kimi K2.5",
+   "message": "Inpris $0.5 → $0.6, utpris $2.5 → $3 per miljon tokens (20 %).",
+   "url": "https://openrouter.ai/moonshotai/kimi-k2.5",
+   "triggered_at": "2026-12-20T05:09:03Z",
+   "emailed": false
+  },
+  {
+   "id": "db5641fd0873e458",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 3 27B",
+   "message": "Inpris $0.08 → $0.08, utpris $0.16 → $0.45 per miljon tokens (181 %).",
+   "url": "https://openrouter.ai/google/gemma-3-27b-it",
+   "triggered_at": "2026-12-20T05:09:03Z",
+   "emailed": false
+  },
+  {
+   "id": "daf4e3a357575b74",
+   "rule": "Trendar på Hugging Face",
+   "type": "hf_likes",
+   "title": "Trendar på Hugging Face: unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+   "message": "507 likes och 1469690 nedladdningar, skapad 2026-12-14.",
+   "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+   "triggered_at": "2026-12-20T05:09:03Z",
+   "emailed": false
+  },
   {
    "id": "603ee6de82f10325",
    "rule": "Prisändring över 10 %",

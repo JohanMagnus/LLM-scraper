@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:24:25Z",
+ "generated_at": "2026-12-20T05:09:03Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -554,6 +554,11 @@
     "date": "2026-12-19T21:24:25Z",
     "price_in": 0.075,
     "price_out": 0.3
+   },
+   {
+    "date": "2026-12-20T05:09:03Z",
+    "price_in": 0.15,
+    "price_out": 0.6
    }
   ],
   "deepseek/deepseek-v4.1-flash-1017": [
@@ -596,6 +601,11 @@
     "date": "2026-12-17T22:09:58Z",
     "price_in": 0.1,
     "price_out": 0.4
+   },
+   {
+    "date": "2026-12-20T05:09:03Z",
+    "price_in": 0.098,
+    "price_out": 0.294
    }
   ],
   "deepseek/deepseek-v4.1-flash-1017:batch": [
@@ -2686,6 +2696,11 @@
     "date": "2026-12-19T21:24:25Z",
     "price_in": 0.117,
     "price_out": 0.878
+   },
+   {
+    "date": "2026-12-20T05:09:03Z",
+    "price_in": 0.12,
+    "price_out": 0.9
    }
   ],
   "qwen/qwen3.6-27b": [
@@ -3347,6 +3362,11 @@
     "date": "2026-12-16T21:07:54Z",
     "price_in": 0.065,
     "price_out": 0.75
+   },
+   {
+    "date": "2026-12-20T05:09:03Z",
+    "price_in": 0.15,
+    "price_out": 1.0
    }
   ],
   "qwen/qwen3.5-27b": [
@@ -3498,6 +3518,11 @@
     "date": "2026-12-03T07:33:06Z",
     "price_in": 0.5,
     "price_out": 2.5
+   },
+   {
+    "date": "2026-12-20T05:09:03Z",
+    "price_in": 0.6,
+    "price_out": 3.0
    }
   ],
   "writer/palmyra-x5": [
@@ -4460,6 +4485,11 @@
     "date": "2026-12-19T12:18:35Z",
     "price_in": 0.08,
     "price_out": 0.16
+   },
+   {
+    "date": "2026-12-20T05:09:03Z",
+    "price_in": 0.08,
+    "price_out": 0.45
    }
   ],
   "thedrummer/skyfall-36b-v2": [

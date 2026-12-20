@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:09:03Z",
+ "generated_at": "2026-12-20T12:26:10Z",
  "history": {
   "inclusionai/lingsante-3.1-air-vl": [
    {
@@ -3523,6 +3523,11 @@
     "date": "2026-12-20T05:09:03Z",
     "price_in": 0.6,
     "price_out": 3.0
+   },
+   {
+    "date": "2026-12-20T12:26:10Z",
+    "price_in": 0.5,
+    "price_out": 2.5
    }
   ],
   "writer/palmyra-x5": [
@@ -4949,6 +4954,11 @@
     "date": "2026-12-18T05:29:20Z",
     "price_in": 0.78,
     "price_out": 2.34
+   },
+   {
+    "date": "2026-12-20T12:26:10Z",
+    "price_in": 1.0,
+    "price_out": 3.0
    }
   ],
   "scaledown/toolcall:free": [

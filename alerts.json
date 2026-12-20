@@ -1,6 +1,26 @@
 {
- "generated_at": "2026-12-20T05:09:03Z",
+ "generated_at": "2026-12-20T12:26:10Z",
  "alerts": [
+  {
+   "id": "f36dd6a80f488726",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Amazon Ergo",
+   "message": "Inpris $0.78 → $1, utpris $2.34 → $3 per miljon tokens (28 %).",
+   "url": "https://openrouter.ai/amazon/ergo-1.0",
+   "triggered_at": "2026-12-20T12:26:10Z",
+   "emailed": false
+  },
+  {
+   "id": "7a2e1cf159207445",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MoonshotAI: Kimi K2.5",
+   "message": "Inpris $0.6 → $0.5, utpris $3 → $2.5 per miljon tokens (17 %).",
+   "url": "https://openrouter.ai/moonshotai/kimi-k2.5",
+   "triggered_at": "2026-12-20T12:26:10Z",
+   "emailed": false
+  },
   {
    "id": "2deba755ce58af23",
    "rule": "Prisändring över 10 %",

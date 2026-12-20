@@ -1,6 +1,66 @@
 {
- "generated_at": "2026-12-20T12:26:10Z",
+ "generated_at": "2026-12-20T21:40:32Z",
  "alerts": [
+  {
+   "id": "f31ed46d2cfe9022",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+   "message": "Inpris $0.05 → $0.045, utpris $0.15 → $0.109 per miljon tokens (27 %).",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+   "triggered_at": "2026-12-20T21:40:32Z",
+   "emailed": false
+  },
+  {
+   "id": "5dc41cd3a0fdec7e",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: MiniMax: MiniMax M3.1 Flash",
+   "message": "Inpris $0.15 → $0.075, utpris $0.6 → $0.3 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+   "triggered_at": "2026-12-20T21:40:32Z",
+   "emailed": false
+  },
+  {
+   "id": "912e51c2cb107832",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Z.ai: GLM 5.1 (TEE)",
+   "message": "Inpris $0.94 → $1.25, utpris $2.95 → $4 per miljon tokens (36 %).",
+   "url": "https://openrouter.ai/z-ai/glm-5.1:tee",
+   "triggered_at": "2026-12-20T21:40:32Z",
+   "emailed": false
+  },
+  {
+   "id": "9ffad0f50712c30a",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.5-9B",
+   "message": "Inpris $0.085 → $0.075, utpris $0.125 → $0.11 per miljon tokens (12 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.5-9b",
+   "triggered_at": "2026-12-20T21:40:32Z",
+   "emailed": false
+  },
+  {
+   "id": "143ca129e26620b3",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Qwen: Qwen3.5-35B-A3B",
+   "message": "Inpris $0.15 → $0.065, utpris $1 → $0.75 per miljon tokens (57 %).",
+   "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
+   "triggered_at": "2026-12-20T21:40:32Z",
+   "emailed": false
+  },
+  {
+   "id": "551efd7180633018",
+   "rule": "Prisändring över 10 %",
+   "type": "price_change",
+   "title": "Prisändring: Google: Gemma 3 4B",
+   "message": "Inpris $0.05 → $0.04, utpris $0.1 → $0.05 per miljon tokens (50 %).",
+   "url": "https://openrouter.ai/google/gemma-3-4b-it",
+   "triggered_at": "2026-12-20T21:40:32Z",
+   "emailed": false
+  },
   {
    "id": "f36dd6a80f488726",
    "rule": "Prisändring över 10 %",

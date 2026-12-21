@@ -164,3 +164,21 @@ button.th {
   border-color: #8a6a2a;
   color: #f7b955;
 }
+
+/* Nya modeller: fylld etikett, skiljer sig från tier-pillrens kontur */
+tr.new td:first-child {
+  box-shadow: inset 3px 0 0 #c084fc;
+}
+
+.badge-new {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 0 6px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  vertical-align: 1px;
+  background: #c084fc;
+  color: #1a1027;
+}

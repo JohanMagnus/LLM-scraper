@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { formatDate, formatDateTime, formatPrice } from '../format'
+import { formatDate, formatDateTime } from '../format'
 import { blendedPrice, tierOf } from '../tier'
 import type { TrackedModel } from '../types'
 
@@ -20,10 +20,10 @@ const COLUMNS: { key: SortKey; label: string; numeric?: boolean; title?: string 
     label: 'Tier',
     title: 'Blandat pris (3 × in + ut) / 4 per M tokens: Budget < $1, Mellan $1–5, Premium > $5',
   },
-  { key: 'blended', label: 'Pris in / ut per M', numeric: true },
   { key: 'created', label: 'Släppt', numeric: true },
 ]
 const PAGE = 100
+const NEW_DAYS = 5
 
 // Leverantören har en egen kolumn: "OpenAI: GPT-6" visas som "GPT-6"
 const shortName = (name: string) => name.replace(/^[^:]+:\s*/, '')
@@ -50,6 +50,9 @@ export function ModelTable({ models, updated }: { models: TrackedModel[]; update
       return (typeof x === 'number' ? x - (y as number) : x.localeCompare(y as string)) * direction
     })
   }, [models, query, sort])
+
+  // Räknat från senaste skrapningen så att renderingen är deterministisk
+  const newSince = Date.parse(updated) - NEW_DAYS * 24 * 60 * 60 * 1000
 
   const toggle = (key: SortKey, numeric?: boolean) =>
     setSort((s) => ({ key, descending: s.key === key ? !s.descending : Boolean(numeric) }))
@@ -87,19 +90,22 @@ export function ModelTable({ models, updated }: { models: TrackedModel[]; update
           <tbody>
             {rows.slice(0, limit).map((m) => {
               const tier = tierOf(m.blended)
+              const isNew = m.created != null && Date.parse(m.created) >= newSince
               return (
-                <tr key={m.id}>
+                <tr key={m.id} className={isNew ? 'new' : undefined}>
                   <td>
                     <a href={m.url} target="_blank" rel="noreferrer">
                       {shortName(m.name)}
                     </a>
+                    {isNew && (
+                      <span className="badge-new" title={`Släppt senaste ${NEW_DAYS} dagarna`}>
+                        NY
+                      </span>
+                    )}
                   </td>
                   <td>{m.provider_name}</td>
                   <td className="num">{m.rating == null ? '–' : Math.round(m.rating)}</td>
                   <td>{tier ? <span className={`tier ${tier.toLowerCase()}`}>{tier}</span> : '–'}</td>
-                  <td className="num">
-                    {formatPrice(m.price_in)} / {formatPrice(m.price_out)}
-                  </td>
                   <td className="num">{formatDate(m.created)}</td>
                 </tr>
               )

@@ -13,6 +13,8 @@ class TrackedModel(BaseModel):
     # USD per miljon tokens
     price_in: float | None = None
     price_out: float | None = None
+    # Elo-betyg från LMArena (text, overall)
+    rating: float | None = None
     url: str
 
 

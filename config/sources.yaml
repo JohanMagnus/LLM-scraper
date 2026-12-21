@@ -24,3 +24,9 @@ openrouter:
   max_age_days: 180
 
   # Varianter (:free, :batch, :tee) och alias (~…-latest) tas alltid bort.
+
+# Betyg från LMArena (Elo från blinda röstningar), via deras dataset på Hugging Face.
+# Matchas mot OpenRouter på normaliserat modellnamn; modeller utan träff saknar betyg.
+lmarena:
+  leaderboard: text
+  category: overall

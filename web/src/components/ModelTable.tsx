@@ -1,25 +1,32 @@
 import { useMemo, useState } from 'react'
-import { formatDate, formatDateTime, formatNumber, formatPrice } from '../format'
+import { formatDate, formatDateTime, formatPrice } from '../format'
 import { blendedPrice, tierOf } from '../tier'
 import type { TrackedModel } from '../types'
 
 type Row = TrackedModel & { blended: number | null }
-type SortKey = 'name' | 'provider_name' | 'blended' | 'price_in' | 'price_out' | 'context_length' | 'created'
+type SortKey = 'name' | 'provider_name' | 'rating' | 'blended' | 'created'
 
 const COLUMNS: { key: SortKey; label: string; numeric?: boolean; title?: string }[] = [
   { key: 'name', label: 'Modell' },
   { key: 'provider_name', label: 'Leverantör' },
   {
+    key: 'rating',
+    label: 'Betyg',
+    numeric: true,
+    title: 'Elo från LMArena (text, overall). Saknas för modeller som inte finns där än.',
+  },
+  {
     key: 'blended',
     label: 'Tier',
     title: 'Blandat pris (3 × in + ut) / 4 per M tokens: Budget < $1, Mellan $1–5, Premium > $5',
   },
-  { key: 'price_in', label: 'Inpris / M', numeric: true },
-  { key: 'price_out', label: 'Utpris / M', numeric: true },
-  { key: 'context_length', label: 'Kontext', numeric: true },
+  { key: 'blended', label: 'Pris in / ut per M', numeric: true },
   { key: 'created', label: 'Släppt', numeric: true },
 ]
 const PAGE = 100
+
+// Leverantören har en egen kolumn: "OpenAI: GPT-6" visas som "GPT-6"
+const shortName = (name: string) => name.replace(/^[^:]+:\s*/, '')
 
 export function ModelTable({ models, updated }: { models: TrackedModel[]; updated: string }) {
   const [query, setQuery] = useState('')
@@ -68,7 +75,7 @@ export function ModelTable({ models, updated }: { models: TrackedModel[]; update
           <thead>
             <tr>
               {COLUMNS.map((c) => (
-                <th key={c.key} className={c.numeric ? 'num' : ''} title={c.title}>
+                <th key={c.label} className={c.numeric ? 'num' : ''} title={c.title}>
                   <button className="th" onClick={() => toggle(c.key, c.numeric)}>
                     {c.label}
                     {sort.key === c.key && (sort.descending ? ' ▼' : ' ▲')}
@@ -84,14 +91,15 @@ export function ModelTable({ models, updated }: { models: TrackedModel[]; update
                 <tr key={m.id}>
                   <td>
                     <a href={m.url} target="_blank" rel="noreferrer">
-                      {m.name}
+                      {shortName(m.name)}
                     </a>
                   </td>
                   <td>{m.provider_name}</td>
+                  <td className="num">{m.rating == null ? '–' : Math.round(m.rating)}</td>
                   <td>{tier ? <span className={`tier ${tier.toLowerCase()}`}>{tier}</span> : '–'}</td>
-                  <td className="num">{formatPrice(m.price_in)}</td>
-                  <td className="num">{formatPrice(m.price_out)}</td>
-                  <td className="num">{formatNumber(m.context_length)}</td>
+                  <td className="num">
+                    {formatPrice(m.price_in)} / {formatPrice(m.price_out)}
+                  </td>
                   <td className="num">{formatDate(m.created)}</td>
                 </tr>
               )

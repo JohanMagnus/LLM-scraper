@@ -1,41 +1,26 @@
-# Källor som skrapas. Sätt enabled: false för att stänga av en källa.
-
+# Källan som skrapas: OpenRouters öppna modell-API
 openrouter:
-  enabled: true
   url: https://openrouter.ai/api/v1/models
 
-huggingface:
-  enabled: true
-  # Trendande modeller hämtas per pipeline-tagg
-  pipeline_tags: [text-generation, image-text-to-text]
-  limit: 40
+  # Bara modeller från dessa leverantörer (första delen av modell-id:t, t.ex. openai/gpt-6).
+  # Nya modeller från dem kommer med automatiskt. Utelämna för alla leverantörer.
+  providers:
+    - openai
+    - anthropic
+    - google
+    - x-ai
+    - meta
+    - meta-llama
+    - mistralai
+    - deepseek
+    - qwen
+    - moonshotai
+    - z-ai
 
-blogs:
-  enabled: true
-  # Antal nyaste inlägg som behålls per blogg och körning
-  max_items: 30
-  feeds:
-    - provider: OpenAI
-      type: rss
-      url: https://openai.com/news/rss.xml
-    - provider: Google
-      type: rss
-      url: https://blog.google/technology/ai/rss/
-    - provider: Google DeepMind
-      type: rss
-      url: https://deepmind.google/blog/rss.xml
-    - provider: Mistral
-      type: rss
-      url: https://mistral.ai/rss.xml
-    # Sidor utan RSS: artiklar hittas via länkar vars sökväg matchar link_pattern
-    - provider: Anthropic
-      type: html
-      url: https://www.anthropic.com/news
-      link_pattern: '^/news/[^/]+$'
-    # x.ai blockerar automatiska hämtningar (403 från bot-skyddet), därför avstängd.
-    # xAI:s modeller bevakas ändå via OpenRouter.
-    - provider: xAI
-      enabled: false
-      type: html
-      url: https://x.ai/news
-      link_pattern: '^/news/[^/]+$'
+  # Bara modeller som svarar med text (inga bild- eller ljudgeneratorer)
+  text_only: true
+
+  # Bara modeller släppta de senaste N dagarna. Utelämna för alla.
+  max_age_days: 180
+
+  # Varianter (:free, :batch, :tee) och alias (~…-latest) tas alltid bort.

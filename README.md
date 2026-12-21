@@ -1,5 +1,5 @@
 # LLM-tracker
-
+https://johansjogren10.github.io/LLM-tracker/
 En tabell över de stora LLM-modellerna hos OpenRouter med leverantör, tier, pris, kontextlängd och släppdatum.
 
 ## Urval

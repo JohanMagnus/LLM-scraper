@@ -1,4 +1,4 @@
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 
 import httpx
 
@@ -16,7 +16,31 @@ def _price_per_million(value) -> float | None:
     return None if price < 0 else round(price * 1_000_000, 6)
 
 
-def parse(payload: dict, now: datetime) -> list[TrackedModel]:
+def keep(item: dict, config: dict, now: datetime) -> bool:
+    """Avgör om en modell från API:t ska med i tabellen.
+
+    Varianter (`:free`, `:batch`, `:tee`) och alias (`~…-latest`) är dubbletter av
+    andra modeller och tas alltid bort. Övriga regler styrs av config.
+    """
+    model_id = item.get("id") or ""
+    if not model_id or ":" in model_id or model_id.startswith("~"):
+        return False
+    providers = config.get("providers")
+    if providers and model_id.split("/", 1)[0] not in providers:
+        return False
+    if config.get("text_only", False):
+        outputs = (item.get("architecture") or {}).get("output_modalities") or ["text"]
+        if set(outputs) != {"text"}:
+            return False
+    max_age = config.get("max_age_days")
+    if max_age is not None:
+        created = item.get("created")
+        if not created or now - datetime.fromtimestamp(created, UTC) > timedelta(days=max_age):
+            return False
+    return True
+
+
+def parse(payload: dict) -> list[TrackedModel]:
     models = []
     for item in payload.get("data", []):
         model_id = item.get("id")
@@ -34,12 +58,9 @@ def parse(payload: dict, now: datetime) -> list[TrackedModel]:
                 provider=provider,
                 provider_name=provider_name,
                 created=datetime.fromtimestamp(created, UTC) if created else None,
-                first_seen=now,
                 context_length=item.get("context_length"),
                 price_in=_price_per_million(pricing.get("prompt")),
                 price_out=_price_per_million(pricing.get("completion")),
-                modality=(item.get("architecture") or {}).get("modality"),
-                hf_id=item.get("hugging_face_id") or None,
                 url=f"https://openrouter.ai/{model_id}",
             )
         )
@@ -49,4 +70,5 @@ def parse(payload: dict, now: datetime) -> list[TrackedModel]:
 def fetch(client: httpx.Client, config: dict, now: datetime) -> list[TrackedModel]:
     response = client.get(config.get("url", DEFAULT_URL))
     response.raise_for_status()
-    return parse(response.json(), now)
+    payload = response.json()
+    return parse({"data": [item for item in payload.get("data", []) if keep(item, config, now)]})

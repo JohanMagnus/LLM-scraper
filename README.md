@@ -1,6 +1,6 @@
 # LLM-tracker
-https://johansjogren10.github.io/LLM-tracker/
-En tabell över de stora LLM-modellerna hos OpenRouter med leverantör, tier, pris, kontextlängd och släppdatum.
+https://johanmagnus.github.io/LLM-scraper/
+En tabell över de stora LLM-modellerna hos OpenRouter med leverantör, betyg från LMArena, tier, pris och släppdatum.
 
 ## Urval
 
@@ -22,12 +22,14 @@ Ingen server behövs: GitHub Actions kör skraparen var sjätte timme, sparar re
 | --- | --- |
 | Modell | Namn, länkat till modellens sida hos OpenRouter |
 | Leverantör | T.ex. Anthropic, OpenAI, Google |
+| Betyg | Elo från LMArena (se nedan) |
 | Tier | Räknas ut från blandat pris (se nedan) |
-| Inpris / M, Utpris / M | USD per miljon tokens |
-| Kontext | Max antal tokens i kontext |
+| Pris in / ut per M | USD per miljon tokens |
 | Släppt | Släppdatum enligt OpenRouter |
 
-Tabellen går att söka i och sortera på varje kolumn. Tier sorteras efter blandat pris.
+Tabellen går att söka i och sortera på varje kolumn, och sorteras på Släppt som standard. Tier och Pris sorteras efter blandat pris.
+
+**Betyg** är Elo-poängen i LMArenas textrankning (kategori overall), där människor röstar blint mellan två modellers svar. Den hämtas från LMArenas officiella dataset på Hugging Face (`lmarena-ai/leaderboard-dataset`) utan API-nyckel. Modellerna matchas på normaliserat namn; har en modell flera varianter där (t.ex. "(High)" och "(Max)") visas det bästa betyget. Nya modeller, Pro-varianter och modeller som inte finns hos LMArena saknar betyg. Misslyckas hämtningen behålls föregående betyg.
 
 **Tier** bygger på blandat pris = (3 × inpris + utpris) / 4 per miljon tokens:
 
@@ -86,10 +88,10 @@ Arbetsflödet `scrape.yml` sparar skrapad data på grenen `data` (skapas automat
 
 ```
 scraper/            Python-skraparen
-  sources/          openrouter.py
+  sources/          openrouter.py (modeller, priser), lmarena.py (betyg)
   store.py          läsa och skriva JSON
   main.py           hämta och spara
-config/             sources.yaml (OpenRouter-URL)
+config/             sources.yaml (urval och betygskälla)
 tests/              pytest, inga nätverksanrop
 web/                sidan (Vite, React, TypeScript)
 data/               genererad JSON (ignoreras på main, lagras på grenen data)

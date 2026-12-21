@@ -7,6 +7,7 @@ export interface TrackedModel {
   context_length: number | null
   price_in: number | null
   price_out: number | null
+  rating: number | null
   url: string
 }
 

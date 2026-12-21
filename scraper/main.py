@@ -1,5 +1,6 @@
 import argparse
 import logging
+from collections.abc import Callable
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -8,7 +9,7 @@ import yaml
 
 from scraper import store
 from scraper.models import SourceStatus
-from scraper.sources import openrouter
+from scraper.sources import lmarena, openrouter
 
 log = logging.getLogger("scraper")
 
@@ -43,38 +44,62 @@ def run(
     client: httpx.Client | None = None,
 ) -> int:
     now = now or datetime.now(UTC).replace(microsecond=0)
-    config = load_yaml(config_dir / "sources.yaml").get("openrouter") or {}
+    config = load_yaml(config_dir / "sources.yaml")
+    previous_status = store.load(data_dir / "meta.json").get("sources", {})
+    statuses: dict[str, SourceStatus] = {}
 
-    previous = store.load(data_dir / "meta.json").get("sources", {}).get("openrouter")
-    last_success = SourceStatus.model_validate(previous).last_success if previous else None
+    def attempt[T](name: str, fetch: Callable[[], T]) -> T | None:
+        previous = previous_status.get(name)
+        last_success = SourceStatus.model_validate(previous).last_success if previous else None
+        try:
+            result = fetch()
+            if not result:
+                raise RuntimeError("tomt svar")
+        except Exception as exc:  # noqa: BLE001
+            statuses[name] = SourceStatus(
+                ok=False, error=error_text(exc), checked_at=now, last_success=last_success
+            )
+            log.error("%s misslyckades: %s", name, statuses[name].error)
+            return None
+        statuses[name] = SourceStatus(ok=True, count=len(result), checked_at=now, last_success=now)
+        log.info("%s: %d poster", name, len(result))
+        return result
 
     own_client = client is None
     client = client or make_client()
     try:
-        models = openrouter.fetch(client, config, now)
-        if not models:
-            raise RuntimeError("tomt svar")
-        status = SourceStatus(ok=True, count=len(models), checked_at=now, last_success=now)
-        log.info("OpenRouter: %d modeller", len(models))
-    except Exception as exc:  # noqa: BLE001
-        # Behåll föregående models.json så att sidan fortsätter visa senaste lyckade data
-        models = None
-        status = SourceStatus(
-            ok=False, error=error_text(exc), checked_at=now, last_success=last_success
+        models = attempt(
+            "openrouter", lambda: openrouter.fetch(client, config.get("openrouter") or {}, now)
         )
-        log.error("OpenRouter misslyckades: %s", status.error)
+        ratings = attempt("lmarena", lambda: lmarena.fetch(client, config.get("lmarena") or {}))
     finally:
         if own_client:
             client.close()
+
+    # Misslyckas OpenRouter behålls föregående models.json så att sidan visar senaste lyckade data
+    if models is not None:
+        if ratings is None:
+            # Betygen ändras sällan: återanvänd föregående körnings betyg hellre än att tappa dem
+            previous_models = store.load(data_dir / "models.json").get("models", [])
+            old = {m["id"]: m.get("rating") for m in previous_models}
+            models = [m.model_copy(update={"rating": old.get(m.id)}) for m in models]
+        else:
+            models = [
+                m.model_copy(update={"rating": ratings.get(lmarena.name_key(m.name))})
+                for m in models
+            ]
+        log.info(
+            "%d av %d modeller har betyg", sum(m.rating is not None for m in models), len(models)
+        )
 
     if dry_run:
         log.info("Torrkörning: inget sparades.")
     else:
         if models is not None:
             store.save(data_dir / "models.json", now, "models", models)
-        store.save(data_dir / "meta.json", now, "sources", {"openrouter": status})
+        store.save(data_dir / "meta.json", now, "sources", statuses)
 
-    return 0 if status.ok else 1
+    return 0 if statuses["openrouter"].ok else 1
 
 
 def main(argv: list[str] | None = None) -> int:

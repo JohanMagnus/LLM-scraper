@@ -1,12 +1,19 @@
 {
- "generated_at": "2026-12-21T15:32:00Z",
+ "generated_at": "2026-12-21T20:19:52Z",
  "sources": {
   "openrouter": {
    "ok": true,
-   "count": 80,
+   "count": 82,
    "error": null,
-   "checked_at": "2026-12-21T15:32:00Z",
-   "last_success": "2026-12-21T15:32:00Z"
+   "checked_at": "2026-12-21T20:19:52Z",
+   "last_success": "2026-12-21T20:19:52Z"
+  },
+  "lmarena": {
+   "ok": true,
+   "count": 374,
+   "error": null,
+   "checked_at": "2026-12-21T20:19:52Z",
+   "last_success": "2026-12-21T20:19:52Z"
   }
  }
 }

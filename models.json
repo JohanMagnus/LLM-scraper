@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:10:11Z",
+ "generated_at": "2026-12-22T23:12:00Z",
  "models": [
   {
    "id": "openai/gpt-6.2-cyber",
@@ -92,8 +92,8 @@
    "provider_name": "DeepSeek",
    "created": "2026-12-14T12:23:00Z",
    "context_length": 1048576,
-   "price_in": 0.034,
-   "price_out": 0.46,
+   "price_in": 0.15,
+   "price_out": 0.6,
    "rating": null,
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
   },

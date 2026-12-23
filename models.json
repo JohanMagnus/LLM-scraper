@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:12:00Z",
+ "generated_at": "2026-12-23T06:06:47Z",
  "models": [
   {
    "id": "openai/gpt-6.2-cyber",
@@ -92,8 +92,8 @@
    "provider_name": "DeepSeek",
    "created": "2026-12-14T12:23:00Z",
    "context_length": 1048576,
-   "price_in": 0.15,
-   "price_out": 0.6,
+   "price_in": 0.019,
+   "price_out": 0.13,
    "rating": null,
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
   },
@@ -368,8 +368,8 @@
    "provider_name": "MoonshotAI",
    "created": "2026-10-23T17:56:28Z",
    "context_length": 1048576,
-   "price_in": 0.2298,
-   "price_out": 8.991,
+   "price_in": 1.41,
+   "price_out": 7.087,
    "rating": 1461.1529677159651,
    "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
   },
@@ -704,8 +704,8 @@
    "provider_name": "Z.ai",
    "created": "2026-08-26T13:59:01Z",
    "context_length": 1048576,
-   "price_in": 0.11,
-   "price_out": 0.6,
+   "price_in": 0.075,
+   "price_out": 0.25,
    "rating": 1469.5876174474665,
    "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
   },
@@ -776,8 +776,8 @@
    "provider_name": "DeepSeek",
    "created": "2026-08-12T15:42:44Z",
    "context_length": 1048576,
-   "price_in": 0.66,
-   "price_out": 1.98,
+   "price_in": 1.32,
+   "price_out": 3.96,
    "rating": 1451.9105598387034,
    "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813"
   },
@@ -968,8 +968,8 @@
    "provider_name": "OpenAI",
    "created": "2026-07-09T09:54:10Z",
    "context_length": 1050000,
-   "price_in": 5.0,
-   "price_out": 30.0,
+   "price_in": 5.5,
+   "price_out": 33.0,
    "rating": 1457.43629355546,
    "url": "https://openrouter.ai/openai/gpt-5.6-sol"
   },

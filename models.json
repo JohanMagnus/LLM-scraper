@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:59:39Z",
+ "generated_at": "2026-12-24T22:59:39Z",
  "models": [
   {
    "id": "openai/gpt-6.2-cyber",
@@ -728,8 +728,8 @@
    "provider_name": "Z.ai",
    "created": "2026-08-18T20:57:35Z",
    "context_length": 1048576,
-   "price_in": 0.0774,
-   "price_out": 1.554,
+   "price_in": 0.45,
+   "price_out": 2.0,
    "rating": 1476.1435760660343,
    "url": "https://openrouter.ai/z-ai/glm-5.3"
   },

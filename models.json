@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:13:16Z",
+ "generated_at": "2026-12-24T13:59:39Z",
  "models": [
   {
    "id": "openai/gpt-6.2-cyber",
@@ -776,8 +776,8 @@
    "provider_name": "DeepSeek",
    "created": "2026-08-12T15:42:44Z",
    "context_length": 1048576,
-   "price_in": 1.32,
-   "price_out": 3.96,
+   "price_in": 0.66,
+   "price_out": 1.98,
    "rating": 1451.7911770574146,
    "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813"
   },

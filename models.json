@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:14:11Z",
+ "generated_at": "2026-12-26T21:55:33Z",
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -392,8 +392,8 @@
    "provider_name": "DeepSeek",
    "created": "2026-10-17T08:27:04Z",
    "context_length": 1048576,
-   "price_in": 0.045,
-   "price_out": 0.25,
+   "price_in": 0.04,
+   "price_out": 0.3,
    "rating": null,
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
   },

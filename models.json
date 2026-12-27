@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:26:12Z",
+ "generated_at": "2026-12-27T22:21:29Z",
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -392,8 +392,8 @@
    "provider_name": "DeepSeek",
    "created": "2026-10-17T08:27:04Z",
    "context_length": 1048576,
-   "price_in": 0.04,
-   "price_out": 0.3,
+   "price_in": 0.098,
+   "price_out": 0.294,
    "rating": null,
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
   },
@@ -996,18 +996,6 @@
    "price_out": 6.0,
    "rating": 1447.8391535418373,
    "url": "https://openrouter.ai/x-ai/grok-4.5"
-  },
-  {
-   "id": "anthropic/claude-sonnet-5",
-   "name": "Anthropic: Claude Sonnet 5",
-   "provider": "anthropic",
-   "provider_name": "Anthropic",
-   "created": "2026-06-30T18:11:23Z",
-   "context_length": 1000000,
-   "price_in": 2.0,
-   "price_out": 10.0,
-   "rating": 1441.986325128161,
-   "url": "https://openrouter.ai/anthropic/claude-sonnet-5"
   }
  ]
 }

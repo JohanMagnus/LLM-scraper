@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:45:10Z",
+ "generated_at": "2026-12-28T22:33:00Z",
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -56,7 +56,7 @@
    "provider_name": "Meta",
    "created": "2026-12-18T21:52:37Z",
    "context_length": 1048576,
-   "price_in": 0.29,
+   "price_in": 0.3,
    "price_out": 1.2,
    "rating": null,
    "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
@@ -140,8 +140,8 @@
    "provider_name": "Qwen",
    "created": "2026-12-04T02:21:08Z",
    "context_length": 1048576,
-   "price_in": 0.06,
-   "price_out": 0.36,
+   "price_in": 0.02,
+   "price_out": 0.15,
    "rating": null,
    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
   },
@@ -392,8 +392,8 @@
    "provider_name": "DeepSeek",
    "created": "2026-10-17T08:27:04Z",
    "context_length": 1048576,
-   "price_in": 0.098,
-   "price_out": 0.294,
+   "price_in": 0.04,
+   "price_out": 0.3,
    "rating": null,
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017"
   },

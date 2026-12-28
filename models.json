@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:21:29Z",
+ "generated_at": "2026-12-28T06:45:10Z",
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -140,8 +140,8 @@
    "provider_name": "Qwen",
    "created": "2026-12-04T02:21:08Z",
    "context_length": 1048576,
-   "price_in": 0.02,
-   "price_out": 0.15,
+   "price_in": 0.06,
+   "price_out": 0.36,
    "rating": null,
    "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
   },
@@ -752,8 +752,8 @@
    "provider_name": "Qwen",
    "created": "2026-08-14T15:55:10Z",
    "context_length": 1024000,
-   "price_in": 0.04,
-   "price_out": 2.3,
+   "price_in": 0.06,
+   "price_out": 1.96,
    "rating": 1442.7798326502545,
    "url": "https://openrouter.ai/qwen/qwen3.8-27b"
   },

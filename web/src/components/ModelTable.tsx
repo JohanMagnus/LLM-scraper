@@ -1,14 +1,14 @@
 import { useMemo, useState } from 'react'
-import { formatDate, formatDateTime } from '../format'
+import { formatDate, formatDateTime, formatShortDate } from '../format'
 import { blendedPrice, tierOf } from '../tier'
 import type { TrackedModel } from '../types'
 
 type Row = TrackedModel & { blended: number | null }
 type SortKey = 'name' | 'provider_name' | 'rating' | 'blended' | 'created'
 
-const COLUMNS: { key: SortKey; label: string; numeric?: boolean; title?: string }[] = [
+const COLUMNS: { key: SortKey; label: string; numeric?: boolean; title?: string; className?: string }[] = [
   { key: 'name', label: 'Modell' },
-  { key: 'provider_name', label: 'Leverantör' },
+  { key: 'provider_name', label: 'Leverantör', className: 'wide-only' },
   {
     key: 'rating',
     label: 'Betyg',
@@ -73,12 +73,20 @@ export function ModelTable({ models, updated }: { models: TrackedModel[]; update
           {rows.length} modeller · uppdaterad {formatDateTime(updated)}
         </span>
       </div>
+      <p className="muted small legend">
+        <strong>Betyg</strong> visar hur bra svar modellen ger, enligt blinda omröstningar hos{' '}
+        <a href="https://lmarena.ai/leaderboard/text" target="_blank" rel="noreferrer">
+          LMArena
+        </a>
+        . Högre är bättre: 100 poäng mer betyder vinst i ungefär 64 % av jämförelserna. ”–” betyder
+        att modellen inte har något betyg där.
+      </p>
       <div className="table-wrap">
         <table>
           <thead>
             <tr>
               {COLUMNS.map((c) => (
-                <th key={c.label} className={c.numeric ? 'num' : ''} title={c.title}>
+                <th key={c.label} className={c.className ?? (c.numeric ? 'num' : '')} title={c.title}>
                   <button className="th" onClick={() => toggle(c.key, c.numeric)}>
                     {c.label}
                     {sort.key === c.key && (sort.descending ? ' ▼' : ' ▲')}
@@ -102,11 +110,15 @@ export function ModelTable({ models, updated }: { models: TrackedModel[]; update
                         NY
                       </span>
                     )}
+                    <span className="narrow-only muted small provider">{m.provider_name}</span>
                   </td>
-                  <td>{m.provider_name}</td>
+                  <td className="wide-only">{m.provider_name}</td>
                   <td className="num">{m.rating == null ? '–' : Math.round(m.rating)}</td>
                   <td>{tier ? <span className={`tier ${tier.toLowerCase()}`}>{tier}</span> : '–'}</td>
-                  <td className="num">{formatDate(m.created)}</td>
+                  <td className="num">
+                    <span className="wide-only">{formatDate(m.created)}</span>
+                    <span className="narrow-only">{formatShortDate(m.created)}</span>
+                  </td>
                 </tr>
               )
             })}

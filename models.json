@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:33:00Z",
+ "generated_at": "2026-12-29T07:15:08Z",
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -10,7 +10,7 @@
    "context_length": 1048576,
    "price_in": 0.3,
    "price_out": 1.2,
-   "rating": 1460.2838685617112,
+   "rating": 1458.4611379746143,
    "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
   },
   {
@@ -34,7 +34,7 @@
    "context_length": 1000000,
    "price_in": 4.0,
    "price_out": 20.0,
-   "rating": 1467.8655967440927,
+   "rating": 1468.1163012850882,
    "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
   },
   {
@@ -46,7 +46,7 @@
    "context_length": 1000000,
    "price_in": 2.0,
    "price_out": 10.0,
-   "rating": 1458.405820841722,
+   "rating": 1459.0737331428086,
    "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
   },
   {
@@ -58,7 +58,7 @@
    "context_length": 1048576,
    "price_in": 0.3,
    "price_out": 1.2,
-   "rating": null,
+   "rating": 1430.9023921995813,
    "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
   },
   {
@@ -70,7 +70,7 @@
    "context_length": 1048576,
    "price_in": 1.5,
    "price_out": 7.5,
-   "rating": 1503.9163227659235,
+   "rating": 1503.4425261566125,
    "url": "https://openrouter.ai/google/gemini-helium"
   },
   {
@@ -82,7 +82,7 @@
    "context_length": 1048576,
    "price_in": 0.084,
    "price_out": 0.24,
-   "rating": 1403.5650552948389,
+   "rating": 1402.0615271036552,
    "url": "https://openrouter.ai/mistralai/mistral-5-flash"
   },
   {
@@ -94,7 +94,7 @@
    "context_length": 1048576,
    "price_in": 0.042,
    "price_out": 0.12,
-   "rating": 1358.3095485541423,
+   "rating": 1357.8634777126488,
    "url": "https://openrouter.ai/mistralai/mistral-5-nano"
   },
   {
@@ -104,8 +104,8 @@
    "provider_name": "DeepSeek",
    "created": "2026-12-14T12:23:00Z",
    "context_length": 1048576,
-   "price_in": 0.02,
-   "price_out": 0.1,
+   "price_in": 0.015,
+   "price_out": 0.06,
    "rating": null,
    "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
   },
@@ -118,7 +118,7 @@
    "context_length": 1050000,
    "price_in": 8.0,
    "price_out": 40.0,
-   "rating": 1547.5122886028757,
+   "rating": 1546.8237007064977,
    "url": "https://openrouter.ai/openai/gpt-6.3-astra"
   },
   {
@@ -178,7 +178,7 @@
    "context_length": 1048576,
    "price_in": 3.0,
    "price_out": 15.0,
-   "rating": 1527.9104023351438,
+   "rating": 1528.4726309336163,
    "url": "https://openrouter.ai/google/gemini-4-neon"
   },
   {
@@ -202,7 +202,7 @@
    "context_length": 1050000,
    "price_in": 8.0,
    "price_out": 40.0,
-   "rating": 1403.596040146816,
+   "rating": 1402.8182189001373,
    "url": "https://openrouter.ai/openai/gpt-6.2-astra"
   },
   {
@@ -226,7 +226,7 @@
    "context_length": 1050000,
    "price_in": 2.0,
    "price_out": 10.0,
-   "rating": 1413.120484265029,
+   "rating": 1412.8889193347,
    "url": "https://openrouter.ai/openai/gpt-6.2-sol"
   },
   {
@@ -250,7 +250,7 @@
    "context_length": 1048576,
    "price_in": 1.5,
    "price_out": 7.5,
-   "rating": 1506.28520334955,
+   "rating": 1509.326681496613,
    "url": "https://openrouter.ai/google/gemini-4-hydrogen"
   },
   {
@@ -262,7 +262,7 @@
    "context_length": 1048576,
    "price_in": 4.0,
    "price_out": 20.0,
-   "rating": 1539.1482075370739,
+   "rating": 1541.4908405481317,
    "url": "https://openrouter.ai/google/gemini-4-carbon"
   },
   {
@@ -274,7 +274,7 @@
    "context_length": 1000000,
    "price_in": 8.0,
    "price_out": 40.0,
-   "rating": 1479.6777306531637,
+   "rating": 1478.3273187869715,
    "url": "https://openrouter.ai/anthropic/claude-fable-5.2"
   },
   {
@@ -370,7 +370,7 @@
    "context_length": 1050000,
    "price_in": 1.0,
    "price_out": 5.0,
-   "rating": 1424.5853596997479,
+   "rating": 1424.2956065900541,
    "url": "https://openrouter.ai/openai/gpt-6.1-terra"
   },
   {
@@ -382,7 +382,7 @@
    "context_length": 1048576,
    "price_in": 0.3,
    "price_out": 8.0,
-   "rating": 1456.8104143531577,
+   "rating": 1457.1103467762152,
    "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro"
   },
   {
@@ -418,7 +418,7 @@
    "context_length": 1048576,
    "price_in": 4.0,
    "price_out": 20.0,
-   "rating": 1531.4599345125707,
+   "rating": 1531.5830145271095,
    "url": "https://openrouter.ai/google/gemini-4-argon"
   },
   {
@@ -430,7 +430,7 @@
    "context_length": 1048576,
    "price_in": 4.0,
    "price_out": 20.0,
-   "rating": 1506.7041300642525,
+   "rating": 1505.4635774299763,
    "url": "https://openrouter.ai/meta/muse-wonder"
   },
   {
@@ -442,7 +442,7 @@
    "context_length": 1000000,
    "price_in": 0.1,
    "price_out": 0.5,
-   "rating": 1400.154875554908,
+   "rating": 1399.8490368784376,
    "url": "https://openrouter.ai/anthropic/claude-haiku-5.5"
   },
   {
@@ -454,7 +454,7 @@
    "context_length": 1048576,
    "price_in": 0.7,
    "price_out": 2.1,
-   "rating": 1414.5928447290507,
+   "rating": 1415.7113677450252,
    "url": "https://openrouter.ai/mistralai/mistral-large-4-0"
   },
   {
@@ -478,7 +478,7 @@
    "context_length": 1050000,
    "price_in": 2.0,
    "price_out": 10.0,
-   "rating": 1446.2279213152894,
+   "rating": 1445.805272377809,
    "url": "https://openrouter.ai/openai/gpt-6.1-sol"
   },
   {
@@ -490,7 +490,7 @@
    "context_length": 1000000,
    "price_in": 2.0,
    "price_out": 10.0,
-   "rating": 1469.8206111614006,
+   "rating": 1469.2313249801753,
    "url": "https://openrouter.ai/anthropic/claude-sonnet-5.5"
   },
   {
@@ -538,7 +538,7 @@
    "context_length": 1050000,
    "price_in": 0.1,
    "price_out": 0.5,
-   "rating": 1388.237317286918,
+   "rating": 1388.1804175733741,
    "url": "https://openrouter.ai/openai/gpt-6-luna"
   },
   {
@@ -562,7 +562,7 @@
    "context_length": 1050000,
    "price_in": 2.0,
    "price_out": 10.0,
-   "rating": 1399.6401673512808,
+   "rating": 1399.392092060107,
    "url": "https://openrouter.ai/openai/gpt-6-sol"
   },
   {
@@ -574,7 +574,7 @@
    "context_length": 1000000,
    "price_in": 4.0,
    "price_out": 20.0,
-   "rating": 1509.9303318667548,
+   "rating": 1510.1069900033967,
    "url": "https://openrouter.ai/anthropic/claude-opus-5.5"
   },
   {
@@ -586,7 +586,7 @@
    "context_length": 500000,
    "price_in": 2.0,
    "price_out": 6.0,
-   "rating": 1399.6361859407987,
+   "rating": 1400.7210496554621,
    "url": "https://openrouter.ai/x-ai/grok-4.7"
   },
   {
@@ -634,7 +634,7 @@
    "context_length": 1050000,
    "price_in": 10.0,
    "price_out": 50.0,
-   "rating": 1443.3570201570046,
+   "rating": 1443.2863439536584,
    "url": "https://openrouter.ai/openai/gpt-6-astra"
   },
   {
@@ -658,7 +658,7 @@
    "context_length": 1000000,
    "price_in": 2.0,
    "price_out": 6.0,
-   "rating": 1486.9403545601244,
+   "rating": 1486.7531995796721,
    "url": "https://openrouter.ai/qwen/qwen3.8-max-0902"
   },
   {
@@ -670,7 +670,7 @@
    "context_length": 1048576,
    "price_in": 1.25,
    "price_out": 4.25,
-   "rating": 1492.0803286753574,
+   "rating": 1493.0465801500072,
    "url": "https://openrouter.ai/meta/muse-spark-1.3"
   },
   {
@@ -682,7 +682,7 @@
    "context_length": 1048576,
    "price_in": 0.825,
    "price_out": 4.125,
-   "rating": 1501.0107780766723,
+   "rating": 1501.5400699209536,
    "url": "https://openrouter.ai/google/gemini-3.8-flash"
   },
   {
@@ -694,7 +694,7 @@
    "context_length": 1000000,
    "price_in": 10.0,
    "price_out": 50.0,
-   "rating": 1511.0889248686365,
+   "rating": 1510.1129231543805,
    "url": "https://openrouter.ai/anthropic/claude-fable-5.1"
   },
   {
@@ -718,7 +718,7 @@
    "context_length": 1048576,
    "price_in": 0.075,
    "price_out": 0.25,
-   "rating": 1470.4171384156023,
+   "rating": 1470.22697883579,
    "url": "https://openrouter.ai/z-ai/glm-5.3-flash"
   },
   {
@@ -742,7 +742,7 @@
    "context_length": 1048576,
    "price_in": 0.45,
    "price_out": 2.0,
-   "rating": 1476.5085466210044,
+   "rating": 1475.9352492824694,
    "url": "https://openrouter.ai/z-ai/glm-5.3"
   },
   {
@@ -754,7 +754,7 @@
    "context_length": 1024000,
    "price_in": 0.06,
    "price_out": 1.96,
-   "rating": 1442.7798326502545,
+   "rating": 1444.2096384934373,
    "url": "https://openrouter.ai/qwen/qwen3.8-27b"
   },
   {
@@ -766,7 +766,7 @@
    "context_length": 1048576,
    "price_in": 0.75,
    "price_out": 3.75,
-   "rating": 1489.9255951172906,
+   "rating": 1490.0495747204925,
    "url": "https://openrouter.ai/google/gemini-3.7-flash"
   },
   {
@@ -790,7 +790,7 @@
    "context_length": 1048576,
    "price_in": 1.32,
    "price_out": 3.96,
-   "rating": 1451.6992784086792,
+   "rating": 1451.8419293005447,
    "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813"
   },
   {
@@ -802,7 +802,7 @@
    "context_length": 500000,
    "price_in": 2.0,
    "price_out": 6.0,
-   "rating": 1429.748649375901,
+   "rating": 1429.7391889228022,
    "url": "https://openrouter.ai/x-ai/grok-4.6"
   },
   {
@@ -826,7 +826,7 @@
    "context_length": 1048576,
    "price_in": 1.25,
    "price_out": 4.25,
-   "rating": 1484.4432652712358,
+   "rating": 1485.2743542591145,
    "url": "https://openrouter.ai/meta/muse-spark-1.2"
   },
   {
@@ -838,7 +838,7 @@
    "context_length": 1048576,
    "price_in": 0.06,
    "price_out": 0.18,
-   "rating": 1431.8811885271311,
+   "rating": 1431.880701848167,
    "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731"
   },
   {
@@ -862,7 +862,7 @@
    "context_length": 1000000,
    "price_in": 5.0,
    "price_out": 25.0,
-   "rating": 1506.098716156722,
+   "rating": 1505.88010627392,
    "url": "https://openrouter.ai/anthropic/claude-opus-5"
   },
   {
@@ -874,7 +874,7 @@
    "context_length": 1048576,
    "price_in": 0.75,
    "price_out": 3.75,
-   "rating": 1479.4442472567503,
+   "rating": 1479.6907623492802,
    "url": "https://openrouter.ai/google/gemini-3.6-flash"
   },
   {
@@ -886,7 +886,7 @@
    "context_length": 1048576,
    "price_in": 0.3,
    "price_out": 2.5,
-   "rating": 1435.1821780179582,
+   "rating": 1435.263596252969,
    "url": "https://openrouter.ai/google/gemini-3.5-flash-lite"
   },
   {
@@ -898,7 +898,7 @@
    "context_length": 1048576,
    "price_in": 0.192,
    "price_out": 15.9,
-   "rating": 1475.0305929519832,
+   "rating": 1474.7920129543502,
    "url": "https://openrouter.ai/moonshotai/kimi-k3"
   },
   {
@@ -910,7 +910,7 @@
    "context_length": 1048576,
    "price_in": 1.25,
    "price_out": 4.25,
-   "rating": 1479.2863136042492,
+   "rating": 1479.3693477949507,
    "url": "https://openrouter.ai/meta/muse-spark-1.1"
   },
   {
@@ -934,7 +934,7 @@
    "context_length": 1050000,
    "price_in": 0.2,
    "price_out": 1.2,
-   "rating": 1431.3094804157968,
+   "rating": 1431.327920188442,
    "url": "https://openrouter.ai/openai/gpt-5.6-luna"
   },
   {
@@ -958,7 +958,7 @@
    "context_length": 1050000,
    "price_in": 2.0,
    "price_out": 12.0,
-   "rating": 1449.2215606366462,
+   "rating": 1449.0833453818725,
    "url": "https://openrouter.ai/openai/gpt-5.6-terra"
   },
   {
@@ -982,7 +982,7 @@
    "context_length": 1050000,
    "price_in": 5.5,
    "price_out": 33.0,
-   "rating": 1457.5153061830918,
+   "rating": 1457.3408123366887,
    "url": "https://openrouter.ai/openai/gpt-5.6-sol"
   },
   {
@@ -994,7 +994,7 @@
    "context_length": 500000,
    "price_in": 2.0,
    "price_out": 6.0,
-   "rating": 1447.8391535418373,
+   "rating": 1447.9847356804323,
    "url": "https://openrouter.ai/x-ai/grok-4.5"
   }
  ]

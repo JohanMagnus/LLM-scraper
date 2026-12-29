@@ -7,8 +7,8 @@ from pathlib import Path
 import httpx
 import yaml
 
-from scraper import store
-from scraper.models import SourceStatus
+from scraper import notify, store
+from scraper.models import SourceStatus, TrackedModel
 from scraper.sources import lmarena, openrouter
 
 log = logging.getLogger("scraper")
@@ -35,6 +35,30 @@ def make_client() -> httpx.Client:
     )
 
 
+def update_seen(
+    path: Path,
+    models: list[TrackedModel],
+    config: dict,
+    now: datetime,
+    notify_file: Path | None,
+) -> None:
+    """Minns alla sedda modeller och skriver en notis om de nya.
+
+    Första körningen, när seen.json saknas, fyller bara listan.
+    """
+    first_run = not path.exists()
+    seen = set(store.load(path).get("ids", []))
+    max_age_days = config.get("max_age_days", notify.DEFAULT_MAX_AGE_DAYS)
+    new = [] if first_run else notify.find_new(models, seen, now, max_age_days)
+    if new:
+        log.info("Nya modeller: %s", ", ".join(m.id for m in new))
+        if notify_file:
+            notify.write(notify_file, new)
+    ids = seen | {m.id for m in models}
+    if first_run or ids != seen:
+        store.save(path, now, "ids", sorted(ids))
+
+
 def run(
     data_dir: Path,
     config_dir: Path,
@@ -42,6 +66,7 @@ def run(
     dry_run: bool = False,
     now: datetime | None = None,
     client: httpx.Client | None = None,
+    notify_file: Path | None = None,
 ) -> int:
     now = now or datetime.now(UTC).replace(microsecond=0)
     config = load_yaml(config_dir / "sources.yaml")
@@ -84,8 +109,11 @@ def run(
             old = {m["id"]: m.get("rating") for m in previous_models}
             models = [m.model_copy(update={"rating": old.get(m.id)}) for m in models]
         else:
+            aliases = (config.get("lmarena") or {}).get("aliases") or {}
             models = [
-                m.model_copy(update={"rating": ratings.get(lmarena.name_key(m.name))})
+                m.model_copy(
+                    update={"rating": ratings.get(lmarena.name_key(aliases.get(m.id, m.name)))}
+                )
                 for m in models
             ]
         log.info(
@@ -97,6 +125,9 @@ def run(
     else:
         if models is not None:
             store.save(data_dir / "models.json", now, "models", models)
+            update_seen(
+                data_dir / "seen.json", models, config.get("notify") or {}, now, notify_file
+            )
         store.save(data_dir / "meta.json", now, "sources", statuses)
 
     return 0 if statuses["openrouter"].ok else 1
@@ -106,6 +137,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="scraper", description="LLM-tracker: hämta modeller")
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
     parser.add_argument("--config-dir", type=Path, default=Path("config"))
+    parser.add_argument("--notify-file", type=Path, help="skriv notis om nya modeller hit")
     parser.add_argument("--dry-run", action="store_true", help="spara inget")
     parser.add_argument("-v", "--verbose", action="store_true")
     args = parser.parse_args(argv)
@@ -114,4 +146,4 @@ def main(argv: list[str] | None = None) -> int:
         format="%(asctime)s %(levelname)s %(message)s",
     )
     logging.getLogger("httpx").setLevel(logging.WARNING)
-    return run(args.data_dir, args.config_dir, dry_run=args.dry_run)
+    return run(args.data_dir, args.config_dir, dry_run=args.dry_run, notify_file=args.notify_file)

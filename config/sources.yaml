@@ -30,3 +30,12 @@ openrouter:
 lmarena:
   leaderboard: text
   category: overall
+
+  # När namnen skiljer sig åt: OpenRouters modell-id -> namnet hos LMArena
+  aliases:
+    meta/muse-ember: Muse Ember 1.0
+
+# Notis (GitHub-ärende) när en ny modell dyker upp
+notify:
+  # Äldre modeller än så ger ingen notis, t.ex. när en leverantör läggs till ovan
+  max_age_days: 7

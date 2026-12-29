@@ -105,6 +105,76 @@ def test_failure_keeps_previous_models(project):
     assert len(read("models.json")["models"]) == 2
 
 
+def released(model_id: str, created: datetime, name: str | None = None) -> dict:
+    return {
+        "id": model_id,
+        "name": name or model_id,
+        "created": int(created.timestamp()),
+        "pricing": {"prompt": "0.000001", "completion": "0.000002"},
+    }
+
+
+def test_alias_maps_model_to_arena_name(project, tmp_path):
+    api, run, read = project
+    path = tmp_path / "config" / "sources.yaml"
+    config = yaml.safe_load(path.read_text(encoding="utf-8"))
+    config["lmarena"]["aliases"] = {"a/two": "Two 1.0"}
+    path.write_text(yaml.safe_dump(config), encoding="utf-8")
+    api.arena = arena_parquet(("Two 1.0 (Max)", 1464.0))
+
+    run()
+
+    assert [m["rating"] for m in read("models.json")["models"]] == [None, 1464.0]
+
+
+def test_first_run_fills_seen_without_notice(project, tmp_path):
+    api, run, read = project
+    api.payload = {"data": [released("a/new", NOW)]}
+    notice = tmp_path / "notis.md"
+
+    run(notify_file=notice)
+
+    assert read("seen.json")["ids"] == ["a/new"]
+    assert not notice.exists()
+
+
+def test_new_model_gives_one_notice(project, tmp_path):
+    api, run, read = project
+    run()
+    new = released("a/new", NOW, "A: New")
+    old = released("b/old", NOW - timedelta(days=30))
+    api.payload["data"] += [new, old]
+    notice = tmp_path / "notis.md"
+
+    run(now=NOW + timedelta(hours=6), notify_file=notice)
+
+    title, blank, *body = notice.read_text(encoding="utf-8").splitlines()
+    assert (title, blank) == ("Ny modell: A: New", "")
+    assert len(body) == 1
+    assert "https://openrouter.ai/a/new" in body[0] and "$1 in, $2 ut" in body[0]
+    assert read("seen.json")["ids"] == ["a/new", "a/one", "a/two", "b/old"]
+
+    # Varken nästa körning eller en modell som försvinner och kommer tillbaka ger ny notis
+    notice.unlink()
+    full = api.payload
+    api.payload = openrouter_payload(("a/one", "0.000001"))
+    run(now=NOW + timedelta(hours=12), notify_file=notice)
+    api.payload = full
+    run(now=NOW + timedelta(hours=18), notify_file=notice)
+    assert not notice.exists()
+
+
+def test_failed_fetch_leaves_seen_untouched(project, tmp_path):
+    api, run, read = project
+    run()
+    api.status = 500
+
+    run(now=NOW + timedelta(hours=6), notify_file=tmp_path / "notis.md")
+
+    assert read("seen.json")["ids"] == ["a/one", "a/two"]
+    assert not (tmp_path / "notis.md").exists()
+
+
 def test_empty_response_counts_as_failure(project):
     api, run, read = project
     api.payload = {"data": []}

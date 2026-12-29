@@ -29,7 +29,9 @@ Ingen server behövs: GitHub Actions kör skraparen var sjätte timme, sparar re
 
 Tabellen går att söka i och sortera på varje kolumn, och sorteras på Släppt som standard. Tier och Pris sorteras efter blandat pris.
 
-**Betyg** är Elo-poängen i LMArenas textrankning (kategori overall), där människor röstar blint mellan två modellers svar. Den hämtas från LMArenas officiella dataset på Hugging Face (`lmarena-ai/leaderboard-dataset`) utan API-nyckel. Modellerna matchas på normaliserat namn; har en modell flera varianter där (t.ex. "(High)" och "(Max)") visas det bästa betyget. Nya modeller, Pro-varianter och modeller som inte finns hos LMArena saknar betyg. Misslyckas hämtningen behålls föregående betyg.
+**Betyg** är Elo-poängen i LMArenas textrankning (kategori overall), där människor röstar blint mellan två modellers svar. Den hämtas från LMArenas officiella dataset på Hugging Face (`lmarena-ai/leaderboard-dataset`) utan API-nyckel. Modellerna matchas på normaliserat namn; har en modell flera varianter där (t.ex. "(High)" och "(Max)") visas det bästa betyget. Nya modeller, Pro-varianter och modeller som inte finns hos LMArena saknar betyg. Skiljer sig namnen åt kan de kopplas ihop under `lmarena.aliases` i `config/sources.yaml`. Misslyckas hämtningen behålls föregående betyg.
+
+100 poäng högre betyg betyder vinst i ungefär 64 % av jämförelserna.
 
 **Tier** bygger på blandat pris = (3 × inpris + utpris) / 4 per miljon tokens:
 
@@ -42,6 +44,15 @@ Tabellen går att söka i och sortera på varje kolumn, och sorteras på Släppt
 
 Gränserna ligger i `web/src/tier.ts`. Modeller med rörligt pris (t.ex. routrar) saknar tier.
 
+## Notis om nya modeller
+
+När en ny modell dyker upp skapar `scrape.yml` ett GitHub-ärende som tilldelas repots ägare, och GitHub mejlar om det. Skraparen kör var sjätte timme, så notisen kan dröja ungefär så länge.
+
+- Kräver att **Issues** är påslaget under **Settings → General** och att mejl är påslaget i GitHubs notisinställningar.
+- Testa: kör **Skrapa och publicera** under **Actions** med **Skicka en testnotis** ikryssat.
+- Sedda modeller sparas i `seen.json` på grenen `data`. Första körningen fyller bara listan.
+- Modeller äldre än `notify.max_age_days` (7 dagar) ger ingen notis.
+
 ## Köra lokalt
 
 Kräver Python 3.12+ och Node 20+.
@@ -50,7 +61,7 @@ Kräver Python 3.12+ och Node 20+.
 python -m venv .venv
 .\.venv\Scripts\pip install -e ".[dev]"
 
-# Skrapa: skriver models.json och meta.json till data/
+# Skrapa: skriver models.json, meta.json och seen.json till data/
 .\.venv\Scripts\python -m scraper
 
 # Sidan på http://localhost:5173
@@ -64,6 +75,7 @@ Flaggor till skraparen:
 | Flagga | Betydelse |
 | --- | --- |
 | `--dry-run` | Hämtar men sparar inget |
+| `--notify-file` | Skriver en notis till filen om det finns nya modeller |
 | `--data-dir`, `--config-dir` | Andra mappar än `data/` och `config/` |
 
 Misslyckas hämtningen behålls föregående `models.json` och felet sparas i `meta.json`.
@@ -89,6 +101,7 @@ Arbetsflödet `scrape.yml` sparar skrapad data på grenen `data` (skapas automat
 ```
 scraper/            Python-skraparen
   sources/          openrouter.py (modeller, priser), lmarena.py (betyg)
+  notify.py         notis om nya modeller
   store.py          läsa och skriva JSON
   main.py           hämta och spara
 config/             sources.yaml (urval och betygskälla)

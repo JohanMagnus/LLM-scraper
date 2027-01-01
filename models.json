@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:01:39Z",
+ "generated_at": "2027-01-01T19:55:45Z",
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -80,8 +80,8 @@
    "provider_name": "Mistral",
    "created": "2026-12-17T15:51:29Z",
    "context_length": 1048576,
-   "price_in": 0.084,
-   "price_out": 0.24,
+   "price_in": 0.168,
+   "price_out": 0.48,
    "rating": 1402.0615271036552,
    "url": "https://openrouter.ai/mistralai/mistral-5-flash"
   },
@@ -92,8 +92,8 @@
    "provider_name": "Mistral",
    "created": "2026-12-17T15:51:29Z",
    "context_length": 1048576,
-   "price_in": 0.042,
-   "price_out": 0.12,
+   "price_in": 0.084,
+   "price_out": 0.24,
    "rating": 1357.8634777126488,
    "url": "https://openrouter.ai/mistralai/mistral-5-nano"
   },
@@ -680,8 +680,8 @@
    "provider_name": "Google",
    "created": "2026-09-02T15:14:16Z",
    "context_length": 1048576,
-   "price_in": 0.825,
-   "price_out": 4.125,
+   "price_in": 1.65,
+   "price_out": 8.25,
    "rating": 1501.5400699209536,
    "url": "https://openrouter.ai/google/gemini-3.8-flash"
   },
@@ -764,8 +764,8 @@
    "provider_name": "Google",
    "created": "2026-08-13T17:03:01Z",
    "context_length": 1048576,
-   "price_in": 0.75,
-   "price_out": 3.75,
+   "price_in": 1.5,
+   "price_out": 7.5,
    "rating": 1490.0495747204925,
    "url": "https://openrouter.ai/google/gemini-3.7-flash"
   },
@@ -872,8 +872,8 @@
    "provider_name": "Google",
    "created": "2026-07-21T15:12:13Z",
    "context_length": 1048576,
-   "price_in": 0.75,
-   "price_out": 3.75,
+   "price_in": 1.5,
+   "price_out": 7.5,
    "rating": 1479.6907623492802,
    "url": "https://openrouter.ai/google/gemini-3.6-flash"
   },
